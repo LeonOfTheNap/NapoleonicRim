@@ -1,0 +1,775 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<!-- ABSTRACT SECTION --> 
+
+	<!-- Abstract gun -->
+	
+  <ThingDef Name="BaseNapoleonicGun" Abstract="True">
+    <category>Item</category>
+    <thingClass>ThingWithComps</thingClass>
+    <equipmentType>Primary</equipmentType>
+    <pathCost>10</pathCost>
+    <useHitPoints>true</useHitPoints>
+    <selectable>true</selectable>
+    <smeltable>true</smeltable>
+    <graphicData>
+      <onGroundRandomRotateAngle>35</onGroundRandomRotateAngle>
+    </graphicData>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>1.0</Flammability>
+      <DeteriorationRate>2</DeteriorationRate>
+      <SellPriceFactor>0.5</SellPriceFactor>
+    </statBases>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <techLevel>Medieval</techLevel>
+    <thingCategories>
+      <li>WeaponsRanged</li>
+    </thingCategories>
+    <inspectorTabs>
+      <li>ITab_Art</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+    </comps>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+		<li>ElectricSmithy</li>
+        <li>FueledSmithy</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedGun</unfinishedThingDef>
+    </recipeMaker>
+  </ThingDef>
+  
+  <!-- Abstract musket with bayonet -->
+  
+  <ThingDef Name="napoleonMusket" ParentName="BaseNapoleonicGun" Abstract="True">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>4.5</Mass>
+      <MarketValue>600</MarketValue>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>4.2</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>50</Steel>
+      <WoodLog>15</WoodLog>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <warmupTime>2</warmupTime>
+        <range>35</range>
+        <soundCast>Musket_Bullet</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>bayonet</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>1.4</cooldownTime>
+      </li>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Abstract rifle -->
+  
+  <ThingDef Name="napoleonRifle" ParentName="BaseNapoleonicGun" Abstract="True">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>26000</WorkToMake>
+      <Mass>4.7</Mass>
+      <MarketValue>700</MarketValue>
+      <AccuracyTouch>0.74</AccuracyTouch>
+      <AccuracyShort>0.95</AccuracyShort>
+      <AccuracyMedium>0.86</AccuracyMedium>
+      <AccuracyLong>0.88</AccuracyLong>
+      <RangedWeapon_Cooldown>4.5</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>80</Steel>
+      <WoodLog>20</WoodLog>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Rifle</defaultProjectile>
+        <warmupTime>2.2</warmupTime>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <range>47</range>
+        <soundCast>Musket_Bullet3</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Abstract musket without bayonet -->
+  
+  <ThingDef Name="napoleonLightMusket" ParentName="BaseNapoleonicGun" Abstract="True">
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>4.5</Mass>
+      <MarketValue>650</MarketValue>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.87</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>4</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <Steel>60</Steel>
+      <WoodLog>20</WoodLog>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <warmupTime>1.8</warmupTime>
+        <range>35</range>
+        <soundCast>Musket_Bullet</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Abstract melee weapon -->
+  
+  <ThingDef Name="BaseNapoleonMeleeWeapon" Abstract="True">
+    <category>Item</category>
+    <thingClass>ThingWithComps</thingClass>
+    <equipmentType>Primary</equipmentType>
+    <pathCost>10</pathCost>
+    <useHitPoints>true</useHitPoints>
+    <selectable>true</selectable>
+    <graphicData>
+      <onGroundRandomRotateAngle>35</onGroundRandomRotateAngle>
+    </graphicData>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>.5</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+      <SellPriceFactor>0.5</SellPriceFactor>
+    </statBases>
+    <altitudeLayer>Item</altitudeLayer>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <techLevel>Medieval</techLevel>
+    <weaponTags>
+    </weaponTags>
+    <thingCategories>
+      <li>WeaponsMelee</li>
+    </thingCategories>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponMelee</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponMelee</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+    </comps>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Smith</soundWorking>
+      <recipeUsers>
+        <li>ElectricSmithy</li>
+        <li>FueledSmithy</li>
+      </recipeUsers>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+    </recipeMaker>
+    <inspectorTabs>
+      <li>ITab_Art</li>
+    </inspectorTabs>
+  </ThingDef>
+  
+  <!-- Abstract briquet weapon -->
+  
+  <ThingDef Name="napoleonBriquet" ParentName="BaseNapoleonMeleeWeapon"  Abstract="True">
+    <costStuffCount>30</costStuffCount>
+    <statBases>
+      <WorkToMake>15000</WorkToMake>
+      <Mass>1</Mass>
+      <MarketValue>200</MarketValue>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Abstract sabre weapon -->
+  
+  <ThingDef Name="napoleonSabre" ParentName="BaseNapoleonMeleeWeapon" Abstract="True">
+   <costStuffCount>70</costStuffCount>
+    <statBases>
+      <WorkToMake>15000</WorkToMake>
+      <Mass>2</Mass>
+      <MarketValue>460</MarketValue>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Abstract heavy sword weapon -->
+  
+  <ThingDef Name="napoleonHeavySword" ParentName="BaseNapoleonMeleeWeapon" Abstract="True">
+   <costStuffCount>80</costStuffCount>
+    <statBases>
+      <WorkToMake>17000</WorkToMake>
+      <Mass>4</Mass>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>18</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  
+  <!-- =================== Melee =========================== -->
+  
+  <!-- French Briquet -->
+  
+  <ThingDef ParentName="napoleonBriquet">
+    <defName>FrenchBriquet</defName>
+    <label>French Infantry Briquet</label>
+    <description>Standard French infantry blade designed as a sidearm in place of the Charleville musket.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/FrenchBriquet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchMelee</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- Prussian Briquet -->
+  
+  <ThingDef ParentName="napoleonBriquet">
+    <defName>PrussianBriquet</defName>
+    <label>Prussian Briquet</label>
+    <description>Standard Prussian infantry blade designed as a sidearm or infantry officer weapon.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/FrenchBriquet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>PrussianLineMelee</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- British Rifle's Sword -->
+  
+  <ThingDef ParentName="napoleonBriquet">
+    <defName>RifleSword</defName>
+    <label>British Rifle Sword</label>
+    <description>Standard British blade designed as a sidearm for the rifle company in case of melee danger.</description>
+    <graphicData>
+      <texPath>Things/Britain/Weapons/RifleSword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>300</MarketValue>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>16</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BritishSkirmish</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- French Sabre -->
+  
+  <ThingDef ParentName="napoleonSabre">
+    <defName>FrenchSabre</defName>
+    <label>French Cavalry Sabre</label>
+    <description>Standard French cavalry blade designed as the main weapon for french hussars and other light cavalry units.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/Sabre</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchCav</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- French Heavy Sword -->
+  
+  <ThingDef ParentName="napoleonHeavySword">
+    <defName>FrenchHeavySword</defName>
+    <label>French XI Cuirassier Sword</label>
+    <description>A big heavy sword, used by the french heavy cavalry.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/HeavySword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.3</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchCav</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- British Heavy Sword -->
+  
+  <ThingDef ParentName="napoleonHeavySword">
+    <defName>BritishHeavySword</defName>
+    <label>British 1796 Heavy Sword</label>
+    <description>A big heavy sword, used by the british heavy cavalry.</description>
+    <graphicData>
+      <texPath>Things/Britain/Weapons/1796HeavySword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.3</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BritishCavalry</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- Officer Sword -->
+  
+  <ThingDef ParentName="BaseNapoleonMeleeWeapon">
+    <defName>OfficerSword</defName>
+    <label>Officer Sword</label>
+    <description>Standard Officer sword. Exceptionally sharp and extremely well made.</description>
+    <graphicData>
+      <texPath>Things/Weapons/OfficerSword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <costStuffCount>70</costStuffCount>
+    <statBases>
+      <Mass>0.7</Mass>
+      <MarketValue>800</MarketValue>
+      <WorkToMake>19000</WorkToMake>
+    </statBases>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+    </tools>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>Officer</li>
+    </weaponTags>
+  </ThingDef>
+  
+  
+  <!-- ===================== Ranged ========================= -->
+  
+  <!-- Bullet -->
+  
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_Musket</defName>
+    <label>Musket Ball</label>
+    <graphicData>
+      <texPath>Things/Projectiles/Musket_Ball</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <flyOverhead>false</flyOverhead>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_Rifle</defName>
+    <label>Rifle Ball</label>
+    <graphicData>
+      <texPath>Things/Projectiles/Musket_Ball</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <flyOverhead>false</flyOverhead>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>24</damageAmountBase>
+      <speed>80</speed>
+    </projectile>
+  </ThingDef>
+  
+	<!-- French Charleville Musket with Bayonet -->
+  
+  <ThingDef ParentName="napoleonMusket">
+    <defName>CharlevilleMusket</defName>
+    <label>Charleville Musket</label>
+    <description>Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/Charleville</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <equippedAngleOffset>50</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchMusket</li>
+    </weaponTags>
+  </ThingDef>
+  
+	<!-- French Charleville Musket without Bayonet -->
+  
+  <ThingDef ParentName="napoleonLightMusket">
+    <defName>CharlevilleMusketLight</defName>
+    <label>Charleville Light Musket</label>
+    <description>Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/CharlevilleCav</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <equippedAngleOffset>5</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchLightMusket</li>
+    </weaponTags>
+  </ThingDef>
+  
+	<!-- British Brown Bess -->
+	
+  <ThingDef ParentName="napoleonMusket">
+    <defName>BrownBessMusket</defName>
+    <label>Brown Bess Musket</label>
+    <description>Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/Britain/Weapons/BrownBess</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <equippedAngleOffset>50</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BritishLine</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- Officer's Pistol -->
+  
+  <ThingDef ParentName="BaseNapoleonicGun">
+    <defName>OfficerPistol</defName>
+    <label>Officer's Pistol</label>
+    <description>Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/Weapons/OfficerPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>2.5</Mass>
+      <MarketValue>800</MarketValue>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.95</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+    </statBases>
+    <equippedAngleOffset>0</equippedAngleOffset>
+    <costList>
+      <Steel>30</Steel>
+      <WoodLog>10</WoodLog>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BritishLine</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <warmupTime>1</warmupTime>
+        <range>30</range>
+        <soundCast>Musket_Bullet</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>1.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  
+  <!-- Baker Rifle -->
+  
+  <ThingDef ParentName="napoleonRifle">
+    <defName>BakerRifle</defName>
+    <label>Baker Rifle</label>
+    <description>Baker rifle. Standard weapon assigned to rifle regiments in the British army. Highly accurate, but require an extensive reload time. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/Britain/Weapons/BakerRifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <equippedAngleOffset>5</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>BritishSkirmish</li>
+    </weaponTags>
+  </ThingDef>
+  
+  <!-- Prussian Potsdam Musket -->
+  
+  <ThingDef ParentName="napoleonMusket">
+    <defName>Potsdam</defName>
+    <label>Potsdam 1809 Musket</label>
+    <description>New model musket replacing the ancient 1740 Frederick musket. Lighter and faster to reload than other weapons, the cartridge is slightly smaller and wounds somewhat less, but carries a slightly better range than French and British counterparts. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <graphicData>
+      <texPath>Things/Prussia/Weapons/Potsdam</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.4</drawSize>
+    </graphicData>
+    <equippedAngleOffset>55</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>PrussianLine</li>
+    </weaponTags>
+  </ThingDef>
+</Defs>

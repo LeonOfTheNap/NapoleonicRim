@@ -1,0 +1,24 @@
+# Changelog for NapoleonicAge
+
+1.3. - ALL NEW STUFF FROM KING GEORGE :D
+
+1.0.7.0 - Added confiurable at game-start option
+
+
+1.0.6.0 - Mod updated for 1.3 and passed autotests
+
+
+1.0.5.0 - Fixed faction leaders, Royalty faction patch, some equipment errors
+
+
+1.0.4.0 - Fixed peaceful group defs for Hospitality-mod.
+
+
+1.0.3.0 - Fixed the cannon definition
+
+
+1.0.2.0 - Added 1.2 support
+
+
+1.0.1.0 - Fixed the cost for headgear, to stop all pawns spawning with it.
+

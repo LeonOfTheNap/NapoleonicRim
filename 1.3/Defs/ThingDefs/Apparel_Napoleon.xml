@@ -1,0 +1,1065 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ABSTRACT SECTION -->
+	
+	
+	
+	<!-- Headwear -->
+	<ThingDef Name="NWHat" Abstract="True" ParentName="HatMakeableBase">
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+    </apparel>
+	</ThingDef>
+	
+	<!-- Shako/Bicorn -->
+	<ThingDef Name="NWShako" Abstract="True" ParentName="NWHat">
+    <costList>
+      <Cloth>25</Cloth>
+    </costList>
+    <statBases>
+      <WorkToMake>2200</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>120</MarketValue>
+      <StuffEffectMultiplierArmor>0.05</StuffEffectMultiplierArmor>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <Mass>0.3</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+     </apparel>
+     </ThingDef>
+	
+	
+	<!-- Bearskin -->
+	<ThingDef Name="NWGrenadier" Abstract="True" ParentName="NWHat">
+    <costList>
+      <Cloth>40</Cloth>
+    </costList>
+    <statBases>
+      <WorkToMake>3000</WorkToMake>
+      <MarketValue>180</MarketValue>
+      <StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>3</Insulation_Heat>
+      <Mass>0.6</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+     </apparel>
+     </ThingDef>
+	 
+	 
+	<!-- Helmet -->
+	<ThingDef Name="NWHelmet" Abstract="True" ParentName="NWHat">
+	<smeltable>true</smeltable>
+    <costList>
+      <Cloth>25</Cloth>
+      <Steel>40</Steel>
+    </costList>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToMake>6500</WorkToMake>
+      <MarketValue>220</MarketValue>
+      <StuffEffectMultiplierArmor>0.6</StuffEffectMultiplierArmor>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>1</Insulation_Heat>
+      <Mass>2.5</Mass>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+    <apparel>
+     </apparel>
+     </ThingDef>
+	 
+	 
+	 
+	 
+	
+	<!-- Torso -->
+	<ThingDef Name="NWTorso" Abstract="True" ParentName="ApparelMakeableBase">
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>300</MaxHitPoints>
+      <MarketValue>400</MarketValue>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <Mass>12</Mass>
+      <EquipDelay>8</EquipDelay>
+    </statBases>
+    <costList>
+      <Cloth>70</Cloth>
+    </costList>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <apparel>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Torso</li>
+		<li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+  
+  
+	<!-- Officer Torso -->
+	<ThingDef Name="NWOffTorso" Abstract="True" ParentName="NWTorso">
+    <statBases>
+	  <WorkToMake>9000</WorkToMake>
+	  <MaxHitPoints>350</MaxHitPoints>
+	  <MarketValue>450</MarketValue>
+    </statBases>
+    <costList>
+      <Cloth>80</Cloth>
+    </costList>
+	</ThingDef>
+	
+	<!-- Grenadier Torso -->
+	<ThingDef Name="NWGrenTorso" Abstract="True" ParentName="NWTorso">
+    <statBases>
+	  <WorkToMake>9000</WorkToMake>
+	  <MaxHitPoints>350</MaxHitPoints>
+	  <MarketValue>450</MarketValue>
+    </statBases>
+    <costList>
+      <Cloth>80</Cloth>
+    </costList>
+    <equippedStatOffsets>
+      <PainShockThreshold>0.10</PainShockThreshold>
+    </equippedStatOffsets>
+	</ThingDef>
+	
+	<!-- Cavalry Overalls Torso -->
+	<ThingDef Name="NWCavOverallsTorso" Abstract="True" ParentName="NWTorso">
+    <statBases>
+	  <WorkToMake>8500</WorkToMake>
+	  <MaxHitPoints>200</MaxHitPoints>
+      <MarketValue>400</MarketValue>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <Mass>8</Mass>
+    </statBases>
+    <costList>
+      <Cloth>60</Cloth>
+    </costList>
+	</ThingDef>
+	
+	<!-- Cavalry Jacket  -->
+	<ThingDef Name="NWCavJacket" Abstract="True" ParentName="ApparelMakeableBase">
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+	  <WorkToMake>4500</WorkToMake>
+	  <MaxHitPoints>100</MaxHitPoints>
+      <MarketValue>250</MarketValue>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <Mass>2</Mass>
+    </statBases>
+    <costList>
+      <Cloth>40</Cloth>
+    </costList>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <apparel>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Torso</li>
+		<li>Neck</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+	</apparel>
+	</ThingDef>
+	
+	<!-- Cuirass Torso -->
+	<ThingDef Name="NWCuirTorso" Abstract="True" ParentName="ApparelMakeableBase">
+	<techLevel>Medieval</techLevel> 
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+    </recipeMaker>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+	  <WorkToMake>10000</WorkToMake>
+	  <MaxHitPoints>200</MaxHitPoints>
+	  <MarketValue>250</MarketValue>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.2</ArmorRating_Heat>
+      <Insulation_Cold>-1</Insulation_Cold>
+      <Insulation_Heat>-1</Insulation_Heat>
+      <Mass>4</Mass>
+      <EquipDelay>5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.6</MoveSpeed>
+    </equippedStatOffsets>
+    <costList>
+      <Cloth>20</Cloth>
+      <Steel>60</Steel>
+    </costList>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <apparel>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Torso</li>
+		<li>Neck</li>
+        <li>Shoulders</li>
+      </bodyPartGroups>
+	</apparel>
+	</ThingDef>
+	
+	<!-- Royal Torso -->
+	<ThingDef Name="NWRoyalTorso" Abstract="True" ParentName="NWTorso">
+    <statBases>
+	  <WorkToMake>10000</WorkToMake>
+	  <MaxHitPoints>400</MaxHitPoints>
+	  <MarketValue>600</MarketValue>
+    </statBases>
+    <costList>
+      <Cloth>100</Cloth>
+    </costList>
+    <equippedStatOffsets>
+      <SocialImpact>0.2</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+	  <tags>
+		<li>RoyalTier7</li>
+		<li>RoyalTier6</li>
+		<li>RoyalTier5</li>
+		<li>RoyalTier4</li>
+		<li>RoyalTier3</li>
+		<li>RoyalTier2</li>
+		<li>Royal</li>
+      </tags>
+    </apparel>
+	</ThingDef>
+	
+	
+
+  <!--=============== FRENCH ===============-->
+  
+  <!-- Hats/Headwear -->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_FrenchLineShako</defName>
+    <label>French Line Shako</label>
+    <description>A soft, thick hat designed for French line infantry.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLine/FrenchShako</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLine/FrenchShako</wornGraphicPath>
+      <tags>
+        <li>FrenchInfantryApparelBP</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_FrenchLightShako</defName>
+    <label>French Light Shako</label>
+    <description>A soft, thick hat designed for French light infantry.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLight/LightShako</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLight/LightShako</wornGraphicPath>
+      <tags>
+        <li>FrenchLightInfantryApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_FrenchLineOfficerBicorn</defName>
+    <label>French Line Officer Bicorn</label>
+    <description>A bicorn hat made for the french line infantry officers.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLineOfficer/Hat</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.3</drawSize>                
+    </li>
+	</modExtensions>
+    <statBases>
+      <WorkToMake>2500</WorkToMake>
+    </statBases>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLineOfficer/Hat</wornGraphicPath>
+      <tags>
+        <li>FrenchLineOfficerBicornApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWGrenadier">
+    <defName>NW_Apparel_FrenchGrenadierBearskin</defName>
+    <label>French Grenadier Bearskin</label>
+    <description>A big, fuzzy hat made for Napoleon's finest!</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchGrenadier/FrenchBearskin</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.2</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchGrenadier/FrenchBearskin</wornGraphicPath>
+      <tags>
+        <li>FrenchGreandierBearskinApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWGrenadier">
+    <defName>NW_Apparel_FrenchGrenadierOfficerBearskin</defName>
+    <label>French Grenadier Officer Bearskin</label>
+    <description>A big, fuzzy hat made for Napoleon's finest!</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchGrenadierOfficer/FrBearskinOf</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.2</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchGrenadierOfficer/FrBearskinOf</wornGraphicPath>
+      <tags>
+        <li>FrenchGreandierOfficerBearskinApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+   
+  <ThingDef ParentName="NWHelmet">
+    <defName>NW_Apparel_FrenchCuirassierHelmet</defName>
+    <label>French Cuirassier Helmet</label>
+    <description>A helmet made for french heavy cavalry, called Cuirassier because of the Cuirass they wore during combat.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelm</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelm</wornGraphicPath>
+      <tags>
+        <li>FrenchTrooperCuirassHelmet</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWHelmet">
+    <defName>NW_Apparel_FrenchCuirassierOfficerHelmet</defName>
+    <label>French Cuirassier Officer Helmet</label>
+    <description>A helmet made for french heavy cavalry Officer called Cuirassier because of the Cuirass they wore during combat.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelmW</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelmW</wornGraphicPath>
+      <tags>
+        <li>FrenchOfficerCuirassHelmet</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_FrenchHussarShako</defName>
+    <label>French Hussar Shako</label>
+    <description>A soft, thick hat designed for French hussars.</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchHussar/Hat</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.6</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchHussar/Hat</wornGraphicPath>
+      <tags>
+        <li>FrenchHussarApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWGrenadier">
+    <defName>NW_Apparel_FrenchNapoleonBicorn</defName>
+    <label>Napoleon's Bicorn</label>
+    <description>Napoleon's bicorn. It wasn't usually the standard to wear the bicorn sideways but Napoleon made it his thing!</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/NapoleonUniform/Head</texPath>
+    </graphicData>
+    <equippedStatOffsets>
+      <SocialImpact>0.1</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/NapoleonUniform/Head</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>FrenchNapoleonBicornApparel</li>
+		<li>RoyalTier7</li>
+		<li>RoyalTier6</li>
+		<li>RoyalTier5</li>
+		<li>RoyalTier4</li>
+		<li>RoyalTier3</li>
+		<li>RoyalTier2</li>
+		<li>Royal</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+   <ThingDef ParentName="HatMakeableBase">
+    <defName>NW_Apparel_NapoleonsCrown</defName>
+    <label>Napoleon's Crown</label>
+    <description>A crown made for Napoleon's Coronation. It was the one he picked up from the gutter!</description>
+    <graphicData>
+      <texPath>Things/France/Uniforms/NapoleonCrown/Head</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+	<smeltable>true</smeltable>
+    <costList>
+      <Jade>10</Jade>
+      <Gold>20</Gold>
+      <Silver>40</Silver>
+    </costList>
+    <equippedStatOffsets>
+      <SocialImpact>0.3</SocialImpact>
+      <NegotiationAbility>0.3</NegotiationAbility>
+    </equippedStatOffsets>
+    <statBases>
+      <MarketValue>2500</MarketValue>
+      <WorkToMake>6000</WorkToMake>
+      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+      <Mass>6</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/France/Uniforms/NapoleonCrown/Head</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>FrenchCrown</li>
+		<li>RoyalTier7</li>
+		<li>RoyalTier6</li>
+		<li>RoyalTier5</li>
+		<li>RoyalTier4</li>
+		<li>RoyalTier3</li>
+		<li>RoyalTier2</li>
+		<li>Royal</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Torso/Uniforms -->
+ 
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_FrenchLine</defName>
+    <label>French Line Infantry Uniform</label>
+    <description>Standard uniform for French line infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLine/FrenchLineBP</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLine/FrenchLineBP</wornGraphicPath>
+      <tags>
+        <li>FrenchInfantryApparelBP</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_FrenchLight</defName>
+    <label>French Light Infantry Tunic</label>
+    <description>Standard uniform for French light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLight/FrenchLight</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLight/FrenchLight</wornGraphicPath>
+      <tags>
+        <li>FrenchLightInfantryApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_FrenchLineOfficerApparel</defName>
+    <label>French Line Officer Uniform</label>
+    <description>A uniform made out of the best french fabrics to suit the Officer of the infantry.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLineOfficer/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLineOfficer/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchLineOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWGrenTorso">
+    <defName>NW_Apparel_FrenchGrenadierApparel</defName>
+    <label>French Grenadier's Unfirom</label>
+    <description>Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest!</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchGrenadier/FrGren</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchGrenadier/FrGren</wornGraphicPath>
+      <tags>
+        <li>FrenchGreandierApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+   <ThingDef ParentName="NWGrenTorso">
+    <defName>NW_Apparel_FrenchGrenadierOfficerApparel</defName>
+    <label>French Grenadier Officer Uniform</label>
+    <description>Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest!</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchGrenadierOfficer/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchGrenadierOfficer/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchGreandierOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+	<!-- French Hussar Overalls -->
+	
+  <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_FrenchHussarsOveralls</defName>
+    <label>French Hussars's Overalls</label>
+    <description>French overalls worn by the hussars of the Napoleonic period.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchHussar/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchHussar/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchHussarApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+	<!-- French Hussar Jacket -->
+	
+  <ThingDef ParentName="NWCavJacket">
+    <defName>NW_Apparel_FrenchHussarsJacket</defName>
+    <label>French Hussars's Jacket</label>
+    <description>French jacket worn by the hussars of the Napoleonic period.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchHussar/Cape</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchHussar/Cape</wornGraphicPath>
+      <tags>
+        <li>FrenchHussarApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_FrenchCuirassOveralls</defName>
+    <label>French Cuirassier's Overalls</label>
+    <description>French overalls worn by the cuirassiers of the Napoleonic period to make wearing the Cuirass a bit more comofrtable.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierUniform</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchCuirassier/CuirassierUniform</wornGraphicPath>
+      <tags>
+        <li>FrenchCuirassApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWRoyalTorso">
+    <defName>NW_Apparel_FrenchNapoleonsUniform</defName>
+    <label>Napoleon's Uniform - Blue</label>
+    <description>Napoleon's personal uniform, worn by him everywhere.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/NapoleonUniform/NapoleonUniformBlue/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/NapoleonUniform/NapoleonUniformBlue/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchNapoleonsUniformApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWRoyalTorso">
+    <defName>NW_Apparel_FrenchNapoleonsUniformGreen</defName>
+    <label>Napoleon's Uniform - Green</label>
+    <description>Napoleon's personal uniform, worn by him everywhere.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/NapoleonUniform/NapoleonUniformGreen/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/NapoleonUniform/NapoleonUniformGreen/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchNapoleonsUniformApparelGreen</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+	<ThingDef ParentName="NWCuirTorso">
+    <defName>NW_Apparel_FrenchCuirass</defName>
+    <label>French cuirass</label>
+    <description>An armour piece made for french heavy cavalry called Cuirassiers because of the Cuirass they wore during combat.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierPlate</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchCuirassier/CuirassierPlate</wornGraphicPath>
+      <tags>
+        <li>FrenchCuirassApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  
+  <!--=============== BRITISH ===============-->
+  
+  
+  
+  <!-- Hats/Headwear -->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_BritishLineShako</defName>
+    <label>British Line Shako</label>
+    <description>A soft, thick hat designed for British line infantry.</description>
+	<recipeMaker>
+		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Line/BritishShako</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.25</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Line/BritishShako</wornGraphicPath>
+      <tags>
+        <li>BritishInfantryApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_BritishLightShako</defName>
+    <label>British Light Shako</label>
+    <description>A soft, thick hat designed for British line infantry.</description>
+	<recipeMaker>
+		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Light/LightShako</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.25</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Light/LightShako</wornGraphicPath>
+      <tags>
+        <li>BritishLightApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_BritishRifleShako</defName>
+    <label>British Rifle Shako</label>
+    <description>A shako made for the British Rifles.</description>
+	<recipeMaker>
+		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Rifle/RifleShako</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.25</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Britain/Uniforms/Rifle/RifleShako</wornGraphicPath>
+      <tags>
+        <li>BritishRifleApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_BritishBicorn</defName>
+    <label>British Officer Bicorn</label>
+    <description>A bicorn designed for the British Officer class.</description>
+	<recipeMaker>
+		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Officer/BicornUK</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.3</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Officer/BicornUK</wornGraphicPath>
+      <tags>
+        <li>BritishInfantryOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWHelmet">
+    <defName>NW_Apparel_BritishHeavyDragoonHelmet</defName>
+    <label>Heavy Dragoon Helmet</label>
+    <description>A helmet made for the British heavy dragoons.</description>
+	<recipeMaker>
+		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/HeavyDragoon/Hat</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.25</drawSize>
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/HeavyDragoon/Hat</wornGraphicPath>
+      <tags>
+        <li>BritishHeavyDragoonApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Torso/Uniforms -->
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_BritishLine</defName>
+    <label>British Infantry Uniform</label>
+    <description>Standard uniform for British line infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Line/BritishLine</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Line/BritishLine</wornGraphicPath>
+      <tags>
+        <li>BritishInfantryApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_BritishLight</defName>
+    <label>British Light Uniform</label>
+    <description>Standard uniform for British light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Light/BritishLight</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Light/BritishLight</wornGraphicPath>
+      <tags>
+        <li>BritishLightApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_BritishOfficer</defName>
+    <label>British Officer uniform</label>
+    <description>British officer uniform, designed to afford a great level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Officer/BritishOfficer</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Officer/BritishOfficer</wornGraphicPath>
+      <tags>
+        <li>BritishInfantryOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_BritishRifle</defName>
+    <label>British Rifle Uniform</label>
+    <description>Standard uniform for British rifles, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Rifle/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Rifle/Coat</wornGraphicPath>
+      <tags>
+        <li>BritishRifleApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_BritishHeavyDragoon</defName>
+    <label>British Heavy Dragoon Uniform</label>
+    <description>Standard uniform for British heavy dragoons, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/HeavyDragoon/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/HeavyDragoon/Coat</wornGraphicPath>
+      <tags>
+        <li>BritishHeavyDragoonApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  
+  <!--=============== Prussian ===============-->
+  
+  <!-- Hats/Headwear -->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_PrussianLandwehrHat</defName>
+    <label>Landwehr Cap</label>
+    <description>A soft, thick hat designed for Prussian landwehr.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianLandWehr/LandwehrHat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianLandWehr/LandwehrHat</wornGraphicPath>
+      <tags>
+        <li>PrussianLandwehrHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_PrussianLineHat</defName>
+    <label>Prussian Line Shako</label>
+    <description>A soft, thick hat designed for Prussian line infantry soldier.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianLine/Hat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianLine/Hat</wornGraphicPath>
+      <tags>
+        <li>PrussianLineHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWHelmet">
+    <defName>NW_Apparel_PrussianCuirassierHelmet</defName>
+    <label>Prussian Cuirassiers Helmet</label>
+    <description>A helmet made for the Prussian cuirassiers.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianCuirassier/Hat</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.5</drawSize>
+    </li>
+	</modExtensions>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianCuirassier/Hat</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>PrussiaCuirassierApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Torso/Uniforms -->
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_PrussianLandwehr</defName>
+    <label>Prussian Landwehr Tunic - With Pack</label>
+    <description>Standard uniform for Prussian Landwehr, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianLandWehr/PrussianLine</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianLandWehr/PrussianLine</wornGraphicPath>
+      <tags>
+        <li>PrussianLandwehrApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_PrussianLandOff</defName>
+    <label>Prussian Landwehr Officer</label>
+    <description>Standard uniform for Prussian Landwehr officer, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianOfficer/LandOff</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianOfficer/LandOff</wornGraphicPath>
+      <tags>
+        <li>PrussianLandwehrOff</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_PrussianLine</defName>
+    <label>Prussian Line Uniform</label>
+    <description>Standard uniform for Prussian Line Infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianLine/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianLine/Coat</wornGraphicPath>
+      <tags>
+        <li>PrussianLineApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+    <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_PrussianCuirassier</defName>
+    <label>Prussian Cuirassiers Uniform</label>
+    <description>Standard uniform for Prussian cuirassiers, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Prussia/Uniforms/PrussianCuirassier/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Prussia/Uniforms/PrussianCuirassier/Coat</wornGraphicPath>
+      <tags>
+        <li>PrussiaCuirassierApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  </Defs>

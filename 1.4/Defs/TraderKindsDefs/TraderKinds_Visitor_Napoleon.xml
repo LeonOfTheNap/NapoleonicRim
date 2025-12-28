@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<TraderKindDef Name="visitorTrader" Abstract="True">
+    <label>trader</label>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>50~300</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <price>Expensive</price>
+        <countRange>-2~5</countRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>FoodMeals</categoryDef>
+        <thingDefCountRange>1~2</thingDefCountRange>
+        <countRange>0~3</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>0~6</countRange>
+      </li>
+      <li Class="StockGenerator_MarketValue">
+        <tradeTag>WeaponRanged</tradeTag>
+        <countRange>0~2</countRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Drugs</categoryDef>
+        <price>Expensive</price>
+        <thingDefCountRange>-1~2</thingDefCountRange>
+        <totalPriceRange>300~500</totalPriceRange>
+      </li>
+      <li Class="StockGenerator_MarketValue">
+        <tradeTag>BasicClothing</tradeTag>
+        <countRange>7~7</countRange>
+      </li>
+      <li Class="StockGenerator_MarketValue">
+        <tradeTag>Clothing</tradeTag>
+        <countRange>3~3</countRange>
+      </li>
+      <li Class="StockGenerator_MultiDef">
+        <thingDefs>
+          <li>Cloth</li>
+          <li>Chocolate</li>
+        </thingDefs>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  
+  
+  <TraderKindDef Name="franceVisitor" ParentName="visitorTrader">
+    <defName>Visitor_France_Standard</defName>
+  </TraderKindDef>
+  <TraderKindDef Name="britainVisitor" ParentName="visitorTrader">
+    <defName>Visitor_Britain_Standard</defName>
+  </TraderKindDef>
+  <TraderKindDef Name="prussiaVisitor" ParentName="visitorTrader">
+    <defName>Visitor_Prussia_Standard</defName>
+  </TraderKindDef>
+</Defs>

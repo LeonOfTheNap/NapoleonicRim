@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RulePackDef>
+    <defName>FrenchNameUtility</defName>
+    <rulePack>
+      <rulesFiles>
+        <li>FrenchNameFirstMale->Names/French_First_Male</li>
+        <li>FrenchNameFirstFemale->Names/French_First_Female</li>
+        <li>FrenchNameSurnames->Names/French_Last</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+
+<RulePackDef>
+    <defName>NamerPersonFrenchMale</defName>
+    <include>
+      <li>FrenchNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[FrenchNameFirstMale] [FrenchNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>NamerPersonFrenchFemale</defName>
+    <include>
+      <li>FrenchNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[FrenchNameFirstFemale] [FrenchNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  
+  <RulePackDef>
+    <defName>BritishNameUtility</defName>
+    <rulePack>
+      <rulesFiles>
+        <li>BritishNameFirstMale->Names/British_First_Male</li>
+        <li>BritishNameFirstFemale->Names/British_First_Female</li>
+        <li>BritishNameSurnames->Names/British_Last</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+
+<RulePackDef>
+    <defName>NamerPersonBritishMale</defName>
+    <include>
+      <li>BritishNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[BritishNameFirstMale] [BritishNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>NamerPersonBritishFemale</defName>
+    <include>
+      <li>BritishNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[BritishNameFirstFemale] [BritishNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  
+  <RulePackDef>
+    <defName>GermanNameUtility</defName>
+    <rulePack>
+      <rulesFiles>
+        <li>GermanNameFirstMale->Names/German_First_Male</li>
+        <li>GermanNameFirstFemale->Names/German_First_Female</li>
+        <li>GermanNameSurnames->Names/German_Last</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+
+<RulePackDef>
+    <defName>NamerPersonGermanMale</defName>
+    <include>
+      <li>GermanNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[GermanNameFirstMale] [GermanNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>NamerPersonGermanFemale</defName>
+    <include>
+      <li>GermanNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[GermanNameFirstFemale] [GermanNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

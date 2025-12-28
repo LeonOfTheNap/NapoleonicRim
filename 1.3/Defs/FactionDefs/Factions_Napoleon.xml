@@ -1,0 +1,311 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--=============== FRENCH ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>France</defName>
+    <label>French Regiment</label>
+    <description>A French outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>French</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/France/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_France_BulkGoods</li>
+      <li>Caravan_France_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_France_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_France_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionFrance</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>French</li>
+    </allowedCultures>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWFrenchGrenOfficer>1</NWFrenchGrenOfficer>
+          <NWFrenchCommand>2</NWFrenchCommand>
+          <NWFrenchGren>6</NWFrenchGren>
+          <NWFrenchLight>8</NWFrenchLight>
+          <NWFrenchLine>10</NWFrenchLine>
+          <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
+          <NWFrenchCuirass>10</NWFrenchCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWFrenchGrenOfficer>1</NWFrenchGrenOfficer>
+          <NWFrenchCommand>2</NWFrenchCommand>
+          <NWFrenchGren>6</NWFrenchGren>
+          <NWFrenchLight>8</NWFrenchLight>
+          <NWFrenchLine>10</NWFrenchLine>
+          <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
+          <NWFrenchCuirass>10</NWFrenchCuirass>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWFrenchGrenOfficer>1</NWFrenchGrenOfficer>
+          <NWFrenchCommand>2</NWFrenchCommand>
+          <NWFrenchGren>6</NWFrenchGren>
+          <NWFrenchLight>8</NWFrenchLight>
+          <NWFrenchLine>10</NWFrenchLine>
+          <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
+          <NWFrenchCuirass>10</NWFrenchCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWFrenchGrenOfficer>1</NWFrenchGrenOfficer>
+          <NWFrenchCommand>2</NWFrenchCommand>
+          <NWFrenchGren>6</NWFrenchGren>
+          <NWFrenchLight>8</NWFrenchLight>
+          <NWFrenchLine>10</NWFrenchLine>
+          <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
+          <NWFrenchCuirass>10</NWFrenchCuirass>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+  
+  
+    <!--=============== BRITISH ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Britain</defName>
+    <label>British Regiment</label>
+    <description>A British outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>British</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Britain/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Britain_BulkGoods</li>
+      <li>Caravan_Britain_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Britain_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Britain_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionBritain</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>British</li>
+    </allowedCultures>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWBritishCommand>1</NWBritishCommand>
+          <NWBritishOfficer>5</NWBritishOfficer>
+          <NWBritishLight>10</NWBritishLight>
+          <NWBritishLine>20</NWBritishLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWBritishCommand>1</NWBritishCommand>
+          <NWBritishOfficer>5</NWBritishOfficer>
+          <NWBritishLight>10</NWBritishLight>
+          <NWBritishLine>20</NWBritishLine>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWBritishCommand>1</NWBritishCommand>
+          <NWBritishOfficer>5</NWBritishOfficer>
+          <NWBritishLight>10</NWBritishLight>
+          <NWBritishLine>20</NWBritishLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWBritishCommand>1</NWBritishCommand>
+          <NWBritishOfficer>5</NWBritishOfficer>
+          <NWBritishLight>10</NWBritishLight>
+          <NWBritishLine>20</NWBritishLine>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+  
+  
+    <!--=============== PRUSSIAN ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Prussia</defName>
+    <label>Prussian Regiment</label>
+    <description>A Prussian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>Prussian</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Prussia/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Prussia_BulkGoods</li>
+      <li>Caravan_Prussia_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Prussia_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Prussia_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionPrussia</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>German</li>
+    </allowedCultures>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWPrussianCommand>5</NWPrussianCommand>
+          <NWPrussianLandwehr>20</NWPrussianLandwehr>
+          <NWPrussianLineInfantry>25</NWPrussianLineInfantry>
+          <NWPrussianCuirass>15</NWPrussianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWPrussianCommand>5</NWPrussianCommand>
+          <NWPrussianLandwehr>20</NWPrussianLandwehr>
+          <NWPrussianLineInfantry>25</NWPrussianLineInfantry>
+          <NWPrussianCuirass>15</NWPrussianCuirass>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWPrussianCommand>5</NWPrussianCommand>
+          <NWPrussianLandwehr>20</NWPrussianLandwehr>
+          <NWPrussianLineInfantry>25</NWPrussianLineInfantry>
+          <NWPrussianCuirass>15</NWPrussianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWPrussianCommand>5</NWPrussianCommand>
+          <NWPrussianLandwehr>30</NWPrussianLandwehr>
+          <NWPrussianLineInfantry>25</NWPrussianLineInfantry>
+          <NWPrussianCuirass>15</NWPrussianCuirass>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+</Defs>

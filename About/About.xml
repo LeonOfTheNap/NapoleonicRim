@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Napoleonic Rim</name>
+  <packageId>george.NapoleonicRim</packageId>
+  <author>[33rd]King_George</author>
+  <url>https://github.com/emipa606/NapoleonicAge</url>
+  <supportedVersions>
+    <li>1.3</li>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+     <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+    <!-- <li>
+            <packageId>jecrell.jecstools</packageId>
+            <displayName>JecsTools</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=932008009</steamWorkshopUrl>
+    </li> -->
+    <!-- <li> -->
+            <!-- <packageId>bs.oversizedapparel</packageId> -->
+            <!-- <displayName>Oversized Apparel Framework</displayName> -->
+            <!-- <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2630800313</steamWorkshopUrl> -->
+    <!-- </li> -->
+    <!-- <li> -->
+            <!-- <packageId>CarnySenpai.EnableOversizedWeapons</packageId> -->
+            <!-- <displayName>Enable Oversized Weapons</displayName> -->
+            <!-- <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2543371889</steamWorkshopUrl> -->
+    <!-- </li> -->
+	<li>
+		<packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+		<displayName>Vanilla Expanded Framework</displayName>
+		<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+		<downloadUrl>https://github.com/AndroidQuazar/VanillaExpandedFramework</downloadUrl>
+	</li>
+	<!-- <li> -->
+		<!-- <packageId>caninmyham.ThogsGunsFramework</packageId> -->
+		<!-- <displayName>Thog's Guns - Framework</displayName> -->
+		<!-- <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2785255387</steamWorkshopUrl> -->
+	<!-- </li> -->
+</modDependencies>
+    <loadAfter>
+	  <li>brrainz.harmony</li>
+      <!-- <li>jecrell.jecstools</li> -->
+      <!-- <li>roolo.giddyupcore</li> -->
+      <!-- <li>roolo.giddyupbattlemounts</li> -->
+      <!-- <li>bs.oversizedapparel</li> -->
+      <!-- <li>CarnySenpai.EnableOversizedWeapons</li> -->
+	  <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+	  <!-- <li>caninmyham.ThogsGunsFramework</li> -->
+    </loadAfter>
+  <description>
+  
+  Mod that adds Napoleonic spirit into the Rim world!
+
+</description>
+</ModMetaData>
