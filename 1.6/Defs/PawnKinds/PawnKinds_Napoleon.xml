@@ -252,12 +252,12 @@
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
     <modExtensions>
-      <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
         <mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
       </li>
@@ -297,7 +297,7 @@
       <max>2000</max>
     </weaponMoney>
     <weaponTags>
-      <li>FrenchCav</li>
+      <li>FrenchHeavyCav</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -305,12 +305,12 @@
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
     <modExtensions>
-		  <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
 		  </li>
@@ -359,12 +359,12 @@
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
     <modExtensions>
-		  <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
 		  </li>
@@ -535,12 +535,12 @@
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
     <modExtensions>
-		  <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
 		  </li>
@@ -667,19 +667,19 @@
       <max>3000</max>
     </weaponMoney>
     <weaponTags>
-      <li>FrenchCavalryHeavy</li>
+      <li>FrenchHeavyCav</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
     <modExtensions>
-		  <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
 		  </li>
@@ -727,12 +727,12 @@
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
     <modExtensions>
-		  <li MayRequire="Owlchemist.GiddyUp" Class="GiddyUp.CustomMounts">
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
         <possibleMounts>
           <li>
             <key>Horse</key>
-            <value>100</value>
+            <value>1</value>
           </li>
         </possibleMounts>
 		  </li>
