@@ -19,6 +19,10 @@
     <li>/</li>
     <li>1.6</li>
     <li IfModActive="Ludeon.Rimworld.Royalty">Royalty</li>
-		<li IfModActive="MemeGoddess.GiddyUp">1.6/Mods/GiddyUp</li>
   </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="Ludeon.Rimworld.Royalty">Royalty</li>
+  </v1.7>
 </loadFolders>
