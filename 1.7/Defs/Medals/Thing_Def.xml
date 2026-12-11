@@ -12,6 +12,7 @@
 	<ThingDef ParentName="ApparelBase" Name="NW_MedalBase" Abstract="True">
 		<thingClass>NapoleonicRim.Medals.RocketMedal</thingClass>
 		<smeltable>false</smeltable>
+		<useHitPoints>false</useHitPoints>
 		<inspectorTabs>
 			<li>NapoleonicRim.Medals.ITab_MedalRecord</li>
 		</inspectorTabs>

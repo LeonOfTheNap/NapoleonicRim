@@ -655,10 +655,23 @@ namespace NapoleonicRim.Medals
             if (!typeof(RocketMedal).IsAssignableFrom(apparel.thingClass)) return;
 
             if (RitualOutcomeEffectWorkerAwardMedal.ApplyingCeremonyAward) return;
+            // A medal the pawn already wears must never fail this check. The game re-runs it whenever
+            // the pawn's health changes (downed, surgery, healing on a caravan) and drops any worn
+            // apparel that fails, which made awarded medals fall off outside the ceremony.
+            if (PawnWearsMedalDef(p, apparel)) return;
             if (PawnOwnsBiocodedMedalDef(p, apparel)) return;
 
             if (MedalMod.Settings.MedalsRequireCeremony && !MedalMod.CheckRitualStatus(p))
                 __result = false;
+        }
+
+        private static bool PawnWearsMedalDef(Pawn p, ThingDef apparelDef)
+        {
+            var worn = p.apparel?.WornApparel;
+            if (worn == null) return false;
+            for (var i = 0; i < worn.Count; i++)
+                if (worn[i].def == apparelDef) return true;
+            return false;
         }
 
         private static bool PawnOwnsBiocodedMedalDef(Pawn p, ThingDef apparelDef)
