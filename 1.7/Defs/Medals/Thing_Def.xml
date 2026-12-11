@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ApparelLayerDef>
+		<defName>NW_MedalLayer</defName>
+		<label>medals</label>
+		<drawOrder>350</drawOrder>
+	</ApparelLayerDef>
+
+	<!--  BASE  -->
+
+	<ThingDef ParentName="ApparelBase" Name="NW_MedalBase" Abstract="True">
+		<thingClass>NapoleonicRim.Medals.RocketMedal</thingClass>
+		<smeltable>false</smeltable>
+		<useHitPoints>false</useHitPoints>
+		<inspectorTabs>
+			<li>NapoleonicRim.Medals.ITab_MedalRecord</li>
+		</inspectorTabs>
+		<comps Inherit="False">
+			<li Class="CompProperties_Forbiddable"/>
+			<li Class="CompProperties_Biocodable"/>
+		</comps>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>0.75</drawSize>
+		</graphicData>
+		<equippedStatOffsets>
+			<PawnBeauty>0.1</PawnBeauty>
+		</equippedStatOffsets>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<WorkToMake>10000</WorkToMake>
+			<Mass>0.01</Mass>
+			<EquipDelay>0.5</EquipDelay>
+			<DeteriorationRate>0</DeteriorationRate>
+			<Flammability>0</Flammability>
+			<Bulk MayRequire="CETeam.CombatExtended">0.1</Bulk>
+			<WornBulk MayRequire="CETeam.CombatExtended">0</WornBulk>
+		</statBases>
+		<thingCategories Inherit="False">
+			<li>NW_Apparel_Medals</li>
+		</thingCategories>
+		<apparel>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<layers>
+				<li>NW_MedalLayer</li>
+			</layers>
+			<bodyPartGroups>
+				<li>Torso</li>
+			</bodyPartGroups>
+		</apparel>
+	</ThingDef>
+
+	<!--  TIER BASES  -->
+
+	<ThingDef ParentName="NW_MedalBase" Name="NW_SimpleMedalBase" Abstract="True">
+		<statBases>
+			<MarketValue>500</MarketValue>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="NW_MedalBase" Name="NW_IntermediateMedalBase" Abstract="True">
+		<statBases>
+			<MarketValue>700</MarketValue>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="NW_MedalBase" Name="NW_AdvancedMedalBase" Abstract="True">
+		<statBases>
+			<MarketValue>1000</MarketValue>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="NW_MedalBase" Name="NW_LegendaryMedalBase" Abstract="True">
+		<statBases>
+			<MarketValue>2500</MarketValue>
+		</statBases>
+	</ThingDef>
+
+</Defs>

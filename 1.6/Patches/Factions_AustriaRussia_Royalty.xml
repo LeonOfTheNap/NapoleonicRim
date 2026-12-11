@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- ========== Keep the Empire hostile-but-not-permanent towards Austria and Russia, as with the other nations ========== -->
+  <!-- Lives in the 1.6/1.7 folders because these factions do not exist in older versions; conditional so it is a no-op without Royalty. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+      <value>
+        <li>Austria</li>
+        <li>Russia</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

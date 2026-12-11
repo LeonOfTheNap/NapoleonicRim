@@ -41,4 +41,34 @@
       </rulesStrings>
     </rulePack>
   </RulePackDef>
+  <RulePackDef>
+    <defName>NamerFactionAustria</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>name-&gt;Infanterieregiment Hoch- und Deutschmeister Nr. 4</li>
+        <li>name-&gt;Infanterieregiment Erzherzog Karl Nr. 3</li>
+        <li>name-&gt;Infanterieregiment Kaiser Nr. 1</li>
+        <li>name-&gt;Infanterieregiment Nr. 14</li>
+        <li>name-&gt;Infanterieregiment Nr. 28</li>
+        <li>name-&gt;Infanterieregiment Nr. 49</li>
+        <li>name-&gt;Kürassierregiment Nr. 4</li>
+        <li>name-&gt;Kürassierregiment Nr. 8</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+  <RulePackDef>
+    <defName>NamerFactionRussia</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>name-&gt;Preobrazhensky Regiment</li>
+        <li>name-&gt;Semyonovsky Regiment</li>
+        <li>name-&gt;Pavlovsky Grenadier Regiment</li>
+        <li>name-&gt;Kexholm Musketeer Regiment</li>
+        <li>name-&gt;Moscow Infantry Regiment</li>
+        <li>name-&gt;Tobolsk Infantry Regiment</li>
+        <li>name-&gt;Smolensk Infantry Regiment</li>
+        <li>name-&gt;Vladimir Infantry Regiment</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
 </Defs>

@@ -120,6 +120,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -204,6 +205,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -319,7 +321,7 @@
   
   <PawnKindDef>
     <defName>NWFrenchCommand</defName>
-    <label>French Colonel</label>
+    <label>French Marshal</label>
     <race>Human</race>
     <combatPower>95</combatPower>
     <backstoryFilters>
@@ -342,9 +344,7 @@
       <max>2000</max>
     </apparelMoney>
     <apparelTags>
-      <li>FrenchLineOfficerBicornApparel</li>
-      <li>FrenchGreandierOfficerApparel</li>
-      <li>FrenchGreandierOfficerBearskinApparel</li>
+      <li>FrenchMarshalApparel</li>
     </apparelTags>
     <weaponMoney>
       <min>1000</min>
@@ -352,12 +352,115 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWFrenchHussar</defName>
+    <label>French Hussar</label>
+    <race>Human</race>
+    <combatPower>80</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>France</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3500</min>
+      <max>3500</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>FrenchHussarApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>2000</min>
+      <max>2000</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>FrenchCav</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWFrenchLancer</defName>
+    <label>French Lancer</label>
+    <race>Human</race>
+    <combatPower>85</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>France</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3500</min>
+      <max>3500</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>FrenchLancerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>2000</min>
+      <max>2000</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>FrenchLancer</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
     <modExtensions>
 		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
 			<mountChance>100</mountChance>
@@ -454,6 +557,97 @@
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
   </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWBritishRifle</defName>
+    <label>British Rifleman</label>
+    <race>Human</race>
+    <combatPower>80</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Britain</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>BritishRifleApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>1000</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>BritishRifle</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWBritishHeavyDragoon</defName>
+    <label>British Heavy Dragoon</label>
+    <race>Human</race>
+    <combatPower>85</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Britain</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3500</min>
+      <max>3500</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>BritishHeavyDragoonApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>2000</min>
+      <max>2000</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>BritishCavalry</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
   
   <PawnKindDef>
     <defName>NWBritishOfficer</defName>
@@ -488,6 +682,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -528,6 +723,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -639,7 +835,7 @@
     <defName>NWPrussianCuirass</defName>
     <label>Prussian Cuirassier - Trooper</label>
     <race>Human</race>
-    <combatPower>90</combatPower>
+    <combatPower>85</combatPower>
     <backstoryFilters>
       <li>
         <categories>
@@ -647,7 +843,7 @@
         </categories>
       </li>
     </backstoryFilters>
-    <defaultFactionType>France</defaultFactionType>
+    <defaultFactionType>Prussia</defaultFactionType>
     <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
     <forceNormalGearQuality>true</forceNormalGearQuality>
     <chemicalAddictionChance>0.08</chemicalAddictionChance>
@@ -720,6 +916,385 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
+    </weaponTags>
+    <factionLeader>true</factionLeader>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>2~6</initialWillRange>
+    <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
+  
+  
+    <!--=============== AUSTRIAN ===============-->
+  
+  
+  <PawnKindDef>
+    <defName>NWAustrianLine</defName>
+    <label>Austrian Line Infantry</label>
+    <race>Human</race>
+    <combatPower>65</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Austria</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>AustrianLineHat</li>
+      <li>AustrianLineApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>700</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>FrenchMusket</li>
+      <li>FrenchMelee</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWAustrianOfficer</defName>
+    <label>Austrian Officer</label>
+    <race>Human</race>
+    <combatPower>70</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Austria</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>AustrianOfficerHat</li>
+      <li>AustrianOfficerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>800</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>Officer</li>
+      <li>OfficerPistol</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>2~6</initialWillRange>
+    <initialResistanceRange>20~26</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWAustrianCuirass</defName>
+    <label>Austrian Cuirassier - Trooper</label>
+    <race>Human</race>
+    <combatPower>90</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Austria</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>4000</min>
+      <max>4000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>AustrianLineHat</li>
+      <li>AustrianCuirassierApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>FrenchHeavyCav</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWAustrianCommand</defName>
+    <label>Austrian Colonel</label>
+    <race>Human</race>
+    <combatPower>80</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Austria</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>AustrianOfficerHat</li>
+      <li>AustrianOfficerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>800</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>Officer</li>
+      <li>OfficerPistol</li>
+    </weaponTags>
+    <factionLeader>true</factionLeader>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>2~6</initialWillRange>
+    <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+		  <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+			<mountChance>100</mountChance>
+        <possibleMounts>
+          <li>
+            <key>Horse</key>
+            <value>1</value>
+          </li>
+        </possibleMounts>
+		  </li>
+	  </modExtensions>
+  </PawnKindDef>
+  
+  
+    <!--=============== RUSSIAN ===============-->
+  
+  
+  <PawnKindDef>
+    <defName>NWRussianLine</defName>
+    <label>Russian Line Infantry</label>
+    <race>Human</race>
+    <combatPower>65</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Russia</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>RussianLineHat</li>
+      <li>RussianLineApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>700</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>FrenchMusket</li>
+      <li>FrenchMelee</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>10~16</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWRussianJuniorOfficer</defName>
+    <label>Russian Junior Officer</label>
+    <race>Human</race>
+    <combatPower>70</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Russia</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>RussianOfficerHat</li>
+      <li>RussianJuniorOfficerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>800</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>Officer</li>
+      <li>OfficerPistol</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>2~6</initialWillRange>
+    <initialResistanceRange>20~26</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWRussianOfficer</defName>
+    <label>Russian Officer</label>
+    <race>Human</race>
+    <combatPower>75</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Russia</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>RussianOfficerHat</li>
+      <li>RussianOfficerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>800</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>Officer</li>
+      <li>OfficerPistol</li>
+    </weaponTags>
+    <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <initialWillRange>2~6</initialWillRange>
+    <initialResistanceRange>20~26</initialResistanceRange>
+  </PawnKindDef>
+
+  <PawnKindDef>
+    <defName>NWRussianCommand</defName>
+    <label>Russian Colonel</label>
+    <race>Human</race>
+    <combatPower>80</combatPower>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <defaultFactionType>Russia</defaultFactionType>
+    <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
+    <forceNormalGearQuality>true</forceNormalGearQuality>
+    <chemicalAddictionChance>0.08</chemicalAddictionChance>
+    <gearHealthRange>
+      <min>0.4</min>
+      <max>1.4</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>3000</min>
+      <max>3000</max>
+    </apparelMoney>
+    <apparelTags>
+      <li>RussianOfficerHat</li>
+      <li>RussianSeniorOfficerApparel</li>
+    </apparelTags>
+    <weaponMoney>
+      <min>800</min>
+      <max>1600</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>

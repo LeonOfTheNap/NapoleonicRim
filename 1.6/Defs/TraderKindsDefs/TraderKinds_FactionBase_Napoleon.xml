@@ -164,4 +164,10 @@
   <TraderKindDef Name="prussiaBase" ParentName="baseStandardTrade">
     <defName>FactionBase_Britain_Standard</defName>
   </TraderKindDef>
+  <TraderKindDef Name="austriaBase" ParentName="baseStandardTrade">
+    <defName>FactionBase_Austria_Standard</defName>
+  </TraderKindDef>
+  <TraderKindDef Name="russiaBase" ParentName="baseStandardTrade">
+    <defName>FactionBase_Russia_Standard</defName>
+  </TraderKindDef>
 </Defs>

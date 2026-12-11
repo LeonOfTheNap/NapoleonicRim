@@ -15,7 +15,7 @@
     <canSiege>true</canSiege>
     <factionIconPath>Things/France/Items/Home</factionIconPath>
     <canStageAttacks>true</canStageAttacks>
-    <leaderTitle>Colonel</leaderTitle>
+    <leaderTitle>Marshal</leaderTitle>
     <caravanTraderKinds>
       <li>Caravan_France_BulkGoods</li>
       <li>Caravan_France_CombatSupplier</li>
@@ -38,6 +38,28 @@
     <allowedCultures>
       <li>French</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Catholicism</ideoName>
+    <ideoDescription>The Roman Catholic faith, restored as the religion of most Frenchmen by Napoleon's Concordat of 1801. Its faithful look to the Pope in Rome and to the sacraments of the Church.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Dieu</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/France/Items/Home</iconPath>
+      </li>
+    </deityPresets>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Proselytizer</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -58,6 +80,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
       <li>
@@ -77,6 +101,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </guards>
       </li>
       <li>
@@ -89,6 +115,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
       <li>
@@ -101,6 +129,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
     </pawnGroupMakers>
@@ -149,6 +179,28 @@
     <allowedCultures>
       <li>British</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Anglicanism</ideoName>
+    <ideoDescription>The Church of England, a Protestant church with the reigning monarch as its Supreme Governor. Its faithful hold to the Book of Common Prayer and to King and country.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>God</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Britain/Items/Home</iconPath>
+      </li>
+    </deityPresets>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">HumanPrimacy</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -165,6 +217,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
@@ -181,6 +235,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </guards>
       </li>
@@ -190,6 +246,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
@@ -199,6 +257,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
@@ -248,6 +308,28 @@
     <allowedCultures>
       <li>German</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Protestantism</ideoName>
+    <ideoDescription>The Lutheran and Reformed churches of Prussia, united under the King in 1817. Its faithful prize scripture, duty and hard work.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Der Herr</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Prussia/Items/Home</iconPath>
+      </li>
+    </deityPresets>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Collectivist</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -299,6 +381,248 @@
           <NWPrussianLandwehr>30</NWPrussianLandwehr>
           <NWPrussianLineInfantry>25</NWPrussianLineInfantry>
           <NWPrussianCuirass>15</NWPrussianCuirass>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+  
+  
+    <!--=============== AUSTRIAN ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Austria</defName>
+    <label>Austrian Regiment</label>
+    <description>An Austrian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>Austrian</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Austria/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Austria_BulkGoods</li>
+      <li>Caravan_Austria_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Austria_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Austria_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionAustria</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>German</li>
+    </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Catholicism</ideoName>
+    <ideoDescription>The Roman Catholic faith of the Habsburg lands, upheld by an emperor who styles himself defender of the Church.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Gott</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Austria/Items/Home</iconPath>
+      </li>
+    </deityPresets>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Proselytizer</li>
+    </forcedMemes>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+  
+  
+    <!--=============== RUSSIAN ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Russia</defName>
+    <label>Russian Regiment</label>
+    <description>A Russian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>Russian</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Russia/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Russia_BulkGoods</li>
+      <li>Caravan_Russia_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Russia_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Russia_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionRussia</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>Russian</li>
+    </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Orthodoxy</ideoName>
+    <ideoDescription>The Russian Orthodox Church, guided by the Holy Synod under the Tsar. Its faithful venerate icons and keep the old liturgy of Byzantium.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Bog</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Russia/Items/Home</iconPath>
+      </li>
+    </deityPresets>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Collectivist</li>
+    </forcedMemes>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
         </options>
       </li>
     </pawnGroupMakers>

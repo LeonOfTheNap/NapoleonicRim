@@ -58,4 +58,10 @@
   <TraderKindDef Name="prussiaVisitor" ParentName="visitorTrader">
     <defName>Visitor_Prussia_Standard</defName>
   </TraderKindDef>
+  <TraderKindDef Name="austriaVisitor" ParentName="visitorTrader">
+    <defName>Visitor_Austria_Standard</defName>
+  </TraderKindDef>
+  <TraderKindDef Name="russiaVisitor" ParentName="visitorTrader">
+    <defName>Visitor_Russia_Standard</defName>
+  </TraderKindDef>
 </Defs>

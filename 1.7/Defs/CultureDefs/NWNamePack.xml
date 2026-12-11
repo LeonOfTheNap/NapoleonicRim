@@ -106,4 +106,40 @@
     </rulePack>
   </RulePackDef>
 
+  
+  <RulePackDef>
+    <defName>RussianNameUtility</defName>
+    <rulePack>
+      <rulesFiles>
+        <li>RussianNameFirstMale->Names/Russian_First_Male</li>
+        <li>RussianNameFirstFemale->Names/Russian_First_Female</li>
+        <li>RussianNameSurnames->Names/Russian_Last</li>
+        <li>RussianNameSurnamesFemale->Names/Russian_Last_Female</li>
+      </rulesFiles>
+    </rulePack>
+  </RulePackDef>
+
+<RulePackDef>
+    <defName>NamerPersonRussianMale</defName>
+    <include>
+      <li>RussianNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[RussianNameFirstMale] [RussianNameSurnames]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>NamerPersonRussianFemale</defName>
+    <include>
+      <li>RussianNameUtility</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_name->[RussianNameFirstFemale] [RussianNameSurnamesFemale]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
 </Defs>
