@@ -44,6 +44,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -84,6 +91,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -126,6 +140,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -168,6 +189,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -210,6 +238,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -413,6 +448,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -453,6 +495,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -493,6 +542,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~5</initialWillRange>
     <initialResistanceRange>15~19</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -591,6 +647,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -633,6 +696,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
   
   <PawnKindDef>
@@ -783,6 +853,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
 
   <PawnKindDef>
@@ -824,6 +901,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
 
   <PawnKindDef>
@@ -975,6 +1059,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>1~3</initialWillRange>
     <initialResistanceRange>10~16</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
 
   <PawnKindDef>
@@ -1016,6 +1107,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
 
   <PawnKindDef>
@@ -1057,6 +1155,13 @@
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
     <initialWillRange>2~6</initialWillRange>
     <initialResistanceRange>20~26</initialResistanceRange>
+    <modExtensions>
+      <!-- Infantry never mount. Giddy-Up only applies a pawnkind's mountChance when it is non-zero,
+           otherwise the chance left over from a previous (cavalry) pawn in the same group carries over. -->
+      <li MayRequire="MemeGoddess.GiddyUp" Class="GiddyUp.CustomMounts">
+        <mountChance>-1</mountChance>
+      </li>
+    </modExtensions>
   </PawnKindDef>
 
   <PawnKindDef>
