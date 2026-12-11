@@ -907,7 +907,7 @@
     <defName>NWPrussianCuirass</defName>
     <label>Prussian Cuirassier - Trooper</label>
     <race>Human</race>
-    <combatPower>90</combatPower>
+    <combatPower>85</combatPower>
     <backstoryFilters>
       <li>
         <categories>
