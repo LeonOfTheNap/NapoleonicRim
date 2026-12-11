@@ -38,6 +38,17 @@
     <allowedCultures>
       <li>French</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Catholicism</ideoName>
+    <ideoDescription>The Roman Catholic faith, restored as the religion of most Frenchmen by Napoleon's Concordat of 1801. Its faithful look to the Pope in Rome and to the sacraments of the Church.</ideoDescription>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Proselytizer</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -157,6 +168,17 @@
     <allowedCultures>
       <li>British</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Anglicanism</ideoName>
+    <ideoDescription>The Church of England, a Protestant church with the reigning monarch as its Supreme Governor. Its faithful hold to the Book of Common Prayer and to King and country.</ideoDescription>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">HumanPrimacy</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -264,6 +286,17 @@
     <allowedCultures>
       <li>German</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Protestantism</ideoName>
+    <ideoDescription>The Lutheran and Reformed churches of Prussia, united under the King in 1817. Its faithful prize scripture, duty and hard work.</ideoDescription>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Collectivist</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -363,6 +396,17 @@
     <allowedCultures>
       <li>German</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Catholicism</ideoName>
+    <ideoDescription>The Roman Catholic faith of the Habsburg lands, upheld by an emperor who styles himself defender of the Church.</ideoDescription>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Proselytizer</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
@@ -462,6 +506,17 @@
     <allowedCultures>
       <li>Russian</li>
     </allowedCultures>
+    <!-- Religion (Ideology DLC): every settlement of this faction shares one fixed ideoligion. -->
+    <fixedIdeo>true</fixedIdeo>
+    <ideoName>Orthodoxy</ideoName>
+    <ideoDescription>The Russian Orthodox Church, guided by the Holy Synod under the Tsar. Its faithful venerate icons and keep the old liturgy of Byzantium.</ideoDescription>
+    <structureMemeWeights>
+      <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
+    </structureMemeWeights>
+    <forcedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Collectivist</li>
+    </forcedMemes>
     <maxPawnCostPerTotalPointsCurve>
       <points>
         <li>(0,35)</li>
