@@ -647,7 +647,7 @@
         </categories>
       </li>
     </backstoryFilters>
-    <defaultFactionType>France</defaultFactionType>
+    <defaultFactionType>Prussia</defaultFactionType>
     <backstoryCryptosleepCommonality>1</backstoryCryptosleepCommonality>
     <forceNormalGearQuality>true</forceNormalGearQuality>
     <chemicalAddictionChance>0.08</chemicalAddictionChance>
@@ -851,6 +851,7 @@
       <max>4000</max>
     </apparelMoney>
     <apparelTags>
+      <li>AustrianLineHat</li>
       <li>AustrianCuirassierApparel</li>
     </apparelTags>
     <weaponMoney>
