@@ -15,7 +15,7 @@
     <canSiege>true</canSiege>
     <factionIconPath>Things/France/Items/Home</factionIconPath>
     <canStageAttacks>true</canStageAttacks>
-    <leaderTitle>Colonel</leaderTitle>
+    <leaderTitle>Marshal</leaderTitle>
     <caravanTraderKinds>
       <li>Caravan_France_BulkGoods</li>
       <li>Caravan_France_CombatSupplier</li>

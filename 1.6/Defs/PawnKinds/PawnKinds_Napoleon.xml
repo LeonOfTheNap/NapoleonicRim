@@ -319,7 +319,7 @@
   
   <PawnKindDef>
     <defName>NWFrenchCommand</defName>
-    <label>French Colonel</label>
+    <label>French Marshal</label>
     <race>Human</race>
     <combatPower>95</combatPower>
     <backstoryFilters>

@@ -737,20 +737,25 @@
     </apparel>
   </ThingDef>
   
-  <!-- Marshal: not craftable (ApparelBase, no recipe) and tagged only for the French faction leader. -->
-  <ThingDef ParentName="ApparelBase">
+  <!-- Marshal: craftable, but tagged only for the French faction leader so no other pawn spawns in it. -->
+  <ThingDef ParentName="HatMakeableBase">
     <defName>NW_Apparel_FrenchMarshalBicorn</defName>
     <label>Marshal's Bicorn</label>
     <description>A gold-trimmed bicorn reserved for a Marshal of the Empire.</description>
     <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <costList>
+      <Cloth>30</Cloth>
+      <Gold>5</Gold>
+    </costList>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchMarshal/Head/Head</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-    <thingCategories>
-      <li>Headgear</li>
-    </thingCategories>
     <statBases>
+      <WorkToMake>3500</WorkToMake>
       <MaxHitPoints>120</MaxHitPoints>
       <MarketValue>250</MarketValue>
       <Insulation_Cold>6</Insulation_Cold>
@@ -772,11 +777,19 @@
     </apparel>
   </ThingDef>
   
-  <ThingDef ParentName="ApparelBase">
+  <ThingDef ParentName="ApparelMakeableBase">
     <defName>NW_Apparel_FrenchMarshalUniform</defName>
     <label>Marshal's Uniform</label>
-    <description>The embroidered uniform of a Marshal of the Empire. Too finely made to be copied in a colony workshop. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The embroidered uniform of a Marshal of the Empire. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
     <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <costList>
+      <Cloth>100</Cloth>
+      <Gold>15</Gold>
+    </costList>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchMarshal/Chest/Chest</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -785,6 +798,7 @@
       <li>Apparel</li>
     </thingCategories>
     <statBases>
+      <WorkToMake>12000</WorkToMake>
       <MaxHitPoints>400</MaxHitPoints>
       <MarketValue>900</MarketValue>
       <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
