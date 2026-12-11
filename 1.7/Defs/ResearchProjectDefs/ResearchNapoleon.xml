@@ -69,4 +69,17 @@
       <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>NapoleonicArtillery</defName>
+    <label>Napoleonic artillery</label>
+    <techLevel>Medieval</techLevel>
+    <description>Casting and crewing smoothbore field guns, along with the round shot and canister they fire.</description>
+    <baseCost>1200</baseCost>
+    <tab>NapoleonicEra</tab>
+    <researchViewX>1</researchViewX>
+    <researchViewY>2</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
 </Defs>

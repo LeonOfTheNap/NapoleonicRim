@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ================= Napoleonic field cannon ================= -->
+  <!-- Direct-fire, manned, short range. Two loadable shot types:
+       round shot (solid ball) and canister (bursts into a cone of balls, via Vanilla Expanded Framework). -->
+
+  <ThingCategoryDef>
+    <defName>NW_CannonShot</defName>
+    <label>cannon shot</label>
+    <parent>Manufactured</parent>
+  </ThingCategoryDef>
+
+  <!-- Turret building -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>NW_Turret_Cannon</defName>
+    <label>6-pounder field cannon</label>
+    <description>A bronze 6-pounder field gun on a wooden carriage, the workhorse of Napoleonic artillery. It must be crewed and loaded by hand. Fires solid round shot that tears through ranks of men, or canister that turns it into a giant shotgun at close range. Short-ranged and slow to reload.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/NW_CannonBase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <damageData>
+        <rect>(0.38,0.2,0.56375,0.8)</rect>
+        <cornerTL>Damage/Corner</cornerTL>
+      </damageData>
+      <shadowData>
+        <offset>(-0.13,-0.87,-0.1)</offset>
+        <volume>(0.5,0.4,1.05)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Weapons/Cannon/NW_Cannon_UI</uiIconPath>
+    <uiIconScale>0.9</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <stealable>false</stealable>
+    <size>(1,1)</size>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <tickerType>Normal</tickerType>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <costList>
+      <Steel>150</Steel>
+      <WoodLog>60</WoodLog>
+    </costList>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+      <WorkToBuild>9000</WorkToBuild>
+      <Mass>60</Mass>
+      <Beauty>-10</Beauty>
+    </statBases>
+    <inspectorTabs>
+      <li>ITab_Shells</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_Mannable">
+        <manWorkType>Violent</manWorkType>
+      </li>
+    </comps>
+    <building>
+      <turretGunDef>NW_Gun_Cannon</turretGunDef>
+      <turretBurstWarmupTime>3</turretBurstWarmupTime>
+      <turretBurstCooldownTime>12</turretBurstCooldownTime>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>NapoleonicArtillery</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- Gun on top of the turret -->
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>NW_Gun_Cannon</defName>
+    <label>field cannon</label>
+    <description>The barrel of a 6-pounder field cannon.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/NW_Cannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <recoilPower>2</recoilPower>
+    <statBases>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>12</RangedWeapon_Cooldown>
+      <Mass>40</Mass>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_ChangeableProjectile" />
+    </comps>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>NW_Bullet_RoundShot</defaultProjectile>
+        <warmupTime>3</warmupTime>
+        <minRange>3</minRange>
+        <range>26</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Cannon_Bullet</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>16</muzzleFlashScale>
+      </li>
+    </verbs>
+    <building>
+      <fixedStorageSettings>
+        <filter>
+          <categories>
+            <li>NW_CannonShot</li>
+          </categories>
+        </filter>
+      </fixedStorageSettings>
+      <defaultStorageSettings>
+        <filter>
+          <categories>
+            <li>NW_CannonShot</li>
+          </categories>
+        </filter>
+      </defaultStorageSettings>
+    </building>
+  </ThingDef>
+
+  <!-- ================= Ammunition (items) ================= -->
+
+  <ThingDef ParentName="MakeableShellBase">
+    <defName>NW_Shell_RoundShot</defName>
+    <label>round shot</label>
+    <description>A solid iron cannonball. Fired low and flat, it ploughs through anything in its path.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/Shot/Standard</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <thingCategories Inherit="False">
+      <li>NW_CannonShot</li>
+    </thingCategories>
+    <projectileWhenLoaded>NW_Bullet_RoundShot</projectileWhenLoaded>
+    <costList>
+      <Steel>10</Steel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>NapoleonicArtillery</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>ElectricSmithy</li>
+        <li>FueledSmithy</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef ParentName="MakeableShellBase">
+    <defName>NW_Shell_Canister</defName>
+    <label>canister shot</label>
+    <description>A tin can packed with iron balls. When fired it bursts at the muzzle and sprays its contents in a cone, shredding infantry at close range. Useless against walls.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/Shot/Cannister</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <thingCategories Inherit="False">
+      <li>NW_CannonShot</li>
+    </thingCategories>
+    <projectileWhenLoaded>NW_Bullet_Canister</projectileWhenLoaded>
+    <costList>
+      <Steel>8</Steel>
+      <Cloth>5</Cloth>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisite>NapoleonicArtillery</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>ElectricSmithy</li>
+        <li>FueledSmithy</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <!-- ================= Projectiles ================= -->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NW_Bullet_RoundShot</defName>
+    <label>cannonball</label>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/NWCannonballFired</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>60</damageAmountBase>
+      <armorPenetrationBase>0.8</armorPenetrationBase>
+      <stoppingPower>3</stoppingPower>
+      <speed>45</speed>
+    </projectile>
+  </ThingDef>
+
+  <!-- Canister: flies a short way, then bursts into a cone of balls (VEF Projectile_Shrapnel). -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>NW_Bullet_Canister</defName>
+    <label>canister</label>
+    <thingClass>VEF.Weapons.Projectile_Shrapnel</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/NWCannonballTinyFired</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="VEF.Weapons.ProjectileProperties_Shrapnel">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <speed>50</speed>
+      <soundExplode>Shot_Shotgun</soundExplode>
+      <shrapnelProjectile>NW_Bullet_CanisterBall</shrapnelProjectile>
+      <shrapnelCount>14</shrapnelCount>
+      <angleVariance>15</angleVariance>
+      <!-- Larger than the cannon's range, so it always bursts right after leaving the muzzle. -->
+      <shrapnelRange>40</shrapnelRange>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>NW_Bullet_CanisterBall</defName>
+    <label>canister ball</label>
+    <thingClass>VEF.Weapons.Projectile_ShrapnelPiece</thingClass>
+    <graphicData>
+      <texPath>Things/Weapons/Cannon/NWCannonballTinyFired</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationBase>0.15</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>55</speed>
+    </projectile>
+  </ThingDef>
+
+</Defs>
