@@ -212,4 +212,18 @@
 	<TraderKindDef Name="prussianArms" ParentName="armsTraderNapoleon">
 		<defName>Caravan_Prussia_CombatSupplier</defName>
 	  </TraderKindDef>
+	
+	<TraderKindDef Name="austrianBulk" ParentName="basicTrader">
+		<defName>Caravan_Austria_BulkGoods</defName>
+	 </TraderKindDef>
+	<TraderKindDef Name="austrianArms" ParentName="armsTraderNapoleon">
+		<defName>Caravan_Austria_CombatSupplier</defName>
+	  </TraderKindDef>
+	
+	<TraderKindDef Name="russianBulk" ParentName="basicTrader">
+		<defName>Caravan_Russia_BulkGoods</defName>
+	 </TraderKindDef>
+	<TraderKindDef Name="russianArms" ParentName="armsTraderNapoleon">
+		<defName>Caravan_Russia_CombatSupplier</defName>
+	  </TraderKindDef>
 </Defs>

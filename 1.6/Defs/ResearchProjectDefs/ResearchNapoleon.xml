@@ -43,4 +43,30 @@
       <li>Smithing</li>
     </prerequisites>
   </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>AustrianEarlyTechnology</defName>
+    <label>Austrian Early Technology</label>
+    <techLevel>Medieval</techLevel>
+    <description>The first path down the Austrian line of technology. Developments include the white line uniform and the cuirassier's breastplate. Further development down this line will result in cavalry technology and cannon technology.</description>
+    <baseCost>750</baseCost>
+    <tab>NapoleonicEra</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>3</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>RussianEarlyTechnology</defName>
+    <label>Russian Early Technology</label>
+    <techLevel>Medieval</techLevel>
+    <description>The first path down the Russian line of technology. Developments include the green line uniform and officers' dress. Further development down this line will result in cavalry technology and cannon technology.</description>
+    <baseCost>750</baseCost>
+    <tab>NapoleonicEra</tab>
+    <researchViewX>0</researchViewX>
+    <researchViewY>4</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
 </Defs>

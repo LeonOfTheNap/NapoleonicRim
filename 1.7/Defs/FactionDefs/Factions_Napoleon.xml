@@ -308,4 +308,202 @@
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
   </FactionDef>
+  
+  
+    <!--=============== AUSTRIAN ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Austria</defName>
+    <label>Austrian Regiment</label>
+    <description>An Austrian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>Austrian</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Austria/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Austria_BulkGoods</li>
+      <li>Caravan_Austria_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Austria_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Austria_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionAustria</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>German</li>
+    </allowedCultures>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWAustrianCommand>2</NWAustrianCommand>
+          <NWAustrianOfficer>5</NWAustrianOfficer>
+          <NWAustrianLine>25</NWAustrianLine>
+          <NWAustrianCuirass>12</NWAustrianCuirass>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
+  
+  
+    <!--=============== RUSSIAN ===============-->
+  
+  
+  <FactionDef ParentName="FactionBase">
+    <defName>Russia</defName>
+    <label>Russian Regiment</label>
+    <description>A Russian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions.</description>
+    <pawnsPlural>Russian</pawnsPlural>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>.5</settlementGenerationWeight>
+    <canSiege>true</canSiege>
+    <factionIconPath>Things/Russia/Items/Home</factionIconPath>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>Colonel</leaderTitle>
+    <caravanTraderKinds>
+      <li>Caravan_Russia_BulkGoods</li>
+      <li>Caravan_Russia_CombatSupplier</li>
+    </caravanTraderKinds>
+    <visitorTraderKinds>
+      <li>Visitor_Russia_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>FactionBase_Russia_Standard</li>
+    </baseTraderKinds>
+    <factionNameMaker>NamerFactionRussia</factionNameMaker>
+    <techLevel>Medieval</techLevel>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Outlander</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedCultures>
+      <li>Russian</li>
+    </allowedCultures>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Town_Trader>1</Town_Trader>
+        </traders>
+        <carriers>
+          <Muffalo>1</Muffalo>
+          <Dromedary>1</Dromedary>
+        </carriers>
+        <guards>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <NWRussianCommand>2</NWRussianCommand>
+          <NWRussianOfficer>3</NWRussianOfficer>
+          <NWRussianJuniorOfficer>5</NWRussianJuniorOfficer>
+          <NWRussianLine>30</NWRussianLine>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <allowedArrivalTemperatureRange>
+      <min>-5</min>
+      <max>45</max>
+    </allowedArrivalTemperatureRange>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+  </FactionDef>
 </Defs>

@@ -1045,4 +1045,235 @@
     </apparel>
   </ThingDef>
   
-  </Defs>
+    
+  
+  <!--=============== AUSTRIAN ===============-->
+  
+  <!-- Hats/Headwear -->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_AustrianLineShako</defName>
+    <label>Austrian Line Shako</label>
+    <description>A tall felt shako worn by the white-coated line infantry of the Austrian army.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/Infantry Apparel/Head</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/Infantry Apparel/Head</wornGraphicPath>
+      <tags>
+        <li>AustrianLineHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_AustrianOfficerBicorn</defName>
+    <label>Austrian Officer Bicorn</label>
+    <description>A bicorn worn by officers of the Austrian army.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/Officer Apparel/Head</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/Officer Apparel/Head</wornGraphicPath>
+      <tags>
+        <li>AustrianOfficerHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Torso/Uniforms -->
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_AustrianLine</defName>
+    <label>Austrian Line Uniform</label>
+    <description>Standard white uniform for Austrian line infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/Infantry Apparel/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/Infantry Apparel/Chest</wornGraphicPath>
+      <tags>
+        <li>AustrianLineApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_AustrianOfficer</defName>
+    <label>Austrian Officer Uniform</label>
+    <description>Uniform for officers of the Austrian army, cut finer than that of the rank and file. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/Officer Apparel/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/Officer Apparel/Chest</wornGraphicPath>
+      <tags>
+        <li>AustrianOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_AustrianCuirassier</defName>
+    <label>Austrian Cuirassiers Uniform</label>
+    <description>Standard white uniform for Austrian cuirassiers, worn beneath the cuirass. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/AustrianCuirassier/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/AustrianCuirassier/Chest</wornGraphicPath>
+      <tags>
+        <li>AustrianCuirassierApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCuirTorso">
+    <defName>NW_Apparel_AustrianCuirass</defName>
+    <label>Austrian cuirass</label>
+    <description>A blackened breastplate worn by Austrian heavy cavalry. Unlike their French counterparts, Austrian cuirassiers wore only the front plate.</description>
+    <recipeMaker>
+      <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Austria/Uniforms/AustrianCuirassier/Cuirass</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Austria/Uniforms/AustrianCuirassier/Cuirass</wornGraphicPath>
+      <tags>
+        <li>AustrianCuirassierApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  
+  <!--=============== RUSSIAN ===============-->
+  
+  <!-- Hats/Headwear -->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_RussianLineShako</defName>
+    <label>Russian Line Shako</label>
+    <description>A shako worn by the green-coated line infantry of the Russian army.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianSoldier/Head/Head</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianSoldier/Head/Head</wornGraphicPath>
+      <tags>
+        <li>RussianLineHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_RussianOfficerHat</defName>
+    <label>Russian Officer Hat</label>
+    <description>Headwear worn by officers of the Russian army.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianOfficer/Head/Head</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianOfficer/Head/Head</wornGraphicPath>
+      <tags>
+        <li>RussianOfficerHat</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Torso/Uniforms -->
+  
+  <ThingDef ParentName="NWTorso">
+    <defName>NW_Apparel_RussianLine</defName>
+    <label>Russian Line Uniform - With Pack</label>
+    <description>Standard green uniform for Russian line infantry, with crossbelts and a rolled greatcoat. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianSoldier/Chest/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianSoldier/Chest/Chest</wornGraphicPath>
+      <tags>
+        <li>RussianLineApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_RussianJuniorOfficer</defName>
+    <label>Russian Junior Officer Uniform</label>
+    <description>Uniform for junior officers of the Russian army, marked by plain shoulder straps. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianOfficer/ChestRibbon/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianOfficer/ChestRibbon/Chest</wornGraphicPath>
+      <tags>
+        <li>RussianJuniorOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_RussianOfficer</defName>
+    <label>Russian Officer Uniform</label>
+    <description>Uniform for officers of the Russian army, with a single epaulette. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianOfficer/Chest/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianOfficer/Chest/Chest</wornGraphicPath>
+      <tags>
+        <li>RussianOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWOffTorso">
+    <defName>NW_Apparel_RussianSeniorOfficer</defName>
+    <label>Russian Senior Officer Uniform</label>
+    <description>Uniform for senior officers of the Russian army, with full epaulettes on both shoulders. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Russia/Uniforms/RussianOfficer/ChestShoulderpad/Chest</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Russia/Uniforms/RussianOfficer/ChestShoulderpad/Chest</wornGraphicPath>
+      <tags>
+        <li>RussianSeniorOfficerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+</Defs>
