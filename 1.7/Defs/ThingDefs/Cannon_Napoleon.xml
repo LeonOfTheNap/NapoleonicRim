@@ -15,7 +15,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>NW_Turret_Cannon</defName>
     <label>6-pounder field cannon</label>
-    <description>A bronze 6-pounder field gun on a wooden carriage, the workhorse of Napoleonic artillery. It must be crewed and loaded by hand. Fires solid round shot that tears through ranks of men, or canister that turns it into a giant shotgun at close range. Short-ranged and slow to reload.</description>
+    <description>A bronze 6-pounder field gun on a wooden carriage, the workhorse of Napoleonic artillery. It must be crewed and loaded by hand. Fires solid round shot that tears through ranks of men, or canister that turns it into a giant shotgun at close range. Round shot reaches 30 tiles; canister only 14. Slow to reload.</description>
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <graphicData>
@@ -111,7 +111,7 @@
         <defaultProjectile>NW_Bullet_RoundShot</defaultProjectile>
         <warmupTime>3</warmupTime>
         <minRange>3</minRange>
-        <range>26</range>
+        <range>30</range>
         <burstShotCount>1</burstShotCount>
         <soundCast>Cannon_Bullet</soundCast>
         <soundCastTail>GunTail_Heavy</soundCastTail>
@@ -150,6 +150,13 @@
       <li>NW_CannonShot</li>
     </thingCategories>
     <projectileWhenLoaded>NW_Bullet_RoundShot</projectileWhenLoaded>
+    <techLevel>Medieval</techLevel>
+    <modExtensions>
+      <!-- Gun range while this shot is loaded (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.ShellRangeExtension">
+        <range>30</range>
+      </li>
+    </modExtensions>
     <costList>
       <Steel>10</Steel>
     </costList>
@@ -177,6 +184,13 @@
       <li>NW_CannonShot</li>
     </thingCategories>
     <projectileWhenLoaded>NW_Bullet_Canister</projectileWhenLoaded>
+    <techLevel>Medieval</techLevel>
+    <modExtensions>
+      <!-- Gun range while this shot is loaded (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.ShellRangeExtension">
+        <range>14</range>
+      </li>
+    </modExtensions>
     <costList>
       <Steel>8</Steel>
       <Cloth>5</Cloth>
@@ -239,7 +253,7 @@
       <shrapnelCount>14</shrapnelCount>
       <angleVariance>15</angleVariance>
       <!-- Larger than the cannon's range, so it always bursts right after leaving the muzzle. -->
-      <shrapnelRange>40</shrapnelRange>
+      <shrapnelRange>18</shrapnelRange>
     </projectile>
   </ThingDef>
 

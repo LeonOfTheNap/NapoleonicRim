@@ -139,6 +139,13 @@
       <max>45</max>
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <modExtensions>
+      <!-- Sieges use field cannons; new worlds start the coalition hostile to France (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.NapoleonicFactionExtension">
+        <siegeArtillery>NW_Turret_Cannon</siegeArtillery>
+        <isFrance>true</isFrance>
+      </li>
+    </modExtensions>
   </FactionDef>
   
   
@@ -268,6 +275,12 @@
       <max>45</max>
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <modExtensions>
+      <!-- Sieges use field cannons; new worlds start the coalition hostile to France (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.NapoleonicFactionExtension">
+        <siegeArtillery>NW_Turret_Cannon</siegeArtillery>
+      </li>
+    </modExtensions>
   </FactionDef>
   
   
@@ -389,6 +402,12 @@
       <max>45</max>
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <modExtensions>
+      <!-- Sieges use field cannons; new worlds start the coalition hostile to France (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.NapoleonicFactionExtension">
+        <siegeArtillery>NW_Turret_Cannon</siegeArtillery>
+      </li>
+    </modExtensions>
   </FactionDef>
   
   
@@ -510,6 +529,12 @@
       <max>45</max>
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <modExtensions>
+      <!-- Sieges use field cannons; new worlds start the coalition hostile to France (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.NapoleonicFactionExtension">
+        <siegeArtillery>NW_Turret_Cannon</siegeArtillery>
+      </li>
+    </modExtensions>
   </FactionDef>
   
   
@@ -631,5 +656,11 @@
       <max>45</max>
     </allowedArrivalTemperatureRange>
     <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <modExtensions>
+      <!-- Sieges use field cannons; new worlds start the coalition hostile to France (code in Source/NapoleonicRim). -->
+      <li Class="NapoleonicRim.NapoleonicFactionExtension">
+        <siegeArtillery>NW_Turret_Cannon</siegeArtillery>
+      </li>
+    </modExtensions>
   </FactionDef>
 </Defs>
