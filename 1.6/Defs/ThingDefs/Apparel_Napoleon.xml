@@ -697,7 +697,270 @@
   </ThingDef>
   
   
-  <!--=============== BRITISH ===============-->
+  
+  
+  <!--=============== FRENCH (cavalry & marshal) ===============-->
+  
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_FrenchLancerCzapka</defName>
+    <label>French Lancer Czapka</label>
+    <description>A square-topped czapka worn by the lancers of the French army.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLancer/Head</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLancer/Head</wornGraphicPath>
+      <tags>
+        <li>FrenchLancerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_FrenchLancerKurtka</defName>
+    <label>French Lancer Kurtka</label>
+    <description>The double-breasted kurtka of the French lancers, cut for long hours in the saddle. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchLancer/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/France/Uniforms/FrenchLancer/Coat</wornGraphicPath>
+      <tags>
+        <li>FrenchLancerApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <!-- Marshal: not craftable (ApparelBase, no recipe) and tagged only for the French faction leader. -->
+  <ThingDef ParentName="ApparelBase">
+    <defName>NW_Apparel_FrenchMarshalBicorn</defName>
+    <label>Marshal's Bicorn</label>
+    <description>A gold-trimmed bicorn reserved for a Marshal of the Empire.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchMarshal/Head/Head</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories>
+      <li>Headgear</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <MarketValue>250</MarketValue>
+      <Insulation_Cold>6</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <Mass>0.4</Mass>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <wornGraphicPath>Things/France/Uniforms/FrenchMarshal/Head/Head</wornGraphicPath>
+      <tags>
+        <li>FrenchMarshalApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="ApparelBase">
+    <defName>NW_Apparel_FrenchMarshalUniform</defName>
+    <label>Marshal's Uniform</label>
+    <description>The embroidered uniform of a Marshal of the Empire. Too finely made to be copied in a colony workshop. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <techLevel>Medieval</techLevel>
+    <graphicData>
+      <texPath>Things/France/Uniforms/FrenchMarshal/Chest/Chest</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <MarketValue>900</MarketValue>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <Insulation_Cold>8</Insulation_Cold>
+      <Insulation_Heat>4</Insulation_Heat>
+      <Mass>12</Mass>
+      <EquipDelay>8</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <SocialImpact>0.15</SocialImpact>
+    </equippedStatOffsets>
+    <apparel>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/France/Uniforms/FrenchMarshal/Chest/Chest</wornGraphicPath>
+      <tags>
+        <li>FrenchMarshalApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  
+  <!--=============== CIVILIAN ===============-->
+  <!-- White textures, tinted by the stuff they are made from. Values follow the vanilla collar shirt / cowboy hat. -->
+  
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>NW_Apparel_FormalShirt</defName>
+    <label>formal shirt</label>
+    <description>A fine linen shirt with a ruffled jabot, as worn under a gentleman's coat.</description>
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Civilian/FormalShirt/FormalShirt_Bouvreuil_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>40</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>2700</WorkToMake>
+      <Mass>0.25</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+      </bodyPartGroups>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <wornGraphicPath>Things/Civilian/FormalShirt/FormalShirt_Bouvreuil</wornGraphicPath>
+      <tags>
+        <li>NWCivilian</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>NW_Apparel_FormalVest</defName>
+    <label>formal waistcoat</label>
+    <description>A tailored waistcoat, worn over a shirt by gentlemen of the era.</description>
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>210</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Civilian/FormalVest/FormalVest_Bouvreuil_Male_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>35</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>3000</WorkToMake>
+      <Mass>0.4</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <wornGraphicPath>Things/Civilian/FormalVest/FormalVest_Bouvreuil</wornGraphicPath>
+      <tags>
+        <li>NWCivilian</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+  </ThingDef>
+  
+  <ThingDef ParentName="HatMakeableBase">
+    <defName>NW_Apparel_TopHat</defName>
+    <label>top hat</label>
+    <description>A tall, flat-crowned hat, the mark of a fashionable gentleman.</description>
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>220</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Civilian/FormalHat/FormalHat_Bouvreuil_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>25</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+      <li>Leathery</li>
+    </stuffCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToMake>1800</WorkToMake>
+      <Mass>0.2</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.10</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <wornGraphicPath>Things/Civilian/FormalHat/FormalHat_Bouvreuil</wornGraphicPath>
+      <tags>
+        <li>NWCivilian</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+  </ThingDef>
+  
+
+    <!--=============== BRITISH ===============-->
   
   
   

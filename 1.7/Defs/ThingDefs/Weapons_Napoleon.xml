@@ -543,6 +543,55 @@
     </weaponTags>
   </ThingDef>
   
+  <!-- French Lance -->
+  <ThingDef ParentName="BaseNapoleonMeleeWeapon">
+    <defName>FrenchLance</defName>
+    <label>French Cavalry Lance</label>
+    <description>A long ash-shafted lance with a steel head and pennon, carried by French lancers. Devastating on the charge, but slow to recover between thrusts.</description>
+    <graphicData>
+      <texPath>Things/France/Weapons/Lance</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.6</drawSize>
+    </graphicData>
+    <equippedAngleOffset>-65</equippedAngleOffset>
+    <costStuffCount>60</costStuffCount>
+    <costList>
+      <WoodLog>25</WoodLog>
+    </costList>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <statBases>
+      <WorkToMake>16000</WorkToMake>
+      <Mass>3.5</Mass>
+      <MarketValue>480</MarketValue>
+    </statBases>
+    <tools>
+      <li>
+        <label>shaft</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.4</cooldownTime>
+      </li>
+      <li>
+        <label>point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>23</power>
+        <cooldownTime>2.6</cooldownTime>
+        <armorPenetration>0.45</armorPenetration>
+      </li>
+    </tools>
+    <recipeMaker>
+      <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <weaponTags>
+      <li>FrenchLancer</li>
+    </weaponTags>
+  </ThingDef>
   <!-- Officer Sword -->
   
   <ThingDef ParentName="BaseNapoleonMeleeWeapon">

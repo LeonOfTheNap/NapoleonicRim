@@ -58,6 +58,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
       <li>
@@ -77,6 +79,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </guards>
       </li>
       <li>
@@ -89,6 +93,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
       <li>
@@ -101,6 +107,8 @@
           <NWFrenchLine>10</NWFrenchLine>
           <NWFrenchCuirassOfficer>1</NWFrenchCuirassOfficer>
           <NWFrenchCuirass>10</NWFrenchCuirass>
+          <NWFrenchHussar>8</NWFrenchHussar>
+          <NWFrenchLancer>8</NWFrenchLancer>
         </options>
       </li>
     </pawnGroupMakers>
