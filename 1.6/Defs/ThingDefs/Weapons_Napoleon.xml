@@ -818,6 +818,7 @@
     </recipeMaker>
     <weaponTags>
       <li>BritishSkirmish</li>
+      <li>BritishRifle</li>
     </weaponTags>
   </ThingDef>
   

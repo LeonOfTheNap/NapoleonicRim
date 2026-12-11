@@ -173,6 +173,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
@@ -189,6 +191,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </guards>
       </li>
@@ -198,6 +202,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
@@ -207,6 +213,8 @@
           <NWBritishCommand>1</NWBritishCommand>
           <NWBritishOfficer>5</NWBritishOfficer>
           <NWBritishLight>10</NWBritishLight>
+          <NWBritishRifle>6</NWBritishRifle>
+          <NWBritishHeavyDragoon>8</NWBritishHeavyDragoon>
           <NWBritishLine>20</NWBritishLine>
         </options>
       </li>
