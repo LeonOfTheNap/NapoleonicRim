@@ -284,7 +284,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_FrenchLineShako</defName>
     <label>French Line Shako</label>
-    <description>A soft, thick hat designed for French line infantry.</description>
+    <description>A black felt shako with a brass eagle plate and tricolour cockade, issued to the fusiliers of the French line infantry from 1806. It gives little protection, but marks its wearer as a soldier of the Grande Armée.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchLine/FrenchShako</texPath>
     </graphicData>
@@ -299,7 +299,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_FrenchLightShako</defName>
     <label>French Light Shako</label>
-    <description>A soft, thick hat designed for French light infantry.</description>
+    <description>A shako of the French light infantry, trimmed with a green plume and cords to set the chasseurs and voltigeurs apart from the line. Light enough to wear on long skirmishing marches.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchLight/LightShako</texPath>
     </graphicData>
@@ -315,7 +315,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_FrenchLineOfficerBicorn</defName>
     <label>French Line Officer Bicorn</label>
-    <description>A bicorn hat made for the french line infantry officers.</description>
+    <description>A black bicorn with gold edging and a tricolour cockade, worn by officers of the French line infantry so their men could find them in the smoke.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchLineOfficer/Hat</texPath>
     </graphicData>
@@ -336,7 +336,7 @@
   <ThingDef ParentName="NWGrenadier">
     <defName>NW_Apparel_FrenchGrenadierBearskin</defName>
     <label>French Grenadier Bearskin</label>
-    <description>A big, fuzzy hat made for Napoleon's finest!</description>
+    <description>A towering bearskin with a red plume and brass front plate, worn by French grenadiers. It adds a hand's breadth to its wearer's height and was meant to intimidate the enemy as much as to protect.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchGrenadier/FrenchBearskin</texPath>
     </graphicData>
@@ -354,7 +354,7 @@
   <ThingDef ParentName="NWGrenadier">
     <defName>NW_Apparel_FrenchGrenadierOfficerBearskin</defName>
     <label>French Grenadier Officer Bearskin</label>
-    <description>A big, fuzzy hat made for Napoleon's finest!</description>
+    <description>A grenadier bearskin finished with gold cords and a taller plume, reserved for the officers who lead Napoleon's elite companies.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchGrenadierOfficer/FrBearskinOf</texPath>
     </graphicData>
@@ -372,7 +372,7 @@
   <ThingDef ParentName="NWHelmet">
     <defName>NW_Apparel_FrenchCuirassierHelmet</defName>
     <label>French Cuirassier Helmet</label>
-    <description>A helmet made for french heavy cavalry, called Cuirassier because of the Cuirass they wore during combat.</description>
+    <description>A steel cuirassier helmet with a brass crest and horsehair mane. The crest turns aside downward sabre cuts, making it one of the few headgear pieces of the era that actually protects.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelm</texPath>
     </graphicData>
@@ -387,7 +387,7 @@
   <ThingDef ParentName="NWHelmet">
     <defName>NW_Apparel_FrenchCuirassierOfficerHelmet</defName>
     <label>French Cuirassier Officer Helmet</label>
-    <description>A helmet made for french heavy cavalry Officer called Cuirassier because of the Cuirass they wore during combat.</description>
+    <description>An officer's cuirassier helmet with finer brasswork and a plume. It protects as well as the trooper's version and makes its wearer easy to rally around.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchCuirassier/CuirassierHelmW</texPath>
     </graphicData>
@@ -402,7 +402,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_FrenchHussarShako</defName>
     <label>French Hussar Shako</label>
-    <description>A soft, thick hat designed for French hussars.</description>
+    <description>A tall, flared shako worn by the French hussars, the dashing light cavalry famed for their bravado. Decorated with cords and a tall plume.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/FrenchHussar/Hat</texPath>
     </graphicData>
@@ -420,7 +420,7 @@
   <ThingDef ParentName="NWGrenadier">
     <defName>NW_Apparel_FrenchNapoleonBicorn</defName>
     <label>Napoleon's Bicorn</label>
-    <description>Napoleon's bicorn. It wasn't usually the standard to wear the bicorn sideways but Napoleon made it his thing!</description>
+    <description>Napoleon's own grey-black bicorn, worn sideways ('en bataille') so it could be recognised at a glance across the battlefield. Plain by design, as befits an Emperor who needs no gold to be noticed.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/NapoleonUniform/Head</texPath>
     </graphicData>
@@ -448,7 +448,7 @@
    <ThingDef ParentName="HatMakeableBase">
     <defName>NW_Apparel_NapoleonsCrown</defName>
     <label>Napoleon's Crown</label>
-    <description>A crown made for Napoleon's Coronation. It was the one he picked up from the gutter!</description>
+    <description>The laurel crown of gold leaves Napoleon placed on his own head at his coronation in Notre-Dame in 1804. A symbol of empire, not of war.</description>
     <graphicData>
       <texPath>Things/France/Uniforms/NapoleonCrown/Head</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -497,7 +497,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_FrenchLine</defName>
     <label>French Line Infantry Uniform</label>
-    <description>Standard uniform for French line infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The blue habit-veste of the French line infantry, with white facings, crossbelts and a calfskin pack for rations, bedroll and spare cartridges. The wool layers soften blunt blows, but musket balls and blades pass straight through.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -515,7 +515,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_FrenchLight</defName>
     <label>French Light Infantry Tunic</label>
-    <description>Standard uniform for French light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The all-blue uniform of the French light infantry, cut shorter than the line coat to allow freedom of movement when skirmishing. The wool layers soften blunt blows, but offer no real defence against shot or steel.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -533,7 +533,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_FrenchLineOfficerApparel</defName>
     <label>French Line Officer Uniform</label>
-    <description>A uniform made out of the best french fabrics to suit the Officer of the infantry.</description>
+    <description>A French line officer's coat of fine blue cloth with gold epaulettes and buttons. Better tailored than the men's uniforms, it is just as useless against a musket ball.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -550,8 +550,8 @@
   
   <ThingDef ParentName="NWGrenTorso">
     <defName>NW_Apparel_FrenchGrenadierApparel</defName>
-    <label>French Grenadier's Unfirom</label>
-    <description>Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest!</description>
+    <label>French Grenadier Uniform</label>
+    <description>The heavy blue coat of the French grenadiers, with red epaulettes and turnbacks. Grenadiers were picked for size and courage, and the uniform's thick wool helps them shrug off pain that would stop lesser men.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -569,7 +569,7 @@
    <ThingDef ParentName="NWGrenTorso">
     <defName>NW_Apparel_FrenchGrenadierOfficerApparel</defName>
     <label>French Grenadier Officer Uniform</label>
-    <description>Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest!</description>
+    <description>A grenadier officer's coat with gold epaulettes and lace. Like the men's uniform, its heavy cut steadies the wearer against pain in the thick of the fighting.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -588,8 +588,8 @@
 	
   <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_FrenchHussarsOveralls</defName>
-    <label>French Hussars's Overalls</label>
-    <description>French overalls worn by the hussars of the Napoleonic period.</description>
+    <label>French Hussar Overalls</label>
+    <description>Tight-fitting breeches and dolman worn by French hussars, heavy with braid. Cut for riding, and tough enough to turn the odd glancing blow.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -608,8 +608,8 @@
 	
   <ThingDef ParentName="NWCavJacket">
     <defName>NW_Apparel_FrenchHussarsJacket</defName>
-    <label>French Hussars's Jacket</label>
-    <description>French jacket worn by the hussars of the Napoleonic period.</description>
+    <label>French Hussar Pelisse</label>
+    <description>The pelisse, a fur-trimmed jacket worn slung over the left shoulder by French hussars. It doubles as a cape against glancing sabre cuts and as a coat on cold nights.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -627,7 +627,7 @@
   <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_FrenchCuirassOveralls</defName>
     <label>French Cuirassier's Overalls</label>
-    <description>French overalls worn by the cuirassiers of the Napoleonic period to make wearing the Cuirass a bit more comofrtable.</description>
+    <description>The padded coat and riding breeches French cuirassiers wore beneath their armour, so the steel would not chafe on a long day in the saddle.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -645,7 +645,7 @@
     <ThingDef ParentName="NWRoyalTorso">
     <defName>NW_Apparel_FrenchNapoleonsUniform</defName>
     <label>Napoleon's Uniform - Blue</label>
-    <description>Napoleon's personal uniform, worn by him everywhere.</description>
+    <description>The blue uniform of a colonel of the Grenadiers of the Imperial Guard, which Napoleon wore on Sundays and for reviews. Its presence alone inspires those around it.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -663,7 +663,7 @@
   <ThingDef ParentName="NWRoyalTorso">
     <defName>NW_Apparel_FrenchNapoleonsUniformGreen</defName>
     <label>Napoleon's Uniform - Green</label>
-    <description>Napoleon's personal uniform, worn by him everywhere.</description>
+    <description>The green uniform of a colonel of the Chasseurs à Cheval of the Imperial Guard, Napoleon's everyday campaign dress. Its presence alone inspires those around it.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -681,7 +681,7 @@
 	<ThingDef ParentName="NWCuirTorso">
     <defName>NW_Apparel_FrenchCuirass</defName>
     <label>French cuirass</label>
-    <description>An armour piece made for french heavy cavalry called Cuirassiers because of the Cuirass they wore during combat.</description>
+    <description>A polished steel breast and back plate worn by French cuirassiers, the heavy cavalry who took their name from it. It stops sabre cuts and many musket balls, at the cost of weight and speed.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -704,7 +704,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_FrenchLancerCzapka</defName>
     <label>French Lancer Czapka</label>
-    <description>A square-topped czapka worn by the lancers of the French army.</description>
+    <description>A square-topped Polish-style czapka worn by the French lancers, with a brass sunburst plate and tall plume.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -722,7 +722,7 @@
   <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_FrenchLancerKurtka</defName>
     <label>French Lancer Kurtka</label>
-    <description>The double-breasted kurtka of the French lancers, cut for long hours in the saddle. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The double-breasted kurtka of the French lancers, cut short for long hours in the saddle. The wool layers soften blunt blows, but offer no real defence against shot or steel.</description>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -741,7 +741,7 @@
   <ThingDef ParentName="HatMakeableBase">
     <defName>NW_Apparel_FrenchMarshalBicorn</defName>
     <label>Marshal's Bicorn</label>
-    <description>A gold-trimmed bicorn reserved for a Marshal of the Empire.</description>
+    <description>A bicorn edged with white ostrich feathers and gold lace, reserved for a Marshal of the Empire, the highest military rank Napoleon could bestow.</description>
     <techLevel>Medieval</techLevel>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
@@ -780,7 +780,7 @@
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>NW_Apparel_FrenchMarshalUniform</defName>
     <label>Marshal's Uniform</label>
-    <description>The embroidered uniform of a Marshal of the Empire. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>A Marshal of the Empire's dark blue coat, embroidered in gold oak leaves from collar to cuff. It commands respect in any room, but offers no more protection than any other coat.</description>
     <techLevel>Medieval</techLevel>
     <recipeMaker>
       <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
@@ -836,7 +836,7 @@
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>NW_Apparel_FormalShirt</defName>
     <label>formal shirt</label>
-    <description>A fine linen shirt with a ruffled jabot, as worn under a gentleman's coat.</description>
+    <description>A fine linen shirt with a ruffled jabot, worn by gentlemen under a waistcoat and coat. Light and comfortable, but no protection to speak of.</description>
     <techLevel>Medieval</techLevel>
     <recipeMaker>
       <researchPrerequisite>ComplexClothing</researchPrerequisite>
@@ -885,7 +885,7 @@
   <ThingDef ParentName="ApparelMakeableBase">
     <defName>NW_Apparel_FormalVest</defName>
     <label>formal waistcoat</label>
-    <description>A tailored waistcoat, worn over a shirt by gentlemen of the era.</description>
+    <description>A tailored waistcoat, worn over a shirt by gentlemen of the era. It adds a little warmth and a lot of respectability.</description>
     <techLevel>Medieval</techLevel>
     <recipeMaker>
       <researchPrerequisite>ComplexClothing</researchPrerequisite>
@@ -932,7 +932,7 @@
   <ThingDef ParentName="HatMakeableBase">
     <defName>NW_Apparel_TopHat</defName>
     <label>top hat</label>
-    <description>A tall, flat-crowned hat, the mark of a fashionable gentleman.</description>
+    <description>A tall, flat-crowned hat, the mark of a fashionable gentleman of the 1800s. It keeps off the sun and rain, and nothing else.</description>
     <techLevel>Medieval</techLevel>
     <recipeMaker>
       <researchPrerequisite>ComplexClothing</researchPrerequisite>
@@ -983,7 +983,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_BritishLineShako</defName>
     <label>British Line Shako</label>
-    <description>A soft, thick hat designed for British line infantry.</description>
+    <description>The stovepipe shako of the British line infantry, with a brass plate bearing the royal cypher and a white-over-red plume.</description>
 	<recipeMaker>
 		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1004,7 +1004,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_BritishLightShako</defName>
     <label>British Light Shako</label>
-    <description>A soft, thick hat designed for British line infantry.</description>
+    <description>A British light infantry shako with a green plume and bugle-horn badge, worn by the light companies who screened the redcoat line.</description>
 	<recipeMaker>
 		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1025,7 +1025,7 @@
     <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_BritishRifleShako</defName>
     <label>British Rifle Shako</label>
-    <description>A shako made for the British Rifles.</description>
+    <description>A black shako with a dark green plume and bugle-horn badge, worn by the British riflemen. No brass, so nothing catches the light and gives away a marksman's position.</description>
 	<recipeMaker>
 		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1049,7 +1049,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_BritishBicorn</defName>
     <label>British Officer Bicorn</label>
-    <description>A bicorn designed for the British Officer class.</description>
+    <description>A black bicorn worn by British infantry officers, plain except for its black cockade and gold loop.</description>
 	<recipeMaker>
 		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1070,7 +1070,7 @@
   <ThingDef ParentName="NWHelmet">
     <defName>NW_Apparel_BritishHeavyDragoonHelmet</defName>
     <label>Heavy Dragoon Helmet</label>
-    <description>A helmet made for the British heavy dragoons.</description>
+    <description>A brass-crested helmet with a black horsehair mane, worn by British heavy dragoons. The crest gives some protection against downward cuts.</description>
 	<recipeMaker>
 		<researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1093,7 +1093,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_BritishLine</defName>
     <label>British Infantry Uniform</label>
-    <description>Standard uniform for British line infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The red coat of the British line infantry, with regimental facings and white crossbelts. The wool layers soften blunt blows, but musket balls and blades pass straight through.</description>
     <recipeMaker>
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1111,7 +1111,7 @@
     <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_BritishLight</defName>
     <label>British Light Uniform</label>
-    <description>Standard uniform for British light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The red coat of a British light company, with wings on the shoulders to mark the skirmishers. Lighter in cut than the line coat, and no better at stopping a musket ball.</description>
     <recipeMaker>
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1128,8 +1128,8 @@
   
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_BritishOfficer</defName>
-    <label>British Officer uniform</label>
-    <description>British officer uniform, designed to afford a great level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <label>British Officer Uniform</label>
+    <description>A British officer's scarlet coat of fine cloth with gold lace and a crimson sash. Made by a London tailor rather than an army contractor, and just as vulnerable to shot.</description>
     <recipeMaker>
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1147,7 +1147,7 @@
     <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_BritishRifle</defName>
     <label>British Rifle Uniform</label>
-    <description>Standard uniform for British rifles, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark green jacket and black facings of the British rifle regiments. Its colour lets riflemen blend into cover, where the redcoats would stand out.</description>
     <recipeMaker>
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1165,7 +1165,7 @@
     <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_BritishHeavyDragoon</defName>
     <label>British Heavy Dragoon Uniform</label>
-    <description>Standard uniform for British heavy dragoons, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The red coat and white breeches of the British heavy dragoons, who rode big horses and carried the heavy 1796 sword. No armour beneath it, only wool.</description>
     <recipeMaker>
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1188,7 +1188,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_PrussianLandwehrHat</defName>
     <label>Landwehr Cap</label>
-    <description>A soft, thick hat designed for Prussian landwehr.</description>
+    <description>A simple peaked cloth cap with a white tin cross, worn by the Prussian Landwehr, the militia raised in 1813 to drive the French from Germany.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1206,7 +1206,7 @@
     <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_PrussianLineHat</defName>
     <label>Prussian Line Shako</label>
-    <description>A soft, thick hat designed for Prussian line infantry soldier.</description>
+    <description>A black shako with an eagle plate, worn by the Prussian line infantry of the reformed army after 1808.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1224,7 +1224,7 @@
   <ThingDef ParentName="NWHelmet">
     <defName>NW_Apparel_PrussianCuirassierHelmet</defName>
     <label>Prussian Cuirassiers Helmet</label>
-    <description>A helmet made for the Prussian cuirassiers.</description>
+    <description>A black-lacquered leather helmet with a brass comb, worn by Prussian cuirassiers.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1253,7 +1253,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_PrussianLandwehr</defName>
     <label>Prussian Landwehr Tunic - With Pack</label>
-    <description>Standard uniform for Prussian Landwehr, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The plain litewka tunic of the Prussian Landwehr, often home-made and dyed whatever colour the district could manage, with a pack for rations and bedroll. The wool layers soften blunt blows, but offer no real defence against shot or steel.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1271,7 +1271,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_PrussianLandOff</defName>
     <label>Prussian Landwehr Officer</label>
-    <description>Standard uniform for Prussian Landwehr officer, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>A Landwehr officer's tunic, cut a little better than the men's and marked with officer's insignia. Many such officers were local landowners and lawyers, not career soldiers.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1289,7 +1289,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_PrussianLine</defName>
     <label>Prussian Line Uniform</label>
-    <description>Standard uniform for Prussian Line Infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark blue coat of the Prussian line infantry, with coloured collar and cuffs marking the province, and a pack for rations and bedroll. The wool layers soften blunt blows, but musket balls and blades pass straight through.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1307,7 +1307,7 @@
     <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_PrussianCuirassier</defName>
     <label>Prussian Cuirassiers Uniform</label>
-    <description>Standard uniform for Prussian cuirassiers, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The white kollet coat of the Prussian cuirassiers. Unlike their French and Austrian rivals, by 1813 they had given up the breastplate, so the cloth is all that stands between them and the enemy.</description>
     <recipeMaker>
       <researchPrerequisite>PrussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1331,7 +1331,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_AustrianLineShako</defName>
     <label>Austrian Line Shako</label>
-    <description>A tall felt shako worn by the white-coated line infantry of the Austrian army.</description>
+    <description>A tall felt shako worn by the white-coated line infantry of the Austrian army, with a black-and-yellow Habsburg cockade.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1349,7 +1349,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_AustrianOfficerBicorn</defName>
     <label>Austrian Officer Bicorn</label>
-    <description>A bicorn worn by officers of the Austrian army.</description>
+    <description>A black bicorn with gold loop and black-and-gold tassels, worn by officers of the Austrian army.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1369,7 +1369,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_AustrianLine</defName>
     <label>Austrian Line Uniform</label>
-    <description>Standard white uniform for Austrian line infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The famous white coat of the Austrian line infantry, with regimental facings on collar and cuffs. The wool layers soften blunt blows, but musket balls and blades pass straight through.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1387,7 +1387,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_AustrianOfficer</defName>
     <label>Austrian Officer Uniform</label>
-    <description>Uniform for officers of the Austrian army, cut finer than that of the rank and file. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>An Austrian officer's white coat of finer cloth, with a black-and-gold sash. Elegant, and no better than the men's coat against shot.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1405,7 +1405,7 @@
   <ThingDef ParentName="NWCavOverallsTorso">
     <defName>NW_Apparel_AustrianCuirassier</defName>
     <label>Austrian Cuirassiers Uniform</label>
-    <description>Standard white uniform for Austrian cuirassiers, worn beneath the cuirass. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The white coat Austrian cuirassiers wore beneath their breastplate, padded so the steel would not chafe on a long ride.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1423,7 +1423,7 @@
   <ThingDef ParentName="NWCuirTorso">
     <defName>NW_Apparel_AustrianCuirass</defName>
     <label>Austrian cuirass</label>
-    <description>A blackened breastplate worn by Austrian heavy cavalry. Unlike their French counterparts, Austrian cuirassiers wore only the front plate.</description>
+    <description>A blackened steel breastplate worn by Austrian cuirassiers. Unlike the French, the Austrians wore only the front plate, trading protection for a lighter load.</description>
     <recipeMaker>
       <researchPrerequisite>AustrianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1446,7 +1446,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_RussianLineShako</defName>
     <label>Russian Line Shako</label>
-    <description>A shako worn by the green-coated line infantry of the Russian army.</description>
+    <description>A shako worn by the green-coated line infantry of the Russian army, with a brass grenade badge and pompom.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1464,7 +1464,7 @@
   <ThingDef ParentName="NWShako">
     <defName>NW_Apparel_RussianOfficerHat</defName>
     <label>Russian Officer Hat</label>
-    <description>Headwear worn by officers of the Russian army.</description>
+    <description>A Russian officer's shako, distinguished from the men's by its gilt badge and silver-and-black cords.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1484,7 +1484,7 @@
   <ThingDef ParentName="NWTorso">
     <defName>NW_Apparel_RussianLine</defName>
     <label>Russian Line Uniform - With Pack</label>
-    <description>Standard green uniform for Russian line infantry, with crossbelts and a rolled greatcoat. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark green coat of the Russian line infantry, with white crossbelts and a rolled greatcoat over the shoulder for the bitter winters. The wool layers soften blunt blows, but musket balls and blades pass straight through.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1502,7 +1502,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_RussianJuniorOfficer</defName>
     <label>Russian Junior Officer Uniform</label>
-    <description>Uniform for junior officers of the Russian army, marked by plain shoulder straps. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark green coat of a Russian junior officer, marked by plain shoulder straps instead of epaulettes.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1520,7 +1520,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_RussianOfficer</defName>
     <label>Russian Officer Uniform</label>
-    <description>Uniform for officers of the Russian army, with a single epaulette. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark green coat of a Russian officer, with a single gold epaulette marking his rank.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -1538,7 +1538,7 @@
   <ThingDef ParentName="NWOffTorso">
     <defName>NW_Apparel_RussianSeniorOfficer</defName>
     <label>Russian Senior Officer Uniform</label>
-    <description>Uniform for senior officers of the Russian army, with full epaulettes on both shoulders. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through.</description>
+    <description>The dark green coat of a Russian senior officer, with heavy gold epaulettes on both shoulders.</description>
     <recipeMaker>
       <researchPrerequisite>RussianEarlyTechnology</researchPrerequisite>
     </recipeMaker>

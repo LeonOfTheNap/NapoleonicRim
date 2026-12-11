@@ -388,7 +388,7 @@
   <ThingDef ParentName="napoleonBriquet">
     <defName>FrenchBriquet</defName>
     <label>French Infantry Briquet</label>
-    <description>Standard French infantry blade designed as a sidearm in place of the Charleville musket.</description>
+    <description>The short, curved briquet sword carried by French infantrymen as a sidearm. More often used to chop firewood than enemies, but deadly enough at close quarters.</description>
     <graphicData>
       <texPath>Things/France/Weapons/FrenchBriquet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -408,7 +408,7 @@
   <ThingDef ParentName="napoleonBriquet">
     <defName>PrussianBriquet</defName>
     <label>Prussian Briquet</label>
-    <description>Standard Prussian infantry blade designed as a sidearm or infantry officer weapon.</description>
+    <description>A short infantry sabre carried by Prussian infantrymen and NCOs as a sidearm. Plain and sturdy, a tool as much as a weapon.</description>
     <graphicData>
       <texPath>Things/France/Weapons/FrenchBriquet</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -428,7 +428,7 @@
   <ThingDef ParentName="napoleonBriquet">
     <defName>RifleSword</defName>
     <label>British Rifle Sword</label>
-    <description>Standard British blade designed as a sidearm for the rifle company in case of melee danger.</description>
+    <description>The long sword bayonet of the British rifle regiments. It can be fixed to a Baker rifle or used on its own as a short sword when the enemy gets too close.</description>
     <graphicData>
       <texPath>Things/Britain/Weapons/RifleSword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -469,7 +469,7 @@
   <ThingDef ParentName="napoleonSabre">
     <defName>FrenchSabre</defName>
     <label>French Cavalry Sabre</label>
-    <description>Standard French cavalry blade designed as the main weapon for french hussars and other light cavalry units.</description>
+    <description>The curved light cavalry sabre of the French hussars and chasseurs, made for slashing from the saddle at full gallop.</description>
     <graphicData>
       <texPath>Things/France/Weapons/Sabre</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -489,7 +489,7 @@
   <ThingDef ParentName="napoleonHeavySword">
     <defName>FrenchHeavySword</defName>
     <label>French XI Cuirassier Sword</label>
-    <description>A big heavy sword, used by the french heavy cavalry.</description>
+    <description>The long, straight An XI sword of the French cuirassiers. Its point is made for thrusting through an enemy at the charge.</description>
     <graphicData>
       <texPath>Things/France/Weapons/HeavySword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -509,7 +509,7 @@
   <ThingDef ParentName="napoleonHeavySword">
     <defName>SapperAxe</defName>
     <label>Sapper Axe</label>
-    <description>A big, heavy axe designed to tear down enemy defences. Its broad head bites deep into doors and walls, making sappers the first through any fortification.</description>
+    <description>A heavy, long-handled axe carried by sappers, the engineers who cleared obstacles and broke into fortifications. Its broad head bites deep into doors and walls.</description>
     <graphicData>
       <texPath>Things/Weapons/SapperAxe</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -557,7 +557,7 @@
   <ThingDef ParentName="napoleonHeavySword">
     <defName>BritishHeavySword</defName>
     <label>British 1796 Heavy Sword</label>
-    <description>A big heavy sword, used by the british heavy cavalry.</description>
+    <description>The 1796 Pattern heavy cavalry sword, a broad straight blade used by British heavy dragoons. Crude but brutally effective in a cut.</description>
     <graphicData>
       <texPath>Things/Britain/Weapons/1796HeavySword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -626,7 +626,7 @@
   <ThingDef ParentName="BaseNapoleonMeleeWeapon">
     <defName>OfficerSword</defName>
     <label>Officer Sword</label>
-    <description>Standard Officer sword. Exceptionally sharp and extremely well made.</description>
+    <description>A light, finely made officer's sword, balanced for quick cuts. Exceptionally sharp and a mark of rank as much as a weapon.</description>
     <graphicData>
       <texPath>Things/Weapons/OfficerSword</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -715,7 +715,7 @@
   <ThingDef ParentName="napoleonMusket">
     <defName>CharlevilleMusket</defName>
     <label>Charleville Musket</label>
-    <description>Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>The 1777 pattern Charleville musket, the standard firearm of the French infantry throughout the Napoleonic Wars. Reliable, smoothbore and slow to reload. Its soft lead balls leave wounds that often turn septic.</description>
     <graphicData>
       <texPath>Things/France/Weapons/Charleville</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -735,7 +735,7 @@
   <ThingDef ParentName="napoleonLightMusket">
     <defName>CharlevilleMusketLight</defName>
     <label>Charleville Light Musket</label>
-    <description>Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>A shorter, lighter version of the Charleville musket, carried by French light infantry and dragoons. Quicker to handle and slightly more accurate at range than the full-length musket.</description>
     <graphicData>
       <texPath>Things/France/Weapons/CharlevilleCav</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -755,7 +755,7 @@
   <ThingDef ParentName="napoleonMusket">
     <defName>BrownBessMusket</defName>
     <label>Brown Bess Musket</label>
-    <description>Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>The India Pattern Brown Bess, the musket that armed the British redcoat through the Napoleonic Wars. Robust, smoothbore and slow to reload, it was famous for the disciplined volleys British infantry fired with it.</description>
     <graphicData>
       <texPath>Things/Britain/Weapons/BrownBess</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -775,7 +775,7 @@
   <ThingDef ParentName="BaseNapoleonicGun">
     <defName>OfficerPistol</defName>
     <label>Officer's Pistol</label>
-    <description>A flintlock pistol carried by officers as a sidearm. Quick to bring to bear at close quarters, but inaccurate beyond a few paces and slow to reload. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>A flintlock pistol carried by officers as a sidearm. Quick to bring to bear at close quarters, but inaccurate beyond a few paces and slow to reload.</description>
     <graphicData>
       <texPath>Things/Weapons/OfficerPistol</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -835,7 +835,7 @@
   <ThingDef ParentName="napoleonRifle">
     <defName>BakerRifle</defName>
     <label>Baker Rifle</label>
-    <description>Baker rifle. Standard weapon assigned to rifle regiments in the British army. Highly accurate, but require an extensive reload time. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>The Baker rifle, issued to the British rifle regiments. Its rifled barrel makes it far more accurate at long range than any musket, but loading the tight-fitting ball takes much longer.</description>
     <graphicData>
       <texPath>Things/Britain/Weapons/BakerRifle</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -856,7 +856,7 @@
   <ThingDef ParentName="napoleonMusket">
     <defName>Potsdam</defName>
     <label>Potsdam 1809 Musket</label>
-    <description>New model musket replacing the ancient 1740 Frederick musket. Lighter and faster to reload than other weapons, the cartridge is slightly smaller and wounds somewhat less, but carries a slightly better range than French and British counterparts. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>The 1809 Potsdam musket that replaced the old Frederician pattern in the reformed Prussian army. Modelled on the French Charleville, it is a sturdy smoothbore that is slow to reload.</description>
     <graphicData>
       <texPath>Things/Prussia/Weapons/Potsdam</texPath>
       <graphicClass>Graphic_Single</graphicClass>
