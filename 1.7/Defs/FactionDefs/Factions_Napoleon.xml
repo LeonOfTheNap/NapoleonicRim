@@ -42,6 +42,17 @@
     <fixedIdeo>true</fixedIdeo>
     <ideoName>Catholicism</ideoName>
     <ideoDescription>The Roman Catholic faith, restored as the religion of most Frenchmen by Napoleon's Concordat of 1801. Its faithful look to the Pope in Rome and to the sacraments of the Church.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Dieu</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/France/Items/Home</iconPath>
+      </li>
+    </deityPresets>
     <structureMemeWeights>
       <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
     </structureMemeWeights>
@@ -172,6 +183,17 @@
     <fixedIdeo>true</fixedIdeo>
     <ideoName>Anglicanism</ideoName>
     <ideoDescription>The Church of England, a Protestant church with the reigning monarch as its Supreme Governor. Its faithful hold to the Book of Common Prayer and to King and country.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>God</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Britain/Items/Home</iconPath>
+      </li>
+    </deityPresets>
     <structureMemeWeights>
       <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
     </structureMemeWeights>
@@ -290,6 +312,17 @@
     <fixedIdeo>true</fixedIdeo>
     <ideoName>Protestantism</ideoName>
     <ideoDescription>The Lutheran and Reformed churches of Prussia, united under the King in 1817. Its faithful prize scripture, duty and hard work.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Der Herr</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Prussia/Items/Home</iconPath>
+      </li>
+    </deityPresets>
     <structureMemeWeights>
       <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
     </structureMemeWeights>
@@ -400,6 +433,17 @@
     <fixedIdeo>true</fixedIdeo>
     <ideoName>Catholicism</ideoName>
     <ideoDescription>The Roman Catholic faith of the Habsburg lands, upheld by an emperor who styles himself defender of the Church.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Gott</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Austria/Items/Home</iconPath>
+      </li>
+    </deityPresets>
     <structureMemeWeights>
       <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
     </structureMemeWeights>
@@ -510,6 +554,17 @@
     <fixedIdeo>true</fixedIdeo>
     <ideoName>Orthodoxy</ideoName>
     <ideoDescription>The Russian Orthodox Church, guided by the Holy Synod under the Tsar. Its faithful venerate icons and keep the old liturgy of Byzantium.</ideoDescription>
+    <!-- Preset deity: stops the game trying to generate a unique Christian deity name for every nation (it runs out). -->
+    <deityPresets>
+      <li>
+        <nameType>
+          <name>Bog</name>
+          <type>Holy Trinity</type>
+        </nameType>
+        <gender>Male</gender>
+        <iconPath>Things/Russia/Items/Home</iconPath>
+      </li>
+    </deityPresets>
     <structureMemeWeights>
       <Structure_OriginChristian MayRequire="Ludeon.RimWorld.Ideology">1</Structure_OriginChristian>
     </structureMemeWeights>
