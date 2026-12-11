@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- Shared base for medal recipes (from Rocket's Medals). Each medal recipe sets its own
+	     ingredients, skill and research in Medals_Napoleon.xml. -->
+	<RecipeDef Name="NW_MedalRecipeBase" Abstract="True">
+		<workAmount>10000</workAmount>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<workSkill>Crafting</workSkill>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Smith</soundWorking>
+		<recipeUsers>
+			<li>ElectricSmithy</li>
+			<li>FueledSmithy</li>
+		</recipeUsers>
+		<researchPrerequisites>
+			<li>Smithing</li>
+		</researchPrerequisites>
+	</RecipeDef>
+
+</Defs>

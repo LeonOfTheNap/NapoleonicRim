@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French and British medals. Built on the medal system from Rocket's Medals by Rocket (free to use, see Source/NapoleonicRim/Medals/README.md). -->
+<Defs>
+
+  <ThingDef ParentName="NW_IntermediateMedalBase">
+    <defName>NW_Medal_LegionHonourChevalier</defName>
+    <label>Légion d'honneur (Chevalier)</label>
+    <description>The five-armed white cross of a Chevalier of the Légion d'honneur, founded by Napoleon in 1802 to reward merit in war and peace alike, whatever a man's birth. Soldiers who wore it held their heads a little higher.</description>
+    <graphicData>
+      <texPath>Things/Medals/French Medals/LegionHonourChevalier</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/French Medals/LegionHonourChevalier</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <SocialImpact>0.05</SocialImpact>
+      <PainShockThreshold>0.02</PainShockThreshold>
+    </equippedStatOffsets>
+    <uiOrder>60</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_LegionHonourChevalier</defName>
+    <label>craft légion d'honneur (chevalier)</label>
+    <description>Craft the légion d'honneur (chevalier).</description>
+    <jobString>Crafting légion d'honneur (chevalier).</jobString>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>FrenchEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_LegionHonourChevalier>1</NW_Medal_LegionHonourChevalier>
+    </products>
+  </RecipeDef>
+
+  <ThingDef ParentName="NW_AdvancedMedalBase">
+    <defName>NW_Medal_OrderIronCrown</defName>
+    <label>Order of the Iron Crown</label>
+    <description>Napoleon's order for the Kingdom of Italy, created in 1805 and named for the ancient Iron Crown of Lombardy he was crowned with in Milan. Given to officers and officials who served the Italian kingdom with distinction.</description>
+    <graphicData>
+      <texPath>Things/Medals/French Medals/OrderIronCrown</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/French Medals/OrderIronCrown</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <SocialImpact>0.08</SocialImpact>
+      <NegotiationAbility>0.05</NegotiationAbility>
+    </equippedStatOffsets>
+    <uiOrder>61</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_OrderIronCrown</defName>
+    <label>craft order of the iron crown</label>
+    <description>Craft the order of the iron crown.</description>
+    <jobString>Crafting order of the iron crown.</jobString>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>FrenchEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Gold</li></thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Gold</li>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_OrderIronCrown>1</NW_Medal_OrderIronCrown>
+    </products>
+  </RecipeDef>
+
+  <ThingDef ParentName="NW_LegendaryMedalBase">
+    <defName>NW_Medal_LegionHonourGrandCross</defName>
+    <label>Légion d'honneur (Grand-croix)</label>
+    <description>The Grand Cross of the Légion d'honneur, its highest class, worn with a broad red sash and a silver star on the chest. Reserved for marshals, princes and the Emperor's closest servants.</description>
+    <graphicData>
+      <texPath>Things/Medals/French Medals/LegionHonourGrandCross</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/French Medals/LegionHonourGrandCross</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <SocialImpact>0.15</SocialImpact>
+      <PainShockThreshold>0.05</PainShockThreshold>
+      <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+    </equippedStatOffsets>
+    <uiOrder>62</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_LegionHonourGrandCross</defName>
+    <label>craft légion d'honneur (grand-croix)</label>
+    <description>Craft the légion d'honneur (grand-croix).</description>
+    <jobString>Crafting légion d'honneur (grand-croix).</jobString>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>FrenchEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Gold</li></thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Gold</li>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_LegionHonourGrandCross>1</NW_Medal_LegionHonourGrandCross>
+    </products>
+  </RecipeDef>
+
+  <ThingDef ParentName="NW_SimpleMedalBase">
+    <defName>NW_Medal_EgyptMedal</defName>
+    <label>Egypt Medal</label>
+    <description>Awarded for the 1801 campaign that drove the French army out of Egypt. Its wearers knew the heat, sand and thirst of the desert.</description>
+    <graphicData>
+      <texPath>Things/Medals/British Medals/EgyptMedal</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/British Medals/EgyptMedal</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <ComfyTemperatureMax>2</ComfyTemperatureMax>
+    </equippedStatOffsets>
+    <uiOrder>63</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_EgyptMedal</defName>
+    <label>craft egypt medal</label>
+    <description>Craft the egypt medal.</description>
+    <jobString>Crafting egypt medal.</jobString>
+    <skillRequirements>
+      <Crafting>5</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>BritishEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_EgyptMedal>1</NW_Medal_EgyptMedal>
+    </products>
+  </RecipeDef>
+
+  <ThingDef ParentName="NW_IntermediateMedalBase">
+    <defName>NW_Medal_WaterlooMedal</defName>
+    <label>Waterloo Medal</label>
+    <description>The first British medal given to every soldier present, whatever his rank, for the defeat of Napoleon at Waterloo on 18 June 1815. Veterans were also credited two extra years of service.</description>
+    <graphicData>
+      <texPath>Things/Medals/British Medals/WaterlooMedal</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/British Medals/WaterlooMedal</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <ShootingAccuracyPawn>0.02</ShootingAccuracyPawn>
+      <PainShockThreshold>0.02</PainShockThreshold>
+    </equippedStatOffsets>
+    <uiOrder>64</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_WaterlooMedal</defName>
+    <label>craft waterloo medal</label>
+    <description>Craft the waterloo medal.</description>
+    <jobString>Crafting waterloo medal.</jobString>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>BritishEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>25</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_WaterlooMedal>1</NW_Medal_WaterlooMedal>
+    </products>
+  </RecipeDef>
+
+  <ThingDef ParentName="NW_AdvancedMedalBase">
+    <defName>NW_Medal_ArmyGoldMedal</defName>
+    <label>Army Gold Medal</label>
+    <description>A gold medal given to senior officers who commanded in the great actions of the Peninsular War, such as Talavera, Salamanca and Vitoria. Only a few hundred were ever awarded.</description>
+    <graphicData>
+      <texPath>Things/Medals/British Medals/ArmyGoldMedal</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Medals/British Medals/ArmyGoldMedal</wornGraphicPath>
+    </apparel>
+    <equippedStatOffsets>
+      <SocialImpact>0.08</SocialImpact>
+      <PainShockThreshold>0.03</PainShockThreshold>
+    </equippedStatOffsets>
+    <uiOrder>65</uiOrder>
+  </ThingDef>
+
+  <RecipeDef ParentName="NW_MedalRecipeBase">
+    <defName>NW_Recipe_Medal_ArmyGoldMedal</defName>
+    <label>craft army gold medal</label>
+    <description>Craft the army gold medal.</description>
+    <jobString>Crafting army gold medal.</jobString>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+    </skillRequirements>
+    <researchPrerequisites>
+      <li>BritishEarlyTechnology</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs><li>Gold</li></thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Silver</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs><li>Cloth</li></thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Gold</li>
+        <li>Silver</li>
+        <li>Cloth</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <NW_Medal_ArmyGoldMedal>1</NW_Medal_ArmyGoldMedal>
+    </products>
+  </RecipeDef>
+
+</Defs>

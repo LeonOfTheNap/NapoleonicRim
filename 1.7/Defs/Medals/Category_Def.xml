@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>NW_Apparel_Medals</defName>
+		<label>Medals</label>
+		<parent>Apparel</parent>
+    </ThingCategoryDef>
+
+</Defs>

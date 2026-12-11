@@ -25,6 +25,5 @@
     <li>/</li>
     <li>1.7</li>
     <li IfModActive="Ludeon.Rimworld.Royalty">Royalty</li>
-    <li IfModActive="Rockets.Medals">Mods/RocketsMedals</li>
   </v1.7>
 </loadFolders>

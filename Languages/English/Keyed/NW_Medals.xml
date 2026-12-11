@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>	
+	<NW_MedalsTab>Medals</NW_MedalsTab>
+	<NW_NoMedals>No medals have been awarded to this colonist.</NW_NoMedals>
+	<NW_Record>Record</NW_Record>
+	<NW_AwardCeremony>Award Ceremony</NW_AwardCeremony>
+	<NW_BeginCeremony>Begin Ceremony</NW_BeginCeremony>
+	<NW_WriteCitation>Write Citation</NW_WriteCitation>
+	<NW_WriteCitationDesc>Write the citation to be engraved on this medal. This will be permanently sealed once the medal is awarded.</NW_WriteCitationDesc>
+	<NW_EditCitation>Edit Citation</NW_EditCitation>
+	<NW_ConfirmButton>Confirm</NW_ConfirmButton>
+	<NW_ClearButton>Clear</NW_ClearButton>
+	<NW_CloseButton>Close</NW_CloseButton>
+	<NW_PawnDeceased>{0} (Deceased)</NW_PawnDeceased>
+	<NW_CitationDesc>Write or edit the citation engraved on this medal.</NW_CitationDesc>
+	<NW_CeremonyDesc>Gather the colony to officially bestow this medal upon a colonist.</NW_CeremonyDesc>
+	<NW_DisabledAlreadyAwarded>Medal has already been awarded.</NW_DisabledAlreadyAwarded>
+	<NW_DisabledRequiresPresenter>Requires a viable presenter.</NW_DisabledRequiresPresenter>
+	<NW_MedalLocked>This medal is locked and cannot be removed from the pawn. Click to unlock.</NW_MedalLocked>
+	<NW_MedalUnlocked>This medal is unlocked and can be removed from the pawn. Click to lock.</NW_MedalUnlocked>
+	<NW_MedalPresentedBy>Presented by {0}</NW_MedalPresentedBy>
+	<NW_MedalAwardedTo>Awarded to {0}</NW_MedalAwardedTo>
+	<NW_MustBeLeaderOrGuide>Must be the Leader or Moral Guide.</NW_MustBeLeaderOrGuide>
+	<NW_FailMedalNeedsCeremony>Medals can only be awarded via ceremonies</NW_FailMedalNeedsCeremony>
+	<NW_MedalCatalog>Medals</NW_MedalCatalog>
+	<NW_MedalLockedResearch>Locked. Required research: {0}</NW_MedalLockedResearch>
+	<NW_MedalWornFor>Worn for {0} days</NW_MedalWornFor>
+	<NW_AwardedAtQualityCeremony> at a {0} ceremony</NW_AwardedAtQualityCeremony>
+	<NW_AwardingMayRemove>May remove {0} ({1})</NW_AwardingMayRemove>
+	<NW_AwardingMayGrant>May grant {0} ({1})</NW_AwardingMayGrant>
+</LanguageData>
