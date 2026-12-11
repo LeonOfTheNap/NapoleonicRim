@@ -509,12 +509,41 @@
   <ThingDef ParentName="napoleonHeavySword">
     <defName>SapperAxe</defName>
     <label>Sapper Axe</label>
-    <description>A big, heavy axe designed to tear down enemy defences.</description>
+    <description>A big, heavy axe designed to tear down enemy defences. Its broad head bites deep into doors and walls, making sappers the first through any fortification.</description>
     <graphicData>
       <texPath>Things/Weapons/SapperAxe</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <equippedAngleOffset>-65</equippedAngleOffset>
+    <costList>
+      <WoodLog>20</WoodLog>
+    </costList>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+      <li>
+        <label>blade</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>17</power>
+        <cooldownTime>2.5</cooldownTime>
+      </li>
+      <li>
+        <label>head</label>
+        <capacities>
+          <li>Demolish</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>1.5</cooldownTime>
+      </li>
+    </tools>
     <recipeMaker>
       <researchPrerequisite>FrenchEarlyTechnology</researchPrerequisite>
     </recipeMaker>
@@ -746,22 +775,22 @@
   <ThingDef ParentName="BaseNapoleonicGun">
     <defName>OfficerPistol</defName>
     <label>Officer's Pistol</label>
-    <description>Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
+    <description>A flintlock pistol carried by officers as a sidearm. Quick to bring to bear at close quarters, but inaccurate beyond a few paces and slow to reload. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons.</description>
     <graphicData>
       <texPath>Things/Weapons/OfficerPistol</texPath>
       <graphicClass>Graphic_Single</graphicClass>
 	  <drawSize>1.2</drawSize>
     </graphicData>
-    <soundInteract>Interact_Rifle</soundInteract>
+    <soundInteract>Interact_Revolver</soundInteract>
     <statBases>
       <WorkToMake>12000</WorkToMake>
-      <Mass>2.5</Mass>
-      <MarketValue>800</MarketValue>
-      <AccuracyTouch>0.6</AccuracyTouch>
-      <AccuracyShort>0.95</AccuracyShort>
-      <AccuracyMedium>0.75</AccuracyMedium>
-      <AccuracyLong>0.45</AccuracyLong>
-      <RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+      <Mass>1.3</Mass>
+      <MarketValue>450</MarketValue>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
+      <AccuracyLong>0.2</AccuracyLong>
+      <RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
     </statBases>
     <equippedAngleOffset>0</equippedAngleOffset>
     <costList>
@@ -773,7 +802,7 @@
       <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
     </recipeMaker>
     <weaponTags>
-      <li>BritishLine</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <verbs>
       <li>
@@ -782,8 +811,8 @@
         <defaultProjectile>Bullet_Musket</defaultProjectile>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <warmupTime>1</warmupTime>
-        <range>30</range>
+        <warmupTime>1.2</warmupTime>
+        <range>22</range>
         <soundCast>Musket_Bullet</soundCast>
         <soundCastTail>GunTail_Light</soundCastTail>
         <muzzleFlashScale>9</muzzleFlashScale>

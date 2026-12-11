@@ -134,6 +134,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -232,6 +233,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -385,6 +387,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -735,6 +738,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -782,6 +786,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -988,6 +993,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -1094,6 +1100,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -1194,6 +1201,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
@@ -1300,6 +1308,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -1348,6 +1357,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
     <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
@@ -1396,6 +1406,7 @@
     </weaponMoney>
     <weaponTags>
       <li>Officer</li>
+      <li>OfficerPistol</li>
     </weaponTags>
     <factionLeader>true</factionLeader>
     <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
