@@ -82,7 +82,7 @@
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <defaultProjectile>NW_Bullet_Musket</defaultProjectile>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
         <warmupTime>2</warmupTime>
@@ -135,7 +135,7 @@
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Bullet_Rifle</defaultProjectile>
+        <defaultProjectile>NW_Bullet_Rifle</defaultProjectile>
         <warmupTime>2.2</warmupTime>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
@@ -180,7 +180,7 @@
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <defaultProjectile>NW_Bullet_Musket</defaultProjectile>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
         <warmupTime>1.8</warmupTime>
@@ -386,7 +386,7 @@
   <!-- French Briquet -->
   
   <ThingDef ParentName="napoleonBriquet">
-    <defName>FrenchBriquet</defName>
+    <defName>NW_FrenchBriquet</defName>
     <label>French Infantry Briquet</label>
     <description>The short, curved briquet sword carried by French infantrymen as a sidearm. More often used to chop firewood than enemies, but deadly enough at close quarters.</description>
     <graphicData>
@@ -406,7 +406,7 @@
   <!-- Prussian Briquet -->
   
   <ThingDef ParentName="napoleonBriquet">
-    <defName>PrussianBriquet</defName>
+    <defName>NW_PrussianBriquet</defName>
     <label>Prussian Briquet</label>
     <description>A short infantry sabre carried by Prussian infantrymen and NCOs as a sidearm. Plain and sturdy, a tool as much as a weapon.</description>
     <graphicData>
@@ -426,7 +426,7 @@
   <!-- British Rifle's Sword -->
   
   <ThingDef ParentName="napoleonBriquet">
-    <defName>RifleSword</defName>
+    <defName>NW_RifleSword</defName>
     <label>British Rifle Sword</label>
     <description>The long sword bayonet of the British rifle regiments. It can be fixed to a Baker rifle or used on its own as a short sword when the enemy gets too close.</description>
     <graphicData>
@@ -467,7 +467,7 @@
   <!-- French Sabre -->
   
   <ThingDef ParentName="napoleonSabre">
-    <defName>FrenchSabre</defName>
+    <defName>NW_FrenchSabre</defName>
     <label>French Cavalry Sabre</label>
     <description>The curved light cavalry sabre of the French hussars and chasseurs, made for slashing from the saddle at full gallop.</description>
     <graphicData>
@@ -487,7 +487,7 @@
   <!-- French Heavy Sword -->
   
   <ThingDef ParentName="napoleonHeavySword">
-    <defName>FrenchHeavySword</defName>
+    <defName>NW_FrenchHeavySword</defName>
     <label>French XI Cuirassier Sword</label>
     <description>The long, straight An XI sword of the French cuirassiers. Its point is made for thrusting through an enemy at the charge.</description>
     <graphicData>
@@ -507,7 +507,7 @@
   <!-- Sapper Axe -->
   
   <ThingDef ParentName="napoleonHeavySword">
-    <defName>SapperAxe</defName>
+    <defName>NW_SapperAxe</defName>
     <label>Sapper Axe</label>
     <description>A heavy, long-handled axe carried by sappers, the engineers who cleared obstacles and broke into fortifications. Its broad head bites deep into doors and walls.</description>
     <graphicData>
@@ -555,7 +555,7 @@
   <!-- British Heavy Sword -->
   
   <ThingDef ParentName="napoleonHeavySword">
-    <defName>BritishHeavySword</defName>
+    <defName>NW_BritishHeavySword</defName>
     <label>British 1796 Heavy Sword</label>
     <description>The 1796 Pattern heavy cavalry sword, a broad straight blade used by British heavy dragoons. Crude but brutally effective in a cut.</description>
     <graphicData>
@@ -574,7 +574,7 @@
   
   <!-- French Lance -->
   <ThingDef ParentName="BaseNapoleonMeleeWeapon">
-    <defName>FrenchLance</defName>
+    <defName>NW_FrenchLance</defName>
     <label>French Cavalry Lance</label>
     <description>A long ash-shafted lance with a steel head and pennon, carried by French lancers. Devastating on the charge, but slow to recover between thrusts.</description>
     <graphicData>
@@ -624,7 +624,7 @@
   <!-- Officer Sword -->
   
   <ThingDef ParentName="BaseNapoleonMeleeWeapon">
-    <defName>OfficerSword</defName>
+    <defName>NW_OfficerSword</defName>
     <label>Officer Sword</label>
     <description>A light, finely made officer's sword, balanced for quick cuts. Exceptionally sharp and a mark of rank as much as a weapon.</description>
     <graphicData>
@@ -682,7 +682,7 @@
   <!-- Bullet -->
   
   <ThingDef ParentName="BaseBullet">
-    <defName>Bullet_Musket</defName>
+    <defName>NW_Bullet_Musket</defName>
     <label>Musket Ball</label>
     <graphicData>
       <texPath>Things/Projectiles/Musket_Ball</texPath>
@@ -696,7 +696,7 @@
     </projectile>
   </ThingDef>
   <ThingDef ParentName="BaseBullet">
-    <defName>Bullet_Rifle</defName>
+    <defName>NW_Bullet_Rifle</defName>
     <label>Rifle Ball</label>
     <graphicData>
       <texPath>Things/Projectiles/Musket_Ball</texPath>
@@ -713,7 +713,7 @@
 	<!-- French Charleville Musket with Bayonet -->
   
   <ThingDef ParentName="napoleonMusket">
-    <defName>CharlevilleMusket</defName>
+    <defName>NW_CharlevilleMusket</defName>
     <label>Charleville Musket</label>
     <description>The 1777 pattern Charleville musket, the standard firearm of the French infantry throughout the Napoleonic Wars. Reliable, smoothbore and slow to reload. Its soft lead balls leave wounds that often turn septic.</description>
     <graphicData>
@@ -733,7 +733,7 @@
 	<!-- French Charleville Musket without Bayonet -->
   
   <ThingDef ParentName="napoleonLightMusket">
-    <defName>CharlevilleMusketLight</defName>
+    <defName>NW_CharlevilleMusketLight</defName>
     <label>Charleville Light Musket</label>
     <description>A shorter, lighter version of the Charleville musket, carried by French light infantry and dragoons. Quicker to handle and slightly more accurate at range than the full-length musket.</description>
     <graphicData>
@@ -753,7 +753,7 @@
 	<!-- British Brown Bess -->
 	
   <ThingDef ParentName="napoleonMusket">
-    <defName>BrownBessMusket</defName>
+    <defName>NW_BrownBessMusket</defName>
     <label>Brown Bess Musket</label>
     <description>The India Pattern Brown Bess, the musket that armed the British redcoat through the Napoleonic Wars. Robust, smoothbore and slow to reload, it was famous for the disciplined volleys British infantry fired with it.</description>
     <graphicData>
@@ -773,7 +773,7 @@
   <!-- Officer's Pistol -->
   
   <ThingDef ParentName="BaseNapoleonicGun">
-    <defName>OfficerPistol</defName>
+    <defName>NW_OfficerPistol</defName>
     <label>Officer's Pistol</label>
     <description>A flintlock pistol carried by officers as a sidearm. Quick to bring to bear at close quarters, but inaccurate beyond a few paces and slow to reload.</description>
     <graphicData>
@@ -808,7 +808,7 @@
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Bullet_Musket</defaultProjectile>
+        <defaultProjectile>NW_Bullet_Musket</defaultProjectile>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
         <warmupTime>1.2</warmupTime>
@@ -833,7 +833,7 @@
   <!-- Baker Rifle -->
   
   <ThingDef ParentName="napoleonRifle">
-    <defName>BakerRifle</defName>
+    <defName>NW_BakerRifle</defName>
     <label>Baker Rifle</label>
     <description>The Baker rifle, issued to the British rifle regiments. Its rifled barrel makes it far more accurate at long range than any musket, but loading the tight-fitting ball takes much longer.</description>
     <graphicData>
@@ -854,7 +854,7 @@
   <!-- Prussian Potsdam Musket -->
   
   <ThingDef ParentName="napoleonMusket">
-    <defName>Potsdam</defName>
+    <defName>NW_Potsdam</defName>
     <label>Potsdam 1809 Musket</label>
     <description>The 1809 Potsdam musket that replaced the old Frederician pattern in the reformed Prussian army. Modelled on the French Charleville, it is a sturdy smoothbore that is slow to reload.</description>
     <graphicData>
