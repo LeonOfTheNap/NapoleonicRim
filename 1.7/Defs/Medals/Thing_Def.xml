@@ -34,6 +34,7 @@
 			<Mass>0.01</Mass>
 			<EquipDelay>0.5</EquipDelay>
 			<DeteriorationRate>0</DeteriorationRate>
+			<Flammability>0</Flammability>
 			<Bulk MayRequire="CETeam.CombatExtended">0.1</Bulk>
 			<WornBulk MayRequire="CETeam.CombatExtended">0</WornBulk>
 		</statBases>
