@@ -102,9 +102,12 @@ operated on or returns from a caravan.
 
 Simplified Chinese (简体中文) and Traditional Chinese (繁體中文) cover every
 faction, troop, weapon, uniform, research project and medal on all supported
-versions, plus the medal interface. Traditional Chinese is converted from the
+versions, plus the medal interface. Pawn names are transliterated into Chinese
+characters too (让 拉纳 style), using the usual Chinese renderings of French,
+British, German and Russian names. Traditional Chinese is converted from the
 Simplified text. The translation source and generator live in
-`Source/Translation`; edit `zh.py` and run `gen.py` to regenerate the files.
+`Source/Translation`; edit `zh.py` and run `gen.py` to regenerate the files; names live in
+`names/*.map` and are written by `gen_names.py`.
 
 ## Save compatibility
 
