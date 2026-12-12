@@ -973,6 +973,56 @@
     </tradeTags>
   </ThingDef>
   
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>NW_Apparel_RegencyDress</defName>
+    <label>regency dress</label>
+    <description>A high-waisted, flowing gown with puffed sleeves and a gilt ribbon under the bust, the height of fashion for ladies of the era. Light and graceful, but no protection to speak of.</description>
+    <techLevel>Medieval</techLevel>
+    <recipeMaker>
+      <researchPrerequisite>ComplexClothing</researchPrerequisite>
+      <displayPriority>230</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Civilian/RegencyDress/RegencyDress_Female_south</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <costStuffCount>60</costStuffCount>
+    <stuffCategories>
+      <li>Fabric</li>
+    </stuffCategories>
+    <thingCategories>
+      <li>Apparel</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToMake>4000</WorkToMake>
+      <Mass>0.6</Mass>
+      <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.25</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <layers>
+        <li>OnSkin</li>
+      </layers>
+      <wornGraphicPath>Things/Civilian/RegencyDress/RegencyDress</wornGraphicPath>
+      <gender>Female</gender>
+      <tags>
+        <li>NWCivilian</li>
+      </tags>
+    </apparel>
+    <tradeTags>
+      <li>BasicClothing</li>
+    </tradeTags>
+  </ThingDef>
+  
 
     <!--=============== BRITISH ===============-->
   
