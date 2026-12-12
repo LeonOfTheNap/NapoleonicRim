@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Recipe_Medal_LegionHonourChevalier -->
+  <!-- EN: craft légion d'honneur (chevalier) -->
+  <NW_Recipe_Medal_LegionHonourChevalier.label>制作荣誉军团勋章（骑士级）</NW_Recipe_Medal_LegionHonourChevalier.label>
+  <!-- EN: Craft the légion d'honneur (chevalier). -->
+  <NW_Recipe_Medal_LegionHonourChevalier.description>制作荣誉军团勋章（骑士级）。</NW_Recipe_Medal_LegionHonourChevalier.description>
+  <!-- EN: Crafting légion d'honneur (chevalier). -->
+  <NW_Recipe_Medal_LegionHonourChevalier.jobString>正在制作荣誉军团勋章（骑士级）。</NW_Recipe_Medal_LegionHonourChevalier.jobString>
+
+  <!-- NW_Recipe_Medal_OrderIronCrown -->
+  <!-- EN: craft order of the iron crown -->
+  <NW_Recipe_Medal_OrderIronCrown.label>制作铁王冠勋章</NW_Recipe_Medal_OrderIronCrown.label>
+  <!-- EN: Craft the order of the iron crown. -->
+  <NW_Recipe_Medal_OrderIronCrown.description>制作铁王冠勋章。</NW_Recipe_Medal_OrderIronCrown.description>
+  <!-- EN: Crafting order of the iron crown. -->
+  <NW_Recipe_Medal_OrderIronCrown.jobString>正在制作铁王冠勋章。</NW_Recipe_Medal_OrderIronCrown.jobString>
+
+  <!-- NW_Recipe_Medal_LegionHonourGrandCross -->
+  <!-- EN: craft légion d'honneur (grand-croix) -->
+  <NW_Recipe_Medal_LegionHonourGrandCross.label>制作荣誉军团勋章（大十字级）</NW_Recipe_Medal_LegionHonourGrandCross.label>
+  <!-- EN: Craft the légion d'honneur (grand-croix). -->
+  <NW_Recipe_Medal_LegionHonourGrandCross.description>制作荣誉军团勋章（大十字级）。</NW_Recipe_Medal_LegionHonourGrandCross.description>
+  <!-- EN: Crafting légion d'honneur (grand-croix). -->
+  <NW_Recipe_Medal_LegionHonourGrandCross.jobString>正在制作荣誉军团勋章（大十字级）。</NW_Recipe_Medal_LegionHonourGrandCross.jobString>
+
+  <!-- NW_Recipe_Medal_EgyptMedal -->
+  <!-- EN: craft egypt medal -->
+  <NW_Recipe_Medal_EgyptMedal.label>制作埃及勋章</NW_Recipe_Medal_EgyptMedal.label>
+  <!-- EN: Craft the egypt medal. -->
+  <NW_Recipe_Medal_EgyptMedal.description>制作埃及勋章。</NW_Recipe_Medal_EgyptMedal.description>
+  <!-- EN: Crafting egypt medal. -->
+  <NW_Recipe_Medal_EgyptMedal.jobString>正在制作埃及勋章。</NW_Recipe_Medal_EgyptMedal.jobString>
+
+  <!-- NW_Recipe_Medal_WaterlooMedal -->
+  <!-- EN: craft waterloo medal -->
+  <NW_Recipe_Medal_WaterlooMedal.label>制作滑铁卢勋章</NW_Recipe_Medal_WaterlooMedal.label>
+  <!-- EN: Craft the waterloo medal. -->
+  <NW_Recipe_Medal_WaterlooMedal.description>制作滑铁卢勋章。</NW_Recipe_Medal_WaterlooMedal.description>
+  <!-- EN: Crafting waterloo medal. -->
+  <NW_Recipe_Medal_WaterlooMedal.jobString>正在制作滑铁卢勋章。</NW_Recipe_Medal_WaterlooMedal.jobString>
+
+  <!-- NW_Recipe_Medal_ArmyGoldMedal -->
+  <!-- EN: craft army gold medal -->
+  <NW_Recipe_Medal_ArmyGoldMedal.label>制作陆军金质勋章</NW_Recipe_Medal_ArmyGoldMedal.label>
+  <!-- EN: Craft the army gold medal. -->
+  <NW_Recipe_Medal_ArmyGoldMedal.description>制作陆军金质勋章。</NW_Recipe_Medal_ArmyGoldMedal.description>
+  <!-- EN: Crafting army gold medal. -->
+  <NW_Recipe_Medal_ArmyGoldMedal.jobString>正在制作陆军金质勋章。</NW_Recipe_Medal_ArmyGoldMedal.jobString>
+</LanguageData>

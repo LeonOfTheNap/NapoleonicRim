@@ -98,6 +98,14 @@ Iron Crown) and three British medals (Egypt Medal, Waterloo Medal, Army Gold
 Medal). Medals can't be damaged, burned or lost when a pawn is downed,
 operated on or returns from a caravan.
 
+## Translations
+
+Simplified Chinese (简体中文) and Traditional Chinese (繁體中文) cover every
+faction, troop, weapon, uniform, research project and medal on all supported
+versions, plus the medal interface. Traditional Chinese is converted from the
+Simplified text. The translation source and generator live in
+`Source/Translation`; edit `zh.py` and run `gen.py` to regenerate the files.
+
 ## Save compatibility
 
 On 1.7, weapon and bullet def names start with `NW_`. Weapons in 1.7 saves

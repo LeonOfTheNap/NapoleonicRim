@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Apparel_FrenchLineShako -->
+  <!-- EN: French Line Shako -->
+  <NW_Apparel_FrenchLineShako.label>法军战列步兵筒帽</NW_Apparel_FrenchLineShako.label>
+  <!-- EN: A black felt shako with a brass eagle plate and tricolour cockade, issued to the fusiliers of the French line infantry from 1806. It gives little protection, but marks its wearer as a soldier of the Grande Armée. -->
+  <NW_Apparel_FrenchLineShako.description>一顶黑色毡制筒帽，饰有黄铜鹰徽帽章和三色帽徽，自1806年起配发给法军战列步兵的燧发枪兵。它几乎提供不了防护，却标志着佩戴者是大军团的一员。</NW_Apparel_FrenchLineShako.description>
+
+  <!-- NW_Apparel_FrenchLightShako -->
+  <!-- EN: French Light Shako -->
+  <NW_Apparel_FrenchLightShako.label>法军轻步兵筒帽</NW_Apparel_FrenchLightShako.label>
+  <!-- EN: A shako of the French light infantry, trimmed with a green plume and cords to set the chasseurs and voltigeurs apart from the line. Light enough to wear on long skirmishing marches. -->
+  <NW_Apparel_FrenchLightShako.description>法军轻步兵的筒帽，饰有绿色羽缨和饰绳，以区分猎兵、腾跃兵与战列步兵。足够轻便，适合长途散兵行军时佩戴。</NW_Apparel_FrenchLightShako.description>
+
+  <!-- NW_Apparel_FrenchLineOfficerBicorn -->
+  <!-- EN: French Line Officer Bicorn -->
+  <NW_Apparel_FrenchLineOfficerBicorn.label>法军战列步兵军官双角帽</NW_Apparel_FrenchLineOfficerBicorn.label>
+  <!-- EN: A black bicorn with gold edging and a tricolour cockade, worn by officers of the French line infantry so their men could find them in the smoke. -->
+  <NW_Apparel_FrenchLineOfficerBicorn.description>一顶镶金边、饰三色帽徽的黑色双角帽，由法军战列步兵军官佩戴，好让部下在硝烟中找到他们。</NW_Apparel_FrenchLineOfficerBicorn.description>
+
+  <!-- NW_Apparel_FrenchGrenadierBearskin -->
+  <!-- EN: French Grenadier Bearskin -->
+  <NW_Apparel_FrenchGrenadierBearskin.label>法军掷弹兵熊皮帽</NW_Apparel_FrenchGrenadierBearskin.label>
+  <!-- EN: A towering bearskin with a red plume and brass front plate, worn by French grenadiers. It adds a hand's breadth to its wearer's height and was meant to intimidate the enemy as much as to protect. -->
+  <NW_Apparel_FrenchGrenadierBearskin.description>一顶高耸的熊皮帽，饰有红色羽缨和黄铜帽徽，由法军掷弹兵佩戴。它能让佩戴者高出一掌，用意在于震慑敌人，不亚于保护自己。</NW_Apparel_FrenchGrenadierBearskin.description>
+
+  <!-- NW_Apparel_FrenchGrenadierOfficerBearskin -->
+  <!-- EN: French Grenadier Officer Bearskin -->
+  <NW_Apparel_FrenchGrenadierOfficerBearskin.label>法军掷弹兵军官熊皮帽</NW_Apparel_FrenchGrenadierOfficerBearskin.label>
+  <!-- EN: A grenadier bearskin finished with gold cords and a taller plume, reserved for the officers who lead Napoleon's elite companies. -->
+  <NW_Apparel_FrenchGrenadierOfficerBearskin.description>一顶饰有金色饰绳和更高羽缨的掷弹兵熊皮帽，专供率领拿破仑精锐连队的军官佩戴。</NW_Apparel_FrenchGrenadierOfficerBearskin.description>
+
+  <!-- NW_Apparel_FrenchCuirassierHelmet -->
+  <!-- EN: French Cuirassier Helmet -->
+  <NW_Apparel_FrenchCuirassierHelmet.label>法军胸甲骑兵头盔</NW_Apparel_FrenchCuirassierHelmet.label>
+  <!-- EN: A steel cuirassier helmet with a brass crest and horsehair mane. The crest turns aside downward sabre cuts, making it one of the few headgear pieces of the era that actually protects. -->
+  <NW_Apparel_FrenchCuirassierHelmet.description>一顶钢制胸甲骑兵头盔，带有黄铜盔冠和马鬃饰。盔冠能挡开自上而下的马刀劈砍，是那个时代少数真正具备防护力的头盔之一。</NW_Apparel_FrenchCuirassierHelmet.description>
+
+  <!-- NW_Apparel_FrenchCuirassierOfficerHelmet -->
+  <!-- EN: French Cuirassier Officer Helmet -->
+  <NW_Apparel_FrenchCuirassierOfficerHelmet.label>法军胸甲骑兵军官头盔</NW_Apparel_FrenchCuirassierOfficerHelmet.label>
+  <!-- EN: An officer's cuirassier helmet with finer brasswork and a plume. It protects as well as the trooper's version and makes its wearer easy to rally around. -->
+  <NW_Apparel_FrenchCuirassierOfficerHelmet.description>一顶胸甲骑兵军官头盔，铜饰更为精致并带有羽缨。防护力与士兵款相当，还能让部下轻易地向佩戴者集结。</NW_Apparel_FrenchCuirassierOfficerHelmet.description>
+
+  <!-- NW_Apparel_FrenchHussarShako -->
+  <!-- EN: French Hussar Shako -->
+  <NW_Apparel_FrenchHussarShako.label>法军骠骑兵筒帽</NW_Apparel_FrenchHussarShako.label>
+  <!-- EN: A tall, flared shako worn by the French hussars, the dashing light cavalry famed for their bravado. Decorated with cords and a tall plume. -->
+  <NW_Apparel_FrenchHussarShako.description>一顶高大的喇叭形筒帽，由以英勇张扬著称的法军骠骑兵佩戴。饰有饰绳和高耸的羽缨。</NW_Apparel_FrenchHussarShako.description>
+
+  <!-- NW_Apparel_FrenchNapoleonBicorn -->
+  <!-- EN: Napoleon's Bicorn -->
+  <NW_Apparel_FrenchNapoleonBicorn.label>拿破仑的双角帽</NW_Apparel_FrenchNapoleonBicorn.label>
+  <!-- EN: Napoleon's own grey-black bicorn, worn sideways ('en bataille') so it could be recognised at a glance across the battlefield. Plain by design, as befits an Emperor who needs no gold to be noticed. -->
+  <NW_Apparel_FrenchNapoleonBicorn.description>拿破仑本人的灰黑色双角帽，横向佩戴（“战斗式”），在战场上一眼就能认出。样式朴素，正适合一位无需金饰也能引人瞩目的皇帝。</NW_Apparel_FrenchNapoleonBicorn.description>
+
+  <!-- NW_Apparel_NapoleonsCrown -->
+  <!-- EN: Napoleon's Crown -->
+  <NW_Apparel_NapoleonsCrown.label>拿破仑的皇冠</NW_Apparel_NapoleonsCrown.label>
+  <!-- EN: The laurel crown of gold leaves Napoleon placed on his own head at his coronation in Notre-Dame in 1804. A symbol of empire, not of war. -->
+  <NW_Apparel_NapoleonsCrown.description>1804年拿破仑在巴黎圣母院加冕时亲手戴在自己头上的金叶月桂冠。它象征帝国，而非战争。</NW_Apparel_NapoleonsCrown.description>
+
+  <!-- NW_Apparel_FrenchLine -->
+  <!-- EN: French Line Infantry Uniform -->
+  <NW_Apparel_FrenchLine.label>法军战列步兵军服</NW_Apparel_FrenchLine.label>
+  <!-- EN: The blue habit-veste of the French line infantry, with white facings, crossbelts and a calfskin pack for rations, bedroll and spare cartridges. The wool layers soften blunt blows, but musket balls and blades pass straight through. -->
+  <NW_Apparel_FrenchLine.description>法军战列步兵的蓝色制服上衣，配白色翻领、交叉背带，以及装口粮、铺盖卷和备用弹药的小牛皮背包。羊毛衣料能缓冲钝击，但火枪弹丸和刀刃可以直接穿透。</NW_Apparel_FrenchLine.description>
+
+  <!-- NW_Apparel_FrenchLight -->
+  <!-- EN: French Light Infantry Tunic -->
+  <NW_Apparel_FrenchLight.label>法军轻步兵上衣</NW_Apparel_FrenchLight.label>
+  <!-- EN: The all-blue uniform of the French light infantry, cut shorter than the line coat to allow freedom of movement when skirmishing. The wool layers soften blunt blows, but offer no real defence against shot or steel. -->
+  <NW_Apparel_FrenchLight.description>法军轻步兵的全蓝色军服，裁剪比战列步兵上衣更短，便于散兵作战时自由行动。羊毛衣料能缓冲钝击，但对枪弹和刀剑毫无实际防护。</NW_Apparel_FrenchLight.description>
+
+  <!-- NW_Apparel_FrenchLineOfficerApparel -->
+  <!-- EN: French Line Officer Uniform -->
+  <NW_Apparel_FrenchLineOfficerApparel.label>法军战列步兵军官制服</NW_Apparel_FrenchLineOfficerApparel.label>
+  <!-- EN: A French line officer's coat of fine blue cloth with gold epaulettes and buttons. Better tailored than the men's uniforms, it is just as useless against a musket ball. -->
+  <NW_Apparel_FrenchLineOfficerApparel.description>法军战列步兵军官的上衣，以精细蓝呢制成，配金色肩章和纽扣。剪裁比士兵军服考究，但挡火枪弹丸同样无用。</NW_Apparel_FrenchLineOfficerApparel.description>
+
+  <!-- NW_Apparel_FrenchGrenadierApparel -->
+  <!-- EN: French Grenadier Uniform -->
+  <NW_Apparel_FrenchGrenadierApparel.label>法军掷弹兵军服</NW_Apparel_FrenchGrenadierApparel.label>
+  <!-- EN: The heavy blue coat of the French grenadiers, with red epaulettes and turnbacks. Grenadiers were picked for size and courage, and the uniform's thick wool helps them shrug off pain that would stop lesser men. -->
+  <NW_Apparel_FrenchGrenadierApparel.description>法军掷弹兵的厚重蓝色上衣，配红色肩章和翻折下摆。掷弹兵因身材魁梧、作战勇敢而入选，军服厚实的羊毛帮助他们忍受足以击倒常人的伤痛。</NW_Apparel_FrenchGrenadierApparel.description>
+
+  <!-- NW_Apparel_FrenchGrenadierOfficerApparel -->
+  <!-- EN: French Grenadier Officer Uniform -->
+  <NW_Apparel_FrenchGrenadierOfficerApparel.label>法军掷弹兵军官制服</NW_Apparel_FrenchGrenadierOfficerApparel.label>
+  <!-- EN: A grenadier officer's coat with gold epaulettes and lace. Like the men's uniform, its heavy cut steadies the wearer against pain in the thick of the fighting. -->
+  <NW_Apparel_FrenchGrenadierOfficerApparel.description>掷弹兵军官的上衣，饰有金色肩章和金饰带。与士兵军服一样，其厚重的剪裁能让穿着者在激战中更耐伤痛。</NW_Apparel_FrenchGrenadierOfficerApparel.description>
+
+  <!-- NW_Apparel_FrenchHussarsOveralls -->
+  <!-- EN: French Hussar Overalls -->
+  <NW_Apparel_FrenchHussarsOveralls.label>法军骠骑兵马裤</NW_Apparel_FrenchHussarsOveralls.label>
+  <!-- EN: Tight-fitting breeches and dolman worn by French hussars, heavy with braid. Cut for riding, and tough enough to turn the odd glancing blow. -->
+  <NW_Apparel_FrenchHussarsOveralls.description>法军骠骑兵所穿的紧身马裤和多尔曼短上衣，缀满了饰带。为骑乘而裁，结实到足以挡开偶尔擦过的攻击。</NW_Apparel_FrenchHussarsOveralls.description>
+
+  <!-- NW_Apparel_FrenchHussarsJacket -->
+  <!-- EN: French Hussar Pelisse -->
+  <NW_Apparel_FrenchHussarsJacket.label>法军骠骑兵披挂外套</NW_Apparel_FrenchHussarsJacket.label>
+  <!-- EN: The pelisse, a fur-trimmed jacket worn slung over the left shoulder by French hussars. It doubles as a cape against glancing sabre cuts and as a coat on cold nights. -->
+  <NW_Apparel_FrenchHussarsJacket.description>披挂外套，一种镶毛边的短外套，法军骠骑兵将其斜挂在左肩。它既能当披风挡开擦过的马刀，也能在寒夜里当外套御寒。</NW_Apparel_FrenchHussarsJacket.description>
+
+  <!-- NW_Apparel_FrenchCuirassOveralls -->
+  <!-- EN: French Cuirassier's Overalls -->
+  <NW_Apparel_FrenchCuirassOveralls.label>法军胸甲骑兵内衬服</NW_Apparel_FrenchCuirassOveralls.label>
+  <!-- EN: The padded coat and riding breeches French cuirassiers wore beneath their armour, so the steel would not chafe on a long day in the saddle. -->
+  <NW_Apparel_FrenchCuirassOveralls.description>法军胸甲骑兵穿在盔甲下的衬垫上衣和马裤，免得在马鞍上的漫长一天里被钢甲磨伤。</NW_Apparel_FrenchCuirassOveralls.description>
+
+  <!-- NW_Apparel_FrenchNapoleonsUniform -->
+  <!-- EN: Napoleon's Uniform - Blue -->
+  <NW_Apparel_FrenchNapoleonsUniform.label>拿破仑的军服 - 蓝色</NW_Apparel_FrenchNapoleonsUniform.label>
+  <!-- EN: The blue uniform of a colonel of the Grenadiers of the Imperial Guard, which Napoleon wore on Sundays and for reviews. Its presence alone inspires those around it. -->
+  <NW_Apparel_FrenchNapoleonsUniform.description>帝国近卫军掷弹兵上校的蓝色军服，拿破仑在礼拜日和阅兵时穿着它。仅凭它的出现就足以鼓舞周围的人。</NW_Apparel_FrenchNapoleonsUniform.description>
+
+  <!-- NW_Apparel_FrenchNapoleonsUniformGreen -->
+  <!-- EN: Napoleon's Uniform - Green -->
+  <NW_Apparel_FrenchNapoleonsUniformGreen.label>拿破仑的军服 - 绿色</NW_Apparel_FrenchNapoleonsUniformGreen.label>
+  <!-- EN: The green uniform of a colonel of the Chasseurs à Cheval of the Imperial Guard, Napoleon's everyday campaign dress. Its presence alone inspires those around it. -->
+  <NW_Apparel_FrenchNapoleonsUniformGreen.description>帝国近卫军猎骑兵上校的绿色军服，是拿破仑征战时的日常服装。仅凭它的出现就足以鼓舞周围的人。</NW_Apparel_FrenchNapoleonsUniformGreen.description>
+
+  <!-- NW_Apparel_FrenchCuirass -->
+  <!-- EN: French cuirass -->
+  <NW_Apparel_FrenchCuirass.label>法军胸甲</NW_Apparel_FrenchCuirass.label>
+  <!-- EN: A polished steel breast and back plate worn by French cuirassiers, the heavy cavalry who took their name from it. It stops sabre cuts and many musket balls, at the cost of weight and speed. -->
+  <NW_Apparel_FrenchCuirass.description>法军胸甲骑兵所穿的抛光钢制前胸甲与后背甲，这支重骑兵正是因此得名。它能挡住马刀劈砍和不少火枪弹丸，代价是重量和速度。</NW_Apparel_FrenchCuirass.description>
+
+  <!-- NW_Apparel_FrenchLancerCzapka -->
+  <!-- EN: French Lancer Czapka -->
+  <NW_Apparel_FrenchLancerCzapka.label>法军枪骑兵方顶帽</NW_Apparel_FrenchLancerCzapka.label>
+  <!-- EN: A square-topped Polish-style czapka worn by the French lancers, with a brass sunburst plate and tall plume. -->
+  <NW_Apparel_FrenchLancerCzapka.description>法军枪骑兵佩戴的波兰式方顶帽（恰普卡帽），饰有黄铜旭日帽徽和高耸的羽缨。</NW_Apparel_FrenchLancerCzapka.description>
+
+  <!-- NW_Apparel_FrenchLancerKurtka -->
+  <!-- EN: French Lancer Kurtka -->
+  <NW_Apparel_FrenchLancerKurtka.label>法军枪骑兵短上衣</NW_Apparel_FrenchLancerKurtka.label>
+  <!-- EN: The double-breasted kurtka of the French lancers, cut short for long hours in the saddle. The wool layers soften blunt blows, but offer no real defence against shot or steel. -->
+  <NW_Apparel_FrenchLancerKurtka.description>法军枪骑兵的双排扣短上衣（库尔特卡），为长时间骑乘而裁短。羊毛衣料能缓冲钝击，但对枪弹和刀剑毫无实际防护。</NW_Apparel_FrenchLancerKurtka.description>
+
+  <!-- NW_Apparel_FrenchMarshalBicorn -->
+  <!-- EN: Marshal's Bicorn -->
+  <NW_Apparel_FrenchMarshalBicorn.label>元帅双角帽</NW_Apparel_FrenchMarshalBicorn.label>
+  <!-- EN: A bicorn edged with white ostrich feathers and gold lace, reserved for a Marshal of the Empire, the highest military rank Napoleon could bestow. -->
+  <NW_Apparel_FrenchMarshalBicorn.description>一顶饰有白色鸵鸟羽毛和金饰带的双角帽，专属于帝国元帅，这是拿破仑所能授予的最高军衔。</NW_Apparel_FrenchMarshalBicorn.description>
+
+  <!-- NW_Apparel_FrenchMarshalUniform -->
+  <!-- EN: Marshal's Uniform -->
+  <NW_Apparel_FrenchMarshalUniform.label>元帅制服</NW_Apparel_FrenchMarshalUniform.label>
+  <!-- EN: A Marshal of the Empire's dark blue coat, embroidered in gold oak leaves from collar to cuff. It commands respect in any room, but offers no more protection than any other coat. -->
+  <NW_Apparel_FrenchMarshalUniform.description>帝国元帅的深蓝色上衣，从领口到袖口绣满金色橡叶。无论走到哪里都令人肃然起敬，但防护力与其他上衣并无二致。</NW_Apparel_FrenchMarshalUniform.description>
+
+  <!-- NW_Apparel_FormalShirt -->
+  <!-- EN: formal shirt -->
+  <NW_Apparel_FormalShirt.label>礼服衬衫</NW_Apparel_FormalShirt.label>
+  <!-- EN: A fine linen shirt with a ruffled jabot, worn by gentlemen under a waistcoat and coat. Light and comfortable, but no protection to speak of. -->
+  <NW_Apparel_FormalShirt.description>一件带褶饰胸巾的精细亚麻衬衫，绅士们将其穿在马甲和外套之下。轻便舒适，但谈不上任何防护。</NW_Apparel_FormalShirt.description>
+
+  <!-- NW_Apparel_FormalVest -->
+  <!-- EN: formal waistcoat -->
+  <NW_Apparel_FormalVest.label>礼服马甲</NW_Apparel_FormalVest.label>
+  <!-- EN: A tailored waistcoat, worn over a shirt by gentlemen of the era. It adds a little warmth and a lot of respectability. -->
+  <NW_Apparel_FormalVest.description>一件量身定做的马甲，那个时代的绅士将其穿在衬衫外面。添了一点温暖，更添了许多体面。</NW_Apparel_FormalVest.description>
+
+  <!-- NW_Apparel_TopHat -->
+  <!-- EN: top hat -->
+  <NW_Apparel_TopHat.label>高顶礼帽</NW_Apparel_TopHat.label>
+  <!-- EN: A tall, flat-crowned hat, the mark of a fashionable gentleman of the 1800s. It keeps off the sun and rain, and nothing else. -->
+  <NW_Apparel_TopHat.description>一顶高耸的平顶帽，是19世纪时髦绅士的标志。它能遮阳挡雨，仅此而已。</NW_Apparel_TopHat.description>
+
+  <!-- NW_Apparel_BritishLineShako -->
+  <!-- EN: British Line Shako -->
+  <NW_Apparel_BritishLineShako.label>英军战列步兵筒帽</NW_Apparel_BritishLineShako.label>
+  <!-- EN: The stovepipe shako of the British line infantry, with a brass plate bearing the royal cypher and a white-over-red plume. -->
+  <NW_Apparel_BritishLineShako.description>英军战列步兵的烟囱式筒帽，饰有刻着王室花押的黄铜帽徽和上白下红的羽缨。</NW_Apparel_BritishLineShako.description>
+
+  <!-- NW_Apparel_BritishLightShako -->
+  <!-- EN: British Light Shako -->
+  <NW_Apparel_BritishLightShako.label>英军轻步兵筒帽</NW_Apparel_BritishLightShako.label>
+  <!-- EN: A British light infantry shako with a green plume and bugle-horn badge, worn by the light companies who screened the redcoat line. -->
+  <NW_Apparel_BritishLightShako.description>一顶饰有绿色羽缨和号角徽章的英军轻步兵筒帽，由掩护红衫军战线的轻步兵连佩戴。</NW_Apparel_BritishLightShako.description>
+
+  <!-- NW_Apparel_BritishRifleShako -->
+  <!-- EN: British Rifle Shako -->
+  <NW_Apparel_BritishRifleShako.label>英军来复枪兵筒帽</NW_Apparel_BritishRifleShako.label>
+  <!-- EN: A black shako with a dark green plume and bugle-horn badge, worn by the British riflemen. No brass, so nothing catches the light and gives away a marksman's position. -->
+  <NW_Apparel_BritishRifleShako.description>一顶饰有墨绿色羽缨和号角徽章的黑色筒帽，由英军来复枪兵佩戴。没有黄铜饰件，因此不会反光暴露射手的位置。</NW_Apparel_BritishRifleShako.description>
+
+  <!-- NW_Apparel_BritishBicorn -->
+  <!-- EN: British Officer Bicorn -->
+  <NW_Apparel_BritishBicorn.label>英军军官双角帽</NW_Apparel_BritishBicorn.label>
+  <!-- EN: A black bicorn worn by British infantry officers, plain except for its black cockade and gold loop. -->
+  <NW_Apparel_BritishBicorn.description>英军步兵军官佩戴的黑色双角帽，除了黑色帽徽和金色扣环外别无装饰。</NW_Apparel_BritishBicorn.description>
+
+  <!-- NW_Apparel_BritishHeavyDragoonHelmet -->
+  <!-- EN: Heavy Dragoon Helmet -->
+  <NW_Apparel_BritishHeavyDragoonHelmet.label>重龙骑兵头盔</NW_Apparel_BritishHeavyDragoonHelmet.label>
+  <!-- EN: A brass-crested helmet with a black horsehair mane, worn by British heavy dragoons. The crest gives some protection against downward cuts. -->
+  <NW_Apparel_BritishHeavyDragoonHelmet.description>一顶带黄铜盔冠和黑色马鬃饰的头盔，由英军重龙骑兵佩戴。盔冠对自上而下的劈砍有一定防护。</NW_Apparel_BritishHeavyDragoonHelmet.description>
+
+  <!-- NW_Apparel_BritishLine -->
+  <!-- EN: British Infantry Uniform -->
+  <NW_Apparel_BritishLine.label>英军步兵军服</NW_Apparel_BritishLine.label>
+  <!-- EN: The red coat of the British line infantry, with regimental facings and white crossbelts. The wool layers soften blunt blows, but musket balls and blades pass straight through. -->
+  <NW_Apparel_BritishLine.description>英军战列步兵的红色上衣，配有团属翻领和白色交叉背带。羊毛衣料能缓冲钝击，但火枪弹丸和刀刃可以直接穿透。</NW_Apparel_BritishLine.description>
+
+  <!-- NW_Apparel_BritishLight -->
+  <!-- EN: British Light Uniform -->
+  <NW_Apparel_BritishLight.label>英军轻步兵军服</NW_Apparel_BritishLight.label>
+  <!-- EN: The red coat of a British light company, with wings on the shoulders to mark the skirmishers. Lighter in cut than the line coat, and no better at stopping a musket ball. -->
+  <NW_Apparel_BritishLight.description>英军轻步兵连的红色上衣，肩部的翼形肩饰标志着散兵身份。剪裁比战列步兵上衣轻便，但挡火枪弹丸也好不到哪去。</NW_Apparel_BritishLight.description>
+
+  <!-- NW_Apparel_BritishOfficer -->
+  <!-- EN: British Officer Uniform -->
+  <NW_Apparel_BritishOfficer.label>英军军官制服</NW_Apparel_BritishOfficer.label>
+  <!-- EN: A British officer's scarlet coat of fine cloth with gold lace and a crimson sash. Made by a London tailor rather than an army contractor, and just as vulnerable to shot. -->
+  <NW_Apparel_BritishOfficer.description>英军军官的猩红色精呢上衣，配金饰带和深红色腰带。出自伦敦裁缝而非军需承包商之手，但同样挡不住枪弹。</NW_Apparel_BritishOfficer.description>
+
+  <!-- NW_Apparel_BritishRifle -->
+  <!-- EN: British Rifle Uniform -->
+  <NW_Apparel_BritishRifle.label>英军来复枪兵军服</NW_Apparel_BritishRifle.label>
+  <!-- EN: The dark green jacket and black facings of the British rifle regiments. Its colour lets riflemen blend into cover, where the redcoats would stand out. -->
+  <NW_Apparel_BritishRifle.description>英军来复枪团的墨绿色上衣，配黑色翻领。这种颜色让来复枪兵能融入掩体，而红衫军在那里会格外显眼。</NW_Apparel_BritishRifle.description>
+
+  <!-- NW_Apparel_BritishHeavyDragoon -->
+  <!-- EN: British Heavy Dragoon Uniform -->
+  <NW_Apparel_BritishHeavyDragoon.label>英军重龙骑兵军服</NW_Apparel_BritishHeavyDragoon.label>
+  <!-- EN: The red coat and white breeches of the British heavy dragoons, who rode big horses and carried the heavy 1796 sword. No armour beneath it, only wool. -->
+  <NW_Apparel_BritishHeavyDragoon.description>英军重龙骑兵的红色上衣和白色马裤，他们骑高头大马，佩带1796式重骑兵剑。衣下没有盔甲，只有羊毛。</NW_Apparel_BritishHeavyDragoon.description>
+
+  <!-- NW_Apparel_PrussianLandwehrHat -->
+  <!-- EN: Landwehr Cap -->
+  <NW_Apparel_PrussianLandwehrHat.label>后备军便帽</NW_Apparel_PrussianLandwehrHat.label>
+  <!-- EN: A simple peaked cloth cap with a white tin cross, worn by the Prussian Landwehr, the militia raised in 1813 to drive the French from Germany. -->
+  <NW_Apparel_PrussianLandwehrHat.description>一顶带白色锡制十字徽的简朴布制鸭舌帽，由普鲁士后备军佩戴，这支民兵于1813年组建，旨在将法国人逐出德意志。</NW_Apparel_PrussianLandwehrHat.description>
+
+  <!-- NW_Apparel_PrussianLineHat -->
+  <!-- EN: Prussian Line Shako -->
+  <NW_Apparel_PrussianLineHat.label>普军战列步兵筒帽</NW_Apparel_PrussianLineHat.label>
+  <!-- EN: A black shako with an eagle plate, worn by the Prussian line infantry of the reformed army after 1808. -->
+  <NW_Apparel_PrussianLineHat.description>一顶饰有鹰徽帽章的黑色筒帽，由1808年军事改革后的普鲁士战列步兵佩戴。</NW_Apparel_PrussianLineHat.description>
+
+  <!-- NW_Apparel_PrussianCuirassierHelmet -->
+  <!-- EN: Prussian Cuirassiers Helmet -->
+  <NW_Apparel_PrussianCuirassierHelmet.label>普军胸甲骑兵头盔</NW_Apparel_PrussianCuirassierHelmet.label>
+  <!-- EN: A black-lacquered leather helmet with a brass comb, worn by Prussian cuirassiers. -->
+  <NW_Apparel_PrussianCuirassierHelmet.description>一顶带黄铜盔脊的黑漆皮革头盔，由普军胸甲骑兵佩戴。</NW_Apparel_PrussianCuirassierHelmet.description>
+
+  <!-- NW_Apparel_PrussianLandwehr -->
+  <!-- EN: Prussian Landwehr Tunic - With Pack -->
+  <NW_Apparel_PrussianLandwehr.label>普鲁士后备军上衣 - 带背包</NW_Apparel_PrussianLandwehr.label>
+  <!-- EN: The plain litewka tunic of the Prussian Landwehr, often home-made and dyed whatever colour the district could manage, with a pack for rations and bedroll. The wool layers soften blunt blows, but offer no real defence against shot or steel. -->
+  <NW_Apparel_PrussianLandwehr.description>普鲁士后备军的朴素立特卡上衣，往往是自家缝制，染成当地能弄到的任何颜色，并配有装口粮和铺盖卷的背包。羊毛衣料能缓冲钝击，但对枪弹和刀剑毫无实际防护。</NW_Apparel_PrussianLandwehr.description>
+
+  <!-- NW_Apparel_PrussianLandOff -->
+  <!-- EN: Prussian Landwehr Officer -->
+  <NW_Apparel_PrussianLandOff.label>普鲁士后备军军官制服</NW_Apparel_PrussianLandOff.label>
+  <!-- EN: A Landwehr officer's tunic, cut a little better than the men's and marked with officer's insignia. Many such officers were local landowners and lawyers, not career soldiers. -->
+  <NW_Apparel_PrussianLandOff.description>后备军军官的上衣，剪裁比士兵的稍好，并带有军官标识。这类军官很多是当地地主和律师，而非职业军人。</NW_Apparel_PrussianLandOff.description>
+
+  <!-- NW_Apparel_PrussianLine -->
+  <!-- EN: Prussian Line Uniform -->
+  <NW_Apparel_PrussianLine.label>普军战列步兵军服</NW_Apparel_PrussianLine.label>
+  <!-- EN: The dark blue coat of the Prussian line infantry, with coloured collar and cuffs marking the province, and a pack for rations and bedroll. The wool layers soften blunt blows, but musket balls and blades pass straight through. -->
+  <NW_Apparel_PrussianLine.description>普军战列步兵的深蓝色上衣，以彩色衣领和袖口标示所属省份，并配有装口粮和铺盖卷的背包。羊毛衣料能缓冲钝击，但火枪弹丸和刀刃可以直接穿透。</NW_Apparel_PrussianLine.description>
+
+  <!-- NW_Apparel_PrussianCuirassier -->
+  <!-- EN: Prussian Cuirassiers Uniform -->
+  <NW_Apparel_PrussianCuirassier.label>普军胸甲骑兵军服</NW_Apparel_PrussianCuirassier.label>
+  <!-- EN: The white kollet coat of the Prussian cuirassiers. Unlike their French and Austrian rivals, by 1813 they had given up the breastplate, so the cloth is all that stands between them and the enemy. -->
+  <NW_Apparel_PrussianCuirassier.description>普军胸甲骑兵的白色骑兵短上衣。与法、奥两国的对手不同，他们到1813年已不再穿胸甲，因此挡在他们与敌人之间的只有这层布料。</NW_Apparel_PrussianCuirassier.description>
+
+  <!-- NW_Apparel_AustrianLineShako -->
+  <!-- EN: Austrian Line Shako -->
+  <NW_Apparel_AustrianLineShako.label>奥军战列步兵筒帽</NW_Apparel_AustrianLineShako.label>
+  <!-- EN: A tall felt shako worn by the white-coated line infantry of the Austrian army, with a black-and-yellow Habsburg cockade. -->
+  <NW_Apparel_AustrianLineShako.description>奥地利军队白衣战列步兵佩戴的高毡筒帽，饰有黑黄两色的哈布斯堡帽徽。</NW_Apparel_AustrianLineShako.description>
+
+  <!-- NW_Apparel_AustrianOfficerBicorn -->
+  <!-- EN: Austrian Officer Bicorn -->
+  <NW_Apparel_AustrianOfficerBicorn.label>奥军军官双角帽</NW_Apparel_AustrianOfficerBicorn.label>
+  <!-- EN: A black bicorn with gold loop and black-and-gold tassels, worn by officers of the Austrian army. -->
+  <NW_Apparel_AustrianOfficerBicorn.description>一顶饰有金色扣环和黑金流苏的黑色双角帽，由奥地利军队的军官佩戴。</NW_Apparel_AustrianOfficerBicorn.description>
+
+  <!-- NW_Apparel_AustrianLine -->
+  <!-- EN: Austrian Line Uniform -->
+  <NW_Apparel_AustrianLine.label>奥军战列步兵军服</NW_Apparel_AustrianLine.label>
+  <!-- EN: The famous white coat of the Austrian line infantry, with regimental facings on collar and cuffs. The wool layers soften blunt blows, but musket balls and blades pass straight through. -->
+  <NW_Apparel_AustrianLine.description>奥地利战列步兵著名的白色上衣，衣领和袖口带有团属镶色。羊毛衣料能缓冲钝击，但火枪弹丸和刀刃可以直接穿透。</NW_Apparel_AustrianLine.description>
+
+  <!-- NW_Apparel_AustrianOfficer -->
+  <!-- EN: Austrian Officer Uniform -->
+  <NW_Apparel_AustrianOfficer.label>奥军军官制服</NW_Apparel_AustrianOfficer.label>
+  <!-- EN: An Austrian officer's white coat of finer cloth, with a black-and-gold sash. Elegant, and no better than the men's coat against shot. -->
+  <NW_Apparel_AustrianOfficer.description>奥地利军官的白色上衣，布料更为精细，配黑金腰带。优雅考究，但挡枪弹并不比士兵的上衣强。</NW_Apparel_AustrianOfficer.description>
+
+  <!-- NW_Apparel_AustrianCuirassier -->
+  <!-- EN: Austrian Cuirassiers Uniform -->
+  <NW_Apparel_AustrianCuirassier.label>奥军胸甲骑兵军服</NW_Apparel_AustrianCuirassier.label>
+  <!-- EN: The white coat Austrian cuirassiers wore beneath their breastplate, padded so the steel would not chafe on a long ride. -->
+  <NW_Apparel_AustrianCuirassier.description>奥地利胸甲骑兵穿在胸甲下的白色上衣，带有衬垫，免得长途骑行时被钢甲磨伤。</NW_Apparel_AustrianCuirassier.description>
+
+  <!-- NW_Apparel_AustrianCuirass -->
+  <!-- EN: Austrian cuirass -->
+  <NW_Apparel_AustrianCuirass.label>奥军胸甲</NW_Apparel_AustrianCuirass.label>
+  <!-- EN: A blackened steel breastplate worn by Austrian cuirassiers. Unlike the French, the Austrians wore only the front plate, trading protection for a lighter load. -->
+  <NW_Apparel_AustrianCuirass.description>奥地利胸甲骑兵所穿的发黑钢制胸甲。与法军不同，奥军只穿前胸甲，以牺牲防护换取更轻的负重。</NW_Apparel_AustrianCuirass.description>
+
+  <!-- NW_Apparel_RussianLineShako -->
+  <!-- EN: Russian Line Shako -->
+  <NW_Apparel_RussianLineShako.label>俄军战列步兵筒帽</NW_Apparel_RussianLineShako.label>
+  <!-- EN: A shako worn by the green-coated line infantry of the Russian army, with a brass grenade badge and pompom. -->
+  <NW_Apparel_RussianLineShako.description>俄国军队绿衣战列步兵佩戴的筒帽，饰有黄铜榴弹徽章和绒球。</NW_Apparel_RussianLineShako.description>
+
+  <!-- NW_Apparel_RussianOfficerHat -->
+  <!-- EN: Russian Officer Hat -->
+  <NW_Apparel_RussianOfficerHat.label>俄军军官帽</NW_Apparel_RussianOfficerHat.label>
+  <!-- EN: A Russian officer's shako, distinguished from the men's by its gilt badge and silver-and-black cords. -->
+  <NW_Apparel_RussianOfficerHat.description>俄军军官的筒帽，以镀金徽章和银黑饰绳与士兵的筒帽相区别。</NW_Apparel_RussianOfficerHat.description>
+
+  <!-- NW_Apparel_RussianLine -->
+  <!-- EN: Russian Line Uniform - With Pack -->
+  <NW_Apparel_RussianLine.label>俄军战列步兵军服 - 带背包</NW_Apparel_RussianLine.label>
+  <!-- EN: The dark green coat of the Russian line infantry, with white crossbelts and a rolled greatcoat over the shoulder for the bitter winters. The wool layers soften blunt blows, but musket balls and blades pass straight through. -->
+  <NW_Apparel_RussianLine.description>俄军战列步兵的墨绿色上衣，配白色交叉背带，肩上斜挎着卷起的大衣以抵御严冬。羊毛衣料能缓冲钝击，但火枪弹丸和刀刃可以直接穿透。</NW_Apparel_RussianLine.description>
+
+  <!-- NW_Apparel_RussianJuniorOfficer -->
+  <!-- EN: Russian Junior Officer Uniform -->
+  <NW_Apparel_RussianJuniorOfficer.label>俄军尉官制服</NW_Apparel_RussianJuniorOfficer.label>
+  <!-- EN: The dark green coat of a Russian junior officer, marked by plain shoulder straps instead of epaulettes. -->
+  <NW_Apparel_RussianJuniorOfficer.description>俄军尉官的墨绿色上衣，以朴素的肩带代替肩章作为标识。</NW_Apparel_RussianJuniorOfficer.description>
+
+  <!-- NW_Apparel_RussianOfficer -->
+  <!-- EN: Russian Officer Uniform -->
+  <NW_Apparel_RussianOfficer.label>俄军军官制服</NW_Apparel_RussianOfficer.label>
+  <!-- EN: The dark green coat of a Russian officer, with a single gold epaulette marking his rank. -->
+  <NW_Apparel_RussianOfficer.description>俄军军官的墨绿色上衣，以单侧金色肩章标示军衔。</NW_Apparel_RussianOfficer.description>
+
+  <!-- NW_Apparel_RussianSeniorOfficer -->
+  <!-- EN: Russian Senior Officer Uniform -->
+  <NW_Apparel_RussianSeniorOfficer.label>俄军校官制服</NW_Apparel_RussianSeniorOfficer.label>
+  <!-- EN: The dark green coat of a Russian senior officer, with heavy gold epaulettes on both shoulders. -->
+  <NW_Apparel_RussianSeniorOfficer.description>俄军校官的墨绿色上衣，两肩饰有厚重的金色肩章。</NW_Apparel_RussianSeniorOfficer.description>
+</LanguageData>

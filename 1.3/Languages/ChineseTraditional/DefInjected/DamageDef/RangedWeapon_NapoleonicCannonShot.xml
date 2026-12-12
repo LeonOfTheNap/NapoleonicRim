@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NodamageBomb -->
+  <!-- EN: clustershot -->
+  <NodamageBomb.label>霰彈</NodamageBomb.label>
+  <!-- EN: {0} has been shredded by clustershot. -->
+  <NodamageBomb.deathMessage>{0}被霰彈撕成了碎片。</NodamageBomb.deathMessage>
+</LanguageData>

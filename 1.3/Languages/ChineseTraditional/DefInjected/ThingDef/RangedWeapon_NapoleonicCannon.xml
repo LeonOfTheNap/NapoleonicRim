@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Turret_NW_Cannon -->
+  <!-- EN: 4 pounder cannon -->
+  <Turret_NW_Cannon.label>4磅加農炮</Turret_NW_Cannon.label>
+  <!-- EN: The most basic version of a cannon during the Napoleonic era. Short range but easiest to construct and manage. -->
+  <Turret_NW_Cannon.description>拿破崙時代最基礎的加農炮。射程較短，但最易於建造和操作。</Turret_NW_Cannon.description>
+
+  <!-- Artillery_NW_Cannon_Top -->
+  <!-- EN: cannon -->
+  <Artillery_NW_Cannon_Top.label>加農炮</Artillery_NW_Cannon_Top.label>
+  <!-- EN: An Archaic cannon. Lobs old-school bombs over walls. Very, very inaccurate but long-ranged. -->
+  <Artillery_NW_Cannon_Top.description>一門古老的加農炮。能將老式炮彈拋射過城牆。極不精準，但射程很遠。</Artillery_NW_Cannon_Top.description>
+</LanguageData>

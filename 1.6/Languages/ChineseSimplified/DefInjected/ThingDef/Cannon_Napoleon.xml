@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Turret_Cannon -->
+  <!-- EN: 6-pounder field cannon -->
+  <NW_Turret_Cannon.label>6磅野战炮</NW_Turret_Cannon.label>
+  <!-- EN: A bronze 6-pounder field gun on a wooden carriage, the workhorse of Napoleonic artillery. It must be crewed and loaded by hand. Fires solid round shot that tears through ranks of men, or canister that turns it into a giant shotgun at close range. Short-ranged and slow to reload. -->
+  <NW_Turret_Cannon.description>一门架在木制炮架上的青铜6磅野战炮，是拿破仑时代炮兵的主力。必须有人操作并手工装填。可发射能撕裂人群队列的实心弹，或在近距离把它变成巨型霰弹枪的霰弹。射程短，装填慢。</NW_Turret_Cannon.description>
+
+  <!-- NW_Gun_Cannon -->
+  <!-- EN: field cannon -->
+  <NW_Gun_Cannon.label>野战炮</NW_Gun_Cannon.label>
+  <!-- EN: The barrel of a 6-pounder field cannon. -->
+  <NW_Gun_Cannon.description>6磅野战炮的炮管。</NW_Gun_Cannon.description>
+
+  <!-- NW_Shell_RoundShot -->
+  <!-- EN: round shot -->
+  <NW_Shell_RoundShot.label>实心弹</NW_Shell_RoundShot.label>
+  <!-- EN: A solid iron cannonball. Fired low and flat, it ploughs through anything in its path. -->
+  <NW_Shell_RoundShot.description>一枚实心铁炮弹。低平射出后，会犁穿路径上的一切。</NW_Shell_RoundShot.description>
+
+  <!-- NW_Shell_Canister -->
+  <!-- EN: canister shot -->
+  <NW_Shell_Canister.label>霰弹</NW_Shell_Canister.label>
+  <!-- EN: A tin can packed with iron balls. When fired it bursts at the muzzle and sprays its contents in a cone, shredding infantry at close range. Useless against walls. -->
+  <NW_Shell_Canister.description>一个装满铁弹丸的锡罐。发射时在炮口破裂，将弹丸呈锥形喷射而出，在近距离撕碎步兵。对墙壁无效。</NW_Shell_Canister.description>
+
+  <!-- NW_Bullet_RoundShot -->
+  <!-- EN: cannonball -->
+  <NW_Bullet_RoundShot.label>炮弹</NW_Bullet_RoundShot.label>
+
+  <!-- NW_Bullet_Canister -->
+  <!-- EN: canister -->
+  <NW_Bullet_Canister.label>霰弹</NW_Bullet_Canister.label>
+
+  <!-- NW_Bullet_CanisterBall -->
+  <!-- EN: canister ball -->
+  <NW_Bullet_CanisterBall.label>霰弹丸</NW_Bullet_CanisterBall.label>
+</LanguageData>

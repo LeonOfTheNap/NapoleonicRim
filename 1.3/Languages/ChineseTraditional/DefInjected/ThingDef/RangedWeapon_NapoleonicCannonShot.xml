@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Shell_NWCannonball -->
+  <!-- EN: Standard cannonball -->
+  <Shell_NWCannonball.label>標準炮彈</Shell_NWCannonball.label>
+  <!-- EN: A simple cannon ball designed to be fired from cannons. -->
+  <Shell_NWCannonball.description>一枚簡單的炮彈，用於加農炮發射。</Shell_NWCannonball.description>
+
+  <!-- Bullet_NWCannonball -->
+  <!-- EN: cannonball -->
+  <Bullet_NWCannonball.label>炮彈</Bullet_NWCannonball.label>
+
+  <!-- Shell_NWCannisterShot -->
+  <!-- EN: Cannister shell -->
+  <Shell_NWCannisterShot.label>霰彈</Shell_NWCannisterShot.label>
+  <!-- EN: A cluster of small balls that will fire in the general direction it's aimed at and will dispers to create damage to any entety however it will not destroy any buildings. -->
+  <Shell_NWCannisterShot.description>一簇小鉛彈，朝瞄準的大致方向射出後四散飛濺，傷及任何目標，但不會摧毀建築。</Shell_NWCannisterShot.description>
+
+  <!-- Bullet_NWCannister -->
+  <!-- EN: cannister shot -->
+  <Bullet_NWCannister.label>霰彈</Bullet_NWCannister.label>
+</LanguageData>

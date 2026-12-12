@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_AwardMedalBehavior -->
+  <!-- EN: Spectators -->
+  <NW_AwardMedalBehavior.spectatorsLabel>观礼者</NW_AwardMedalBehavior.spectatorsLabel>
+  <!-- EN: spectate -->
+  <NW_AwardMedalBehavior.spectatorGerund>观礼</NW_AwardMedalBehavior.spectatorGerund>
+  <!-- EN: presenter -->
+  <NW_AwardMedalBehavior.roles.0.label>授勋人</NW_AwardMedalBehavior.roles.0.label>
+  <!-- EN: Awardee -->
+  <NW_AwardMedalBehavior.roles.1.label>受勋者</NW_AwardMedalBehavior.roles.1.label>
+</LanguageData>

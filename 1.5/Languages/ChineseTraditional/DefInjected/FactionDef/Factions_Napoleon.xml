@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- France -->
+  <!-- EN: French Regiment -->
+  <France.label>法蘭西步兵團</France.label>
+  <!-- EN: A French outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <France.description>法軍前哨。大多數前哨都派駐一個團擔任守備，該團既負責防禦，也會在敵對派系來犯時主動出擊。</France.description>
+  <!-- EN: French -->
+  <France.pawnsPlural>法國人</France.pawnsPlural>
+  <!-- EN: Colonel -->
+  <France.leaderTitle>上校</France.leaderTitle>
+
+  <!-- Britain -->
+  <!-- EN: British Regiment -->
+  <Britain.label>不列顛步兵團</Britain.label>
+  <!-- EN: A British outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Britain.description>英軍前哨。大多數前哨都派駐一個團擔任守備，該團既負責防禦，也會在敵對派系來犯時主動出擊。</Britain.description>
+  <!-- EN: British -->
+  <Britain.pawnsPlural>英國人</Britain.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Britain.leaderTitle>上校</Britain.leaderTitle>
+
+  <!-- Prussia -->
+  <!-- EN: Prussian Regiment -->
+  <Prussia.label>普魯士步兵團</Prussia.label>
+  <!-- EN: A Prussian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Prussia.description>普軍前哨。大多數前哨都派駐一個團擔任守備，該團既負責防禦，也會在敵對派系來犯時主動出擊。</Prussia.description>
+  <!-- EN: Prussian -->
+  <Prussia.pawnsPlural>普魯士人</Prussia.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Prussia.leaderTitle>上校</Prussia.leaderTitle>
+</LanguageData>

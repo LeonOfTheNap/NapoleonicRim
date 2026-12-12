@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_AwardedMedal_Thought -->
+  <!-- EN: poor medal ceremony -->
+  <NW_AwardedMedal_Thought.stages.0.label>寒酸的授勋仪式</NW_AwardedMedal_Thought.stages.0.label>
+  <!-- EN: I was given a medal, but the ceremony was underwhelming. Barely anyone showed up. -->
+  <NW_AwardedMedal_Thought.stages.0.description>我获得了一枚勋章，但仪式冷冷清清，几乎没人来。</NW_AwardedMedal_Thought.stages.0.description>
+  <!-- EN: awarded a medal -->
+  <NW_AwardedMedal_Thought.stages.1.label>获授勋章</NW_AwardedMedal_Thought.stages.1.label>
+  <!-- EN: I was recognized for my service. It was a decent ceremony. -->
+  <NW_AwardedMedal_Thought.stages.1.description>我的功绩得到了认可。仪式办得还算体面。</NW_AwardedMedal_Thought.stages.1.description>
+  <!-- EN: grand medal ceremony -->
+  <NW_AwardedMedal_Thought.stages.2.label>隆重的授勋仪式</NW_AwardedMedal_Thought.stages.2.label>
+  <!-- EN: I was recognized for my service before the whole colony. It is an honor to wear this. -->
+  <NW_AwardedMedal_Thought.stages.2.description>我在全殖民地面前因功受到表彰。能佩戴它是我的荣耀。</NW_AwardedMedal_Thought.stages.2.description>
+  <!-- EN: legendary medal ceremony -->
+  <NW_AwardedMedal_Thought.stages.3.label>传奇般的授勋仪式</NW_AwardedMedal_Thought.stages.3.label>
+  <!-- EN: The entire colony gathered to honor me. I will never forget this moment. -->
+  <NW_AwardedMedal_Thought.stages.3.description>整个殖民地都聚集起来向我致敬。我永远不会忘记这一刻。</NW_AwardedMedal_Thought.stages.3.description>
+
+  <!-- NW_WitnessedMedalCeremony_Thought -->
+  <!-- EN: witnessed medal ceremony -->
+  <NW_WitnessedMedalCeremony_Thought.stages.0.label>目睹授勋仪式</NW_WitnessedMedalCeremony_Thought.stages.0.label>
+  <!-- EN: I watched one of our own be honored for their service. It was moving. -->
+  <NW_WitnessedMedalCeremony_Thought.stages.0.description>我看着我们的一员因功受到表彰。令人动容。</NW_WitnessedMedalCeremony_Thought.stages.0.description>
+</LanguageData>

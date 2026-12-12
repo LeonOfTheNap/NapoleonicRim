@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Apparel_FrenchLineShako -->
+  <!-- EN: French Line Shako -->
+  <NW_Apparel_FrenchLineShako.label>法軍戰列步兵筒帽</NW_Apparel_FrenchLineShako.label>
+  <!-- EN: A soft, thick hat designed for French line infantry. -->
+  <NW_Apparel_FrenchLineShako.description>一頂柔軟厚實的帽子，專為法軍戰列步兵設計。</NW_Apparel_FrenchLineShako.description>
+
+  <!-- NW_Apparel_FrenchLightShako -->
+  <!-- EN: French Light Shako -->
+  <NW_Apparel_FrenchLightShako.label>法軍輕步兵筒帽</NW_Apparel_FrenchLightShako.label>
+  <!-- EN: A soft, thick hat designed for French light infantry. -->
+  <NW_Apparel_FrenchLightShako.description>一頂柔軟厚實的帽子，專為法軍輕步兵設計。</NW_Apparel_FrenchLightShako.description>
+
+  <!-- NW_Apparel_FrenchLineOfficerBicorn -->
+  <!-- EN: French Line Officer Bicorn -->
+  <NW_Apparel_FrenchLineOfficerBicorn.label>法軍戰列步兵軍官雙角帽</NW_Apparel_FrenchLineOfficerBicorn.label>
+  <!-- EN: A bicorn hat made for the french line infantry officers. -->
+  <NW_Apparel_FrenchLineOfficerBicorn.description>一頂為法軍戰列步兵軍官制作的雙角帽。</NW_Apparel_FrenchLineOfficerBicorn.description>
+
+  <!-- NW_Apparel_FrenchGrenadierBearskin -->
+  <!-- EN: French Grenadier Bearskin -->
+  <NW_Apparel_FrenchGrenadierBearskin.label>法軍擲彈兵熊皮帽</NW_Apparel_FrenchGrenadierBearskin.label>
+  <!-- EN: A big, fuzzy hat made for Napoleon's finest! -->
+  <NW_Apparel_FrenchGrenadierBearskin.description>一頂毛茸茸的大帽子，專為拿破崙的精銳之師而制！</NW_Apparel_FrenchGrenadierBearskin.description>
+
+  <!-- NW_Apparel_FrenchGrenadierOfficerBearskin -->
+  <!-- EN: French Grenadier Officer Bearskin -->
+  <NW_Apparel_FrenchGrenadierOfficerBearskin.label>法軍擲彈兵軍官熊皮帽</NW_Apparel_FrenchGrenadierOfficerBearskin.label>
+  <!-- EN: A big, fuzzy hat made for Napoleon's finest! -->
+  <NW_Apparel_FrenchGrenadierOfficerBearskin.description>一頂毛茸茸的大帽子，專為拿破崙的精銳之師而制！</NW_Apparel_FrenchGrenadierOfficerBearskin.description>
+
+  <!-- NW_Apparel_FrenchCuirassierHelmet -->
+  <!-- EN: French Cuirassier Helmet -->
+  <NW_Apparel_FrenchCuirassierHelmet.label>法軍胸甲騎兵頭盔</NW_Apparel_FrenchCuirassierHelmet.label>
+  <!-- EN: A helmet made for french heavy cavalry, called Cuirassier because of the Cuirass they wore during combat. -->
+  <NW_Apparel_FrenchCuirassierHelmet.description>為法軍重騎兵制作的頭盔。這些重騎兵因作戰時身披胸甲而被稱為胸甲騎兵。</NW_Apparel_FrenchCuirassierHelmet.description>
+
+  <!-- NW_Apparel_FrenchCuirassierOfficerHelmet -->
+  <!-- EN: French Cuirassier Officer Helmet -->
+  <NW_Apparel_FrenchCuirassierOfficerHelmet.label>法軍胸甲騎兵軍官頭盔</NW_Apparel_FrenchCuirassierOfficerHelmet.label>
+  <!-- EN: A helmet made for french heavy cavalry Officer called Cuirassier because of the Cuirass they wore during combat. -->
+  <NW_Apparel_FrenchCuirassierOfficerHelmet.description>為法軍重騎兵軍官制作的頭盔。這些重騎兵因作戰時身披胸甲而被稱為胸甲騎兵。</NW_Apparel_FrenchCuirassierOfficerHelmet.description>
+
+  <!-- NW_Apparel_FrenchHussarShako -->
+  <!-- EN: French Hussar Shako -->
+  <NW_Apparel_FrenchHussarShako.label>法軍驃騎兵筒帽</NW_Apparel_FrenchHussarShako.label>
+  <!-- EN: A soft, thick hat designed for French hussars. -->
+  <NW_Apparel_FrenchHussarShako.description>一頂柔軟厚實的帽子，專為法軍驃騎兵設計。</NW_Apparel_FrenchHussarShako.description>
+
+  <!-- NW_Apparel_FrenchNapoleonBicorn -->
+  <!-- EN: Napoleon's Bicorn -->
+  <NW_Apparel_FrenchNapoleonBicorn.label>拿破崙的雙角帽</NW_Apparel_FrenchNapoleonBicorn.label>
+  <!-- EN: Napoleon's bicorn. It wasn't usually the standard to wear the bicorn sideways but Napoleon made it his thing! -->
+  <NW_Apparel_FrenchNapoleonBicorn.description>拿破崙的雙角帽。橫戴雙角帽本不合規矩，拿破崙卻讓它成了自己的標誌！</NW_Apparel_FrenchNapoleonBicorn.description>
+
+  <!-- NW_Apparel_NapoleonsCrown -->
+  <!-- EN: Napoleon's Crown -->
+  <NW_Apparel_NapoleonsCrown.label>拿破崙的皇冠</NW_Apparel_NapoleonsCrown.label>
+  <!-- EN: A crown made for Napoleon's Coronation. It was the one he picked up from the gutter! -->
+  <NW_Apparel_NapoleonsCrown.description>為拿破崙加冕禮打造的皇冠。正是他從陰溝裡撿起來的那一頂！</NW_Apparel_NapoleonsCrown.description>
+
+  <!-- NW_Apparel_FrenchLine -->
+  <!-- EN: French Line Infantry Uniform -->
+  <NW_Apparel_FrenchLine.label>法軍戰列步兵軍服</NW_Apparel_FrenchLine.label>
+  <!-- EN: Standard uniform for French line infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_FrenchLine.description>法軍戰列步兵的制式軍服，穿著有一定舒適度。揹包可存放口糧、鋪蓋卷及其他裝備。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_FrenchLine.description>
+
+  <!-- NW_Apparel_FrenchLight -->
+  <!-- EN: French Light Infantry Tunic -->
+  <NW_Apparel_FrenchLight.label>法軍輕步兵上衣</NW_Apparel_FrenchLight.label>
+  <!-- EN: Standard uniform for French light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_FrenchLight.description>法軍輕步兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_FrenchLight.description>
+
+  <!-- NW_Apparel_FrenchLineOfficerApparel -->
+  <!-- EN: French Line Officer Uniform -->
+  <NW_Apparel_FrenchLineOfficerApparel.label>法軍戰列步兵軍官制服</NW_Apparel_FrenchLineOfficerApparel.label>
+  <!-- EN: A uniform made out of the best french fabrics to suit the Officer of the infantry. -->
+  <NW_Apparel_FrenchLineOfficerApparel.description>以最上等的法國布料縫製的制服，專供步兵軍官穿著。</NW_Apparel_FrenchLineOfficerApparel.description>
+
+  <!-- NW_Apparel_FrenchGrenadierApparel -->
+  <!-- EN: French Grenadier's Unfirom -->
+  <NW_Apparel_FrenchGrenadierApparel.label>法軍擲彈兵軍服</NW_Apparel_FrenchGrenadierApparel.label>
+  <!-- EN: Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest! -->
+  <NW_Apparel_FrenchGrenadierApparel.description>法軍擲彈兵的制式軍服。以最好的用料為拿破崙的精銳之師縫製！</NW_Apparel_FrenchGrenadierApparel.description>
+
+  <!-- NW_Apparel_FrenchGrenadierOfficerApparel -->
+  <!-- EN: French Grenadier Officer Uniform -->
+  <NW_Apparel_FrenchGrenadierOfficerApparel.label>法軍擲彈兵軍官制服</NW_Apparel_FrenchGrenadierOfficerApparel.label>
+  <!-- EN: Standard uniform for the French Grenadiers. Made out of the best quality for Napoleon's finest! -->
+  <NW_Apparel_FrenchGrenadierOfficerApparel.description>法軍擲彈兵的制式軍服。以最好的用料為拿破崙的精銳之師縫製！</NW_Apparel_FrenchGrenadierOfficerApparel.description>
+
+  <!-- NW_Apparel_FrenchHussarsOveralls -->
+  <!-- EN: French Hussars's Overalls -->
+  <NW_Apparel_FrenchHussarsOveralls.label>法軍驃騎兵馬褲</NW_Apparel_FrenchHussarsOveralls.label>
+  <!-- EN: French overalls worn by the hussars of the Napoleonic period. -->
+  <NW_Apparel_FrenchHussarsOveralls.description>拿破崙時代法軍驃騎兵所穿的馬褲。</NW_Apparel_FrenchHussarsOveralls.description>
+
+  <!-- NW_Apparel_FrenchHussarsJacket -->
+  <!-- EN: French Hussars's Jacket -->
+  <NW_Apparel_FrenchHussarsJacket.label>法軍驃騎兵上衣</NW_Apparel_FrenchHussarsJacket.label>
+  <!-- EN: French jacket worn by the hussars of the Napoleonic period. -->
+  <NW_Apparel_FrenchHussarsJacket.description>拿破崙時代法軍驃騎兵所穿的上衣。</NW_Apparel_FrenchHussarsJacket.description>
+
+  <!-- NW_Apparel_FrenchCuirassOveralls -->
+  <!-- EN: French Cuirassier's Overalls -->
+  <NW_Apparel_FrenchCuirassOveralls.label>法軍胸甲騎兵內襯服</NW_Apparel_FrenchCuirassOveralls.label>
+  <!-- EN: French overalls worn by the cuirassiers of the Napoleonic period to make wearing the Cuirass a bit more comofrtable. -->
+  <NW_Apparel_FrenchCuirassOveralls.description>拿破崙時代法軍胸甲騎兵所穿的內襯服，讓披掛胸甲時舒適一些。</NW_Apparel_FrenchCuirassOveralls.description>
+
+  <!-- NW_Apparel_FrenchNapoleonsUniform -->
+  <!-- EN: Napoleon's Uniform - Blue -->
+  <NW_Apparel_FrenchNapoleonsUniform.label>拿破崙的軍服 - 藍色</NW_Apparel_FrenchNapoleonsUniform.label>
+  <!-- EN: Napoleon's personal uniform, worn by him everywhere. -->
+  <NW_Apparel_FrenchNapoleonsUniform.description>拿破崙的私人軍服，他走到哪裡都穿著它。</NW_Apparel_FrenchNapoleonsUniform.description>
+
+  <!-- NW_Apparel_FrenchNapoleonsUniformGreen -->
+  <!-- EN: Napoleon's Uniform - Green -->
+  <NW_Apparel_FrenchNapoleonsUniformGreen.label>拿破崙的軍服 - 綠色</NW_Apparel_FrenchNapoleonsUniformGreen.label>
+  <!-- EN: Napoleon's personal uniform, worn by him everywhere. -->
+  <NW_Apparel_FrenchNapoleonsUniformGreen.description>拿破崙的私人軍服，他走到哪裡都穿著它。</NW_Apparel_FrenchNapoleonsUniformGreen.description>
+
+  <!-- NW_Apparel_FrenchCuirass -->
+  <!-- EN: French cuirass -->
+  <NW_Apparel_FrenchCuirass.label>法軍胸甲</NW_Apparel_FrenchCuirass.label>
+  <!-- EN: An armour piece made for french heavy cavalry called Cuirassiers because of the Cuirass they wore during combat. -->
+  <NW_Apparel_FrenchCuirass.description>為法軍重騎兵制作的護甲。這些重騎兵因作戰時身披胸甲而被稱為胸甲騎兵。</NW_Apparel_FrenchCuirass.description>
+
+  <!-- NW_Apparel_BritishLineShako -->
+  <!-- EN: British Line Shako -->
+  <NW_Apparel_BritishLineShako.label>英軍戰列步兵筒帽</NW_Apparel_BritishLineShako.label>
+  <!-- EN: A soft, thick hat designed for British line infantry. -->
+  <NW_Apparel_BritishLineShako.description>一頂柔軟厚實的帽子，專為英軍戰列步兵設計。</NW_Apparel_BritishLineShako.description>
+
+  <!-- NW_Apparel_BritishLightShako -->
+  <!-- EN: British Light Shako -->
+  <NW_Apparel_BritishLightShako.label>英軍輕步兵筒帽</NW_Apparel_BritishLightShako.label>
+  <!-- EN: A soft, thick hat designed for British line infantry. -->
+  <NW_Apparel_BritishLightShako.description>一頂柔軟厚實的帽子，專為英軍戰列步兵設計。</NW_Apparel_BritishLightShako.description>
+
+  <!-- NW_Apparel_BritishRifleShako -->
+  <!-- EN: British Rifle Shako -->
+  <NW_Apparel_BritishRifleShako.label>英軍來復槍兵筒帽</NW_Apparel_BritishRifleShako.label>
+  <!-- EN: A shako made for the British Rifles. -->
+  <NW_Apparel_BritishRifleShako.description>為英軍來復槍團製作的筒帽。</NW_Apparel_BritishRifleShako.description>
+
+  <!-- NW_Apparel_BritishBicorn -->
+  <!-- EN: British Officer Bicorn -->
+  <NW_Apparel_BritishBicorn.label>英軍軍官雙角帽</NW_Apparel_BritishBicorn.label>
+  <!-- EN: A bicorn designed for the British Officer class. -->
+  <NW_Apparel_BritishBicorn.description>為英軍軍官階層設計的雙角帽。</NW_Apparel_BritishBicorn.description>
+
+  <!-- NW_Apparel_BritishHeavyDragoonHelmet -->
+  <!-- EN: Heavy Dragoon Helmet -->
+  <NW_Apparel_BritishHeavyDragoonHelmet.label>重龍騎兵頭盔</NW_Apparel_BritishHeavyDragoonHelmet.label>
+  <!-- EN: A helmet made for the British heavy dragoons. -->
+  <NW_Apparel_BritishHeavyDragoonHelmet.description>為英軍重龍騎兵制作的頭盔。</NW_Apparel_BritishHeavyDragoonHelmet.description>
+
+  <!-- NW_Apparel_BritishLine -->
+  <!-- EN: British Infantry Uniform -->
+  <NW_Apparel_BritishLine.label>英軍步兵軍服</NW_Apparel_BritishLine.label>
+  <!-- EN: Standard uniform for British line infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_BritishLine.description>英軍戰列步兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_BritishLine.description>
+
+  <!-- NW_Apparel_BritishLight -->
+  <!-- EN: British Light Uniform -->
+  <NW_Apparel_BritishLight.label>英軍輕步兵軍服</NW_Apparel_BritishLight.label>
+  <!-- EN: Standard uniform for British light infantry, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_BritishLight.description>英軍輕步兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_BritishLight.description>
+
+  <!-- NW_Apparel_BritishOfficer -->
+  <!-- EN: British Officer uniform -->
+  <NW_Apparel_BritishOfficer.label>英軍軍官制服</NW_Apparel_BritishOfficer.label>
+  <!-- EN: British officer uniform, designed to afford a great level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_BritishOfficer.description>英軍軍官制服，穿著十分舒適。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_BritishOfficer.description>
+
+  <!-- NW_Apparel_BritishRifle -->
+  <!-- EN: British Rifle Uniform -->
+  <NW_Apparel_BritishRifle.label>英軍來復槍兵軍服</NW_Apparel_BritishRifle.label>
+  <!-- EN: Standard uniform for British rifles, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_BritishRifle.description>英軍來復槍兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_BritishRifle.description>
+
+  <!-- NW_Apparel_BritishHeavyDragoon -->
+  <!-- EN: British Heavy Dragoon Uniform -->
+  <NW_Apparel_BritishHeavyDragoon.label>英軍重龍騎兵軍服</NW_Apparel_BritishHeavyDragoon.label>
+  <!-- EN: Standard uniform for British heavy dragoons, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_BritishHeavyDragoon.description>英軍重龍騎兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_BritishHeavyDragoon.description>
+
+  <!-- NW_Apparel_PrussianLandwehrHat -->
+  <!-- EN: Landwehr Cap -->
+  <NW_Apparel_PrussianLandwehrHat.label>後備軍便帽</NW_Apparel_PrussianLandwehrHat.label>
+  <!-- EN: A soft, thick hat designed for Prussian landwehr. -->
+  <NW_Apparel_PrussianLandwehrHat.description>一頂柔軟厚實的帽子，專為普魯士後備軍設計。</NW_Apparel_PrussianLandwehrHat.description>
+
+  <!-- NW_Apparel_PrussianLineHat -->
+  <!-- EN: Prussian Line Shako -->
+  <NW_Apparel_PrussianLineHat.label>普軍戰列步兵筒帽</NW_Apparel_PrussianLineHat.label>
+  <!-- EN: A soft, thick hat designed for Prussian line infantry soldier. -->
+  <NW_Apparel_PrussianLineHat.description>一頂柔軟厚實的帽子，專為普軍戰列步兵設計。</NW_Apparel_PrussianLineHat.description>
+
+  <!-- NW_Apparel_PrussianCuirassierHelmet -->
+  <!-- EN: Prussian Cuirassiers Helmet -->
+  <NW_Apparel_PrussianCuirassierHelmet.label>普軍胸甲騎兵頭盔</NW_Apparel_PrussianCuirassierHelmet.label>
+  <!-- EN: A helmet made for the Prussian cuirassiers. -->
+  <NW_Apparel_PrussianCuirassierHelmet.description>為普軍胸甲騎兵制作的頭盔。</NW_Apparel_PrussianCuirassierHelmet.description>
+
+  <!-- NW_Apparel_PrussianLandwehr -->
+  <!-- EN: Prussian Landwehr Tunic - With Pack -->
+  <NW_Apparel_PrussianLandwehr.label>普魯士後備軍上衣 - 帶揹包</NW_Apparel_PrussianLandwehr.label>
+  <!-- EN: Standard uniform for Prussian Landwehr, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_PrussianLandwehr.description>普魯士後備軍的制式軍服，穿著有一定舒適度。揹包可存放口糧、鋪蓋卷及其他裝備。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_PrussianLandwehr.description>
+
+  <!-- NW_Apparel_PrussianLandOff -->
+  <!-- EN: Prussian Landwehr Officer -->
+  <NW_Apparel_PrussianLandOff.label>普魯士後備軍軍官制服</NW_Apparel_PrussianLandOff.label>
+  <!-- EN: Standard uniform for Prussian Landwehr officer, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_PrussianLandOff.description>普魯士後備軍軍官的制式軍服，穿著有一定舒適度。揹包可存放口糧、鋪蓋卷及其他裝備。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_PrussianLandOff.description>
+
+  <!-- NW_Apparel_PrussianLine -->
+  <!-- EN: Prussian Line Uniform -->
+  <NW_Apparel_PrussianLine.label>普軍戰列步兵軍服</NW_Apparel_PrussianLine.label>
+  <!-- EN: Standard uniform for Prussian Line Infantry, designed to afford a level of comfort. Backpack allows for storing of rations, bedroll, and other gear. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_PrussianLine.description>普軍戰列步兵的制式軍服，穿著有一定舒適度。揹包可存放口糧、鋪蓋卷及其他裝備。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_PrussianLine.description>
+
+  <!-- NW_Apparel_PrussianCuirassier -->
+  <!-- EN: Prussian Cuirassiers Uniform -->
+  <NW_Apparel_PrussianCuirassier.label>普軍胸甲騎兵軍服</NW_Apparel_PrussianCuirassier.label>
+  <!-- EN: Standard uniform for Prussian cuirassiers, designed to afford a level of comfort. Multiple layers absorb some level of blunt force, however sharp objects, including musket balls, have no trouble breaking through. -->
+  <NW_Apparel_PrussianCuirassier.description>普軍胸甲騎兵的制式軍服，穿著有一定舒適度。多層衣料能吸收部分鈍擊，但包括火槍彈丸在內的銳器可以輕易穿透。</NW_Apparel_PrussianCuirassier.description>
+</LanguageData>

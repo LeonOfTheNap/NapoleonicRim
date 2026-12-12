@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NWFrenchLine -->
+  <!-- EN: French Infantry - Line -->
+  <NWFrenchLine.label>法軍步兵 - 戰列</NWFrenchLine.label>
+
+  <!-- NWFrenchLight -->
+  <!-- EN: French Infantry - Light -->
+  <NWFrenchLight.label>法軍步兵 - 輕裝</NWFrenchLight.label>
+
+  <!-- NWFrenchLineOfficer -->
+  <!-- EN: French Line Officer -->
+  <NWFrenchLineOfficer.label>法軍戰列步兵軍官</NWFrenchLineOfficer.label>
+
+  <!-- NWFrenchGren -->
+  <!-- EN: French Grenadier - Line -->
+  <NWFrenchGren.label>法軍擲彈兵 - 戰列</NWFrenchGren.label>
+
+  <!-- NWFrenchGrenOfficer -->
+  <!-- EN: French Grenadier Officer -->
+  <NWFrenchGrenOfficer.label>法軍擲彈兵軍官</NWFrenchGrenOfficer.label>
+
+  <!-- NWFrenchCuirass -->
+  <!-- EN: French Cuirassier - Trooper -->
+  <NWFrenchCuirass.label>法軍胸甲騎兵 - 騎兵</NWFrenchCuirass.label>
+
+  <!-- NWFrenchCuirassOfficer -->
+  <!-- EN: French Cuirassier - Officer -->
+  <NWFrenchCuirassOfficer.label>法軍胸甲騎兵 - 軍官</NWFrenchCuirassOfficer.label>
+
+  <!-- NWFrenchCommand -->
+  <!-- EN: French Colonel -->
+  <NWFrenchCommand.label>法軍上校</NWFrenchCommand.label>
+
+  <!-- NWBritishLine -->
+  <!-- EN: British Infantry - Line -->
+  <NWBritishLine.label>英軍步兵 - 戰列</NWBritishLine.label>
+
+  <!-- NWBritishLight -->
+  <!-- EN: British Infantry - Light -->
+  <NWBritishLight.label>英軍步兵 - 輕裝</NWBritishLight.label>
+
+  <!-- NWBritishOfficer -->
+  <!-- EN: British Infantry Officer -->
+  <NWBritishOfficer.label>英軍步兵軍官</NWBritishOfficer.label>
+
+  <!-- NWBritishCommand -->
+  <!-- EN: British Colonel -->
+  <NWBritishCommand.label>英軍上校</NWBritishCommand.label>
+
+  <!-- NWPrussianLandwehr -->
+  <!-- EN: Prussian Landwehr -->
+  <NWPrussianLandwehr.label>普魯士後備軍</NWPrussianLandwehr.label>
+
+  <!-- NWPrussianLineInfantry -->
+  <!-- EN: Prussian Line Infantry -->
+  <NWPrussianLineInfantry.label>普軍戰列步兵</NWPrussianLineInfantry.label>
+
+  <!-- NWPrussianCuirass -->
+  <!-- EN: Prussian Cuirassier - Trooper -->
+  <NWPrussianCuirass.label>普軍胸甲騎兵 - 騎兵</NWPrussianCuirass.label>
+
+  <!-- NWPrussianCommand -->
+  <!-- EN: Prussian Colonel -->
+  <NWPrussianCommand.label>普軍上校</NWPrussianCommand.label>
+</LanguageData>

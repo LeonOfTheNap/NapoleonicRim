@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- FrenchBriquet -->
+  <!-- EN: handle -->
+  <FrenchBriquet.tools.0.label>握柄</FrenchBriquet.tools.0.label>
+  <!-- EN: edge -->
+  <FrenchBriquet.tools.1.label>刃</FrenchBriquet.tools.1.label>
+  <!-- EN: point -->
+  <FrenchBriquet.tools.2.label>刃尖</FrenchBriquet.tools.2.label>
+  <!-- EN: French Infantry Briquet -->
+  <FrenchBriquet.label>法军步兵短刀</FrenchBriquet.label>
+  <!-- EN: Standard French infantry blade designed as a sidearm in place of the Charleville musket. -->
+  <FrenchBriquet.description>法军步兵的制式刀具，作为沙勒维尔火枪之外的副武器。</FrenchBriquet.description>
+
+  <!-- PrussianBriquet -->
+  <!-- EN: handle -->
+  <PrussianBriquet.tools.0.label>握柄</PrussianBriquet.tools.0.label>
+  <!-- EN: edge -->
+  <PrussianBriquet.tools.1.label>刃</PrussianBriquet.tools.1.label>
+  <!-- EN: point -->
+  <PrussianBriquet.tools.2.label>刃尖</PrussianBriquet.tools.2.label>
+  <!-- EN: Prussian Briquet -->
+  <PrussianBriquet.label>普军步兵短刀</PrussianBriquet.label>
+  <!-- EN: Standard Prussian infantry blade designed as a sidearm or infantry officer weapon. -->
+  <PrussianBriquet.description>普军步兵的制式刀具，用作副武器或步兵军官的佩刀。</PrussianBriquet.description>
+
+  <!-- RifleSword -->
+  <!-- EN: handle -->
+  <RifleSword.tools.0.label>握柄</RifleSword.tools.0.label>
+  <!-- EN: edge -->
+  <RifleSword.tools.1.label>刃</RifleSword.tools.1.label>
+  <!-- EN: point -->
+  <RifleSword.tools.2.label>刃尖</RifleSword.tools.2.label>
+  <!-- EN: edge -->
+  <RifleSword.tools.3.label>刃</RifleSword.tools.3.label>
+  <!-- EN: point -->
+  <RifleSword.tools.4.label>刃尖</RifleSword.tools.4.label>
+  <!-- EN: British Rifle Sword -->
+  <RifleSword.label>英军来复枪剑</RifleSword.label>
+  <!-- EN: Standard British blade designed as a sidearm for the rifle company in case of melee danger. -->
+  <RifleSword.description>英军的制式刀具，供来复枪连在近战危急时用作副武器。</RifleSword.description>
+
+  <!-- FrenchSabre -->
+  <!-- EN: handle -->
+  <FrenchSabre.tools.0.label>握柄</FrenchSabre.tools.0.label>
+  <!-- EN: edge -->
+  <FrenchSabre.tools.1.label>刃</FrenchSabre.tools.1.label>
+  <!-- EN: point -->
+  <FrenchSabre.tools.2.label>刃尖</FrenchSabre.tools.2.label>
+  <!-- EN: French Cavalry Sabre -->
+  <FrenchSabre.label>法军骑兵马刀</FrenchSabre.label>
+  <!-- EN: Standard French cavalry blade designed as the main weapon for french hussars and other light cavalry units. -->
+  <FrenchSabre.description>法军骑兵的制式刀具，是法军骠骑兵及其他轻骑兵部队的主战兵器。</FrenchSabre.description>
+
+  <!-- FrenchHeavySword -->
+  <!-- EN: handle -->
+  <FrenchHeavySword.tools.0.label>握柄</FrenchHeavySword.tools.0.label>
+  <!-- EN: edge -->
+  <FrenchHeavySword.tools.1.label>刃</FrenchHeavySword.tools.1.label>
+  <!-- EN: point -->
+  <FrenchHeavySword.tools.2.label>刃尖</FrenchHeavySword.tools.2.label>
+  <!-- EN: French XI Cuirassier Sword -->
+  <FrenchHeavySword.label>法军共和十一年式胸甲骑兵剑</FrenchHeavySword.label>
+  <!-- EN: A big heavy sword, used by the french heavy cavalry. -->
+  <FrenchHeavySword.description>一柄沉重的大剑，法军重骑兵所用。</FrenchHeavySword.description>
+
+  <!-- SapperAxe -->
+  <!-- EN: handle -->
+  <SapperAxe.tools.0.label>握柄</SapperAxe.tools.0.label>
+  <!-- EN: edge -->
+  <SapperAxe.tools.1.label>刃</SapperAxe.tools.1.label>
+  <!-- EN: point -->
+  <SapperAxe.tools.2.label>刃尖</SapperAxe.tools.2.label>
+  <!-- EN: Sapper Axe -->
+  <SapperAxe.label>工兵斧</SapperAxe.label>
+  <!-- EN: A big, heavy axe designed to tear down enemy defences. -->
+  <SapperAxe.description>一柄沉重的大斧，用于摧毁敌方防御工事。</SapperAxe.description>
+
+  <!-- BritishHeavySword -->
+  <!-- EN: handle -->
+  <BritishHeavySword.tools.0.label>握柄</BritishHeavySword.tools.0.label>
+  <!-- EN: edge -->
+  <BritishHeavySword.tools.1.label>刃</BritishHeavySword.tools.1.label>
+  <!-- EN: point -->
+  <BritishHeavySword.tools.2.label>刃尖</BritishHeavySword.tools.2.label>
+  <!-- EN: British 1796 Heavy Sword -->
+  <BritishHeavySword.label>英军1796式重骑兵剑</BritishHeavySword.label>
+  <!-- EN: A big heavy sword, used by the british heavy cavalry. -->
+  <BritishHeavySword.description>一柄沉重的大剑，英军重骑兵所用。</BritishHeavySword.description>
+
+  <!-- OfficerSword -->
+  <!-- EN: Officer Sword -->
+  <OfficerSword.label>军官佩剑</OfficerSword.label>
+  <!-- EN: Standard Officer sword. Exceptionally sharp and extremely well made. -->
+  <OfficerSword.description>制式军官佩剑。异常锋利，做工极为精良。</OfficerSword.description>
+  <!-- EN: handle -->
+  <OfficerSword.tools.0.label>握柄</OfficerSword.tools.0.label>
+  <!-- EN: blade -->
+  <OfficerSword.tools.1.label>刀身</OfficerSword.tools.1.label>
+  <!-- EN: point -->
+  <OfficerSword.tools.2.label>刃尖</OfficerSword.tools.2.label>
+
+  <!-- Bullet_Musket -->
+  <!-- EN: Musket Ball -->
+  <Bullet_Musket.label>火枪弹丸</Bullet_Musket.label>
+
+  <!-- Bullet_Rifle -->
+  <!-- EN: Rifle Ball -->
+  <Bullet_Rifle.label>来复枪弹丸</Bullet_Rifle.label>
+
+  <!-- CharlevilleMusket -->
+  <!-- EN: bayonet -->
+  <CharlevilleMusket.tools.0.label>刺刀</CharlevilleMusket.tools.0.label>
+  <!-- EN: stock -->
+  <CharlevilleMusket.tools.1.label>枪托</CharlevilleMusket.tools.1.label>
+  <!-- EN: Charleville Musket -->
+  <CharlevilleMusket.label>沙勒维尔火枪</CharlevilleMusket.label>
+  <!-- EN: Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <CharlevilleMusket.description>制式沙勒维尔火枪，1777年定型，作为步兵的标准火枪。前装式，装填缓慢，但弹丸威力惊人。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</CharlevilleMusket.description>
+
+  <!-- CharlevilleMusketLight -->
+  <!-- EN: stock -->
+  <CharlevilleMusketLight.tools.0.label>枪托</CharlevilleMusketLight.tools.0.label>
+  <!-- EN: Charleville Light Musket -->
+  <CharlevilleMusketLight.label>沙勒维尔轻型火枪</CharlevilleMusketLight.label>
+  <!-- EN: Standard pattern Charleville musket, designed in 1777 as a standard infantry musket. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <CharlevilleMusketLight.description>制式沙勒维尔火枪，1777年定型，作为步兵的标准火枪。前装式，装填缓慢，但弹丸威力惊人。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</CharlevilleMusketLight.description>
+
+  <!-- BrownBessMusket -->
+  <!-- EN: bayonet -->
+  <BrownBessMusket.tools.0.label>刺刀</BrownBessMusket.tools.0.label>
+  <!-- EN: stock -->
+  <BrownBessMusket.tools.1.label>枪托</BrownBessMusket.tools.1.label>
+  <!-- EN: Brown Bess Musket -->
+  <BrownBessMusket.label>褐贝丝火枪</BrownBessMusket.label>
+  <!-- EN: Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <BrownBessMusket.description>陆军式褐贝丝火枪。比法国同类火枪更重，装填时间稍长，但射击更精准。前装式，装填缓慢，但弹丸威力惊人。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</BrownBessMusket.description>
+
+  <!-- OfficerPistol -->
+  <!-- EN: Officer's Pistol -->
+  <OfficerPistol.label>军官手枪</OfficerPistol.label>
+  <!-- EN: Land pattern Brown Bess musket. Heavier than its french counterpart, resulting in a slightly longer reload time but more accurate fire. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <OfficerPistol.description>陆军式褐贝丝火枪。比法国同类火枪更重，装填时间稍长，但射击更精准。前装式，装填缓慢，但弹丸威力惊人。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</OfficerPistol.description>
+  <!-- EN: stock -->
+  <OfficerPistol.tools.0.label>枪托</OfficerPistol.tools.0.label>
+
+  <!-- BakerRifle -->
+  <!-- EN: stock -->
+  <BakerRifle.tools.0.label>枪托</BakerRifle.tools.0.label>
+  <!-- EN: Baker Rifle -->
+  <BakerRifle.label>贝克来复枪</BakerRifle.label>
+  <!-- EN: Baker rifle. Standard weapon assigned to rifle regiments in the British army. Highly accurate, but require an extensive reload time. Muzzleloaded, with a slow reload time but devastating power behind the bullet. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <BakerRifle.description>贝克来复枪。英国陆军来复枪团的制式武器。精度极高，但装填耗时很长。前装式，装填缓慢，但弹丸威力惊人。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</BakerRifle.description>
+
+  <!-- Potsdam -->
+  <!-- EN: bayonet -->
+  <Potsdam.tools.0.label>刺刀</Potsdam.tools.0.label>
+  <!-- EN: stock -->
+  <Potsdam.tools.1.label>枪托</Potsdam.tools.1.label>
+  <!-- EN: Potsdam 1809 Musket -->
+  <Potsdam.label>波茨坦1809式火枪</Potsdam.label>
+  <!-- EN: New model musket replacing the ancient 1740 Frederick musket. Lighter and faster to reload than other weapons, the cartridge is slightly smaller and wounds somewhat less, but carries a slightly better range than French and British counterparts. Bullets fired from these weapons were often lead, which in turn resulted in many infections and amputations from wounds caused by these weapons. -->
+  <Potsdam.description>取代老旧的1740式腓特烈火枪的新式火枪。比其他武器更轻、装填更快，弹药略小、杀伤稍弱，但射程略胜法英同类火枪。这类武器发射的多为铅弹，造成的伤口常引发感染，导致大量截肢。</Potsdam.description>
+</LanguageData>
