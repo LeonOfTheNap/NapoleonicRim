@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- France -->
+  <!-- EN: French Regiment -->
+  <France.label>法兰西步兵团</France.label>
+  <!-- EN: A French outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <France.description>法军前哨。大多数前哨都派驻一个团担任守备，该团既负责防御，也会在敌对派系来犯时主动出击。</France.description>
+  <!-- EN: French -->
+  <France.pawnsPlural>法国人</France.pawnsPlural>
+  <!-- EN: Marshal -->
+  <France.leaderTitle>元帅</France.leaderTitle>
+
+  <!-- Britain -->
+  <!-- EN: British Regiment -->
+  <Britain.label>不列颠步兵团</Britain.label>
+  <!-- EN: A British outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Britain.description>英军前哨。大多数前哨都派驻一个团担任守备，该团既负责防御，也会在敌对派系来犯时主动出击。</Britain.description>
+  <!-- EN: British -->
+  <Britain.pawnsPlural>英国人</Britain.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Britain.leaderTitle>上校</Britain.leaderTitle>
+
+  <!-- Prussia -->
+  <!-- EN: Prussian Regiment -->
+  <Prussia.label>普鲁士步兵团</Prussia.label>
+  <!-- EN: A Prussian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Prussia.description>普军前哨。大多数前哨都派驻一个团担任守备，该团既负责防御，也会在敌对派系来犯时主动出击。</Prussia.description>
+  <!-- EN: Prussian -->
+  <Prussia.pawnsPlural>普鲁士人</Prussia.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Prussia.leaderTitle>上校</Prussia.leaderTitle>
+
+  <!-- Austria -->
+  <!-- EN: Austrian Regiment -->
+  <Austria.label>奥地利步兵团</Austria.label>
+  <!-- EN: An Austrian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Austria.description>奥军前哨。大多数前哨都派驻一个团担任守备，该团既负责防御，也会在敌对派系来犯时主动出击。</Austria.description>
+  <!-- EN: Austrian -->
+  <Austria.pawnsPlural>奥地利人</Austria.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Austria.leaderTitle>上校</Austria.leaderTitle>
+
+  <!-- Russia -->
+  <!-- EN: Russian Regiment -->
+  <Russia.label>俄罗斯步兵团</Russia.label>
+  <!-- EN: A Russian outpost. Most outposts are assigned a regiment for garrison, and this regiment acts as both a defense and an offense in the case of attacking enemy factions. -->
+  <Russia.description>俄军前哨。大多数前哨都派驻一个团担任守备，该团既负责防御，也会在敌对派系来犯时主动出击。</Russia.description>
+  <!-- EN: Russian -->
+  <Russia.pawnsPlural>俄国人</Russia.pawnsPlural>
+  <!-- EN: Colonel -->
+  <Russia.leaderTitle>上校</Russia.leaderTitle>
+</LanguageData>

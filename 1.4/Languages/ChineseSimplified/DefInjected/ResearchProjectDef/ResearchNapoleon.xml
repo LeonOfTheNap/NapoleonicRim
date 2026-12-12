@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- FrenchEarlyTechnology -->
+  <!-- EN: French Early Technology -->
+  <FrenchEarlyTechnology.label>法兰西早期技术</FrenchEarlyTechnology.label>
+  <!-- EN: The first path down the French line of technology. Developments in functional line apparel, the Charleville musket, French infantry briquet. Further development down this line will result in cavalry technology and cannon technology. -->
+  <FrenchEarlyTechnology.description>法兰西技术路线的第一步。研发实用的战列步兵服装、沙勒维尔火枪和法军步兵短刀。沿此路线继续发展将解锁骑兵技术和火炮技术。</FrenchEarlyTechnology.description>
+
+  <!-- BritishEarlyTechnology -->
+  <!-- EN: British Early Technology -->
+  <BritishEarlyTechnology.label>不列颠早期技术</BritishEarlyTechnology.label>
+  <!-- EN: The first path down the British line of technology. Developments in functional line apparel, the Brown Bess musket and Baker Rifle. Further development down this line will result in cavalry technology and cannon technology. -->
+  <BritishEarlyTechnology.description>不列颠技术路线的第一步。研发实用的战列步兵服装、褐贝丝火枪和贝克来复枪。沿此路线继续发展将解锁骑兵技术和火炮技术。</BritishEarlyTechnology.description>
+
+  <!-- PrussianEarlyTechnology -->
+  <!-- EN: Prussian Early Technology -->
+  <PrussianEarlyTechnology.label>普鲁士早期技术</PrussianEarlyTechnology.label>
+  <!-- EN: The first path down the Prussian line of technology. Developments include functional line apparel and the Potsdam 1809 model flintlock musket. Further development down this line will result in cavalry technology and cannon technology. -->
+  <PrussianEarlyTechnology.description>普鲁士技术路线的第一步。研发内容包括实用的战列步兵服装和波茨坦1809式燧发火枪。沿此路线继续发展将解锁骑兵技术和火炮技术。</PrussianEarlyTechnology.description>
+</LanguageData>

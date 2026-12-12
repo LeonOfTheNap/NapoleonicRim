@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NW_MedalsTab>勳章</NW_MedalsTab>
+  <NW_NoMedals>該殖民者尚未獲授任何勳章。</NW_NoMedals>
+  <NW_Record>記錄</NW_Record>
+  <NW_AwardCeremony>授勳儀式</NW_AwardCeremony>
+  <NW_BeginCeremony>開始儀式</NW_BeginCeremony>
+  <NW_WriteCitation>撰寫嘉獎詞</NW_WriteCitation>
+  <NW_WriteCitationDesc>撰寫將鐫刻在這枚勳章上的嘉獎詞。勳章一經授予，嘉獎詞將永久封存。</NW_WriteCitationDesc>
+  <NW_EditCitation>編輯嘉獎詞</NW_EditCitation>
+  <NW_ConfirmButton>確認</NW_ConfirmButton>
+  <NW_ClearButton>清除</NW_ClearButton>
+  <NW_CloseButton>關閉</NW_CloseButton>
+  <NW_PawnDeceased>{0}（已故）</NW_PawnDeceased>
+  <NW_CitationDesc>撰寫或編輯鐫刻在這枚勳章上的嘉獎詞。</NW_CitationDesc>
+  <NW_CeremonyDesc>召集殖民地全體成員，正式向一名殖民者頒授這枚勳章。</NW_CeremonyDesc>
+  <NW_DisabledAlreadyAwarded>勳章已被授予。</NW_DisabledAlreadyAwarded>
+  <NW_DisabledRequiresPresenter>需要一名合適的授勳人。</NW_DisabledRequiresPresenter>
+  <NW_MedalLocked>這枚勳章已鎖定，無法從該角色身上取下。點擊解鎖。</NW_MedalLocked>
+  <NW_MedalUnlocked>這枚勳章未鎖定，可以從該角色身上取下。點擊鎖定。</NW_MedalUnlocked>
+  <NW_MedalPresentedBy>授勳人：{0}</NW_MedalPresentedBy>
+  <NW_MedalAwardedTo>受勳人：{0}</NW_MedalAwardedTo>
+  <NW_MustBeLeaderOrGuide>必須是領袖或道德導師。</NW_MustBeLeaderOrGuide>
+  <NW_FailMedalNeedsCeremony>勳章只能通過儀式授予</NW_FailMedalNeedsCeremony>
+  <NW_MedalCatalog>勳章</NW_MedalCatalog>
+  <NW_MedalLockedResearch>未解鎖。所需研究：{0}</NW_MedalLockedResearch>
+  <NW_MedalWornFor>已佩戴 {0} 天</NW_MedalWornFor>
+  <NW_AwardedAtQualityCeremony>（儀式質量：{0}）</NW_AwardedAtQualityCeremony>
+  <NW_AwardingMayRemove>可能移除{0}（{1}）</NW_AwardingMayRemove>
+  <NW_AwardingMayGrant>可能獲得{0}（{1}）</NW_AwardingMayGrant>
+  <MedalBiocodeReject>這枚勳章已為{0}專屬銘刻，他人無法佩戴。</MedalBiocodeReject>
+</LanguageData>

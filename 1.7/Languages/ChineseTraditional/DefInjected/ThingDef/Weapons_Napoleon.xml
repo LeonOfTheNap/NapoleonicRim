@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_FrenchBriquet -->
+  <!-- EN: handle -->
+  <NW_FrenchBriquet.tools.0.label>握柄</NW_FrenchBriquet.tools.0.label>
+  <!-- EN: edge -->
+  <NW_FrenchBriquet.tools.1.label>刃</NW_FrenchBriquet.tools.1.label>
+  <!-- EN: point -->
+  <NW_FrenchBriquet.tools.2.label>刃尖</NW_FrenchBriquet.tools.2.label>
+  <!-- EN: French Infantry Briquet -->
+  <NW_FrenchBriquet.label>法軍步兵短刀</NW_FrenchBriquet.label>
+  <!-- EN: The short, curved briquet sword carried by French infantrymen as a sidearm. More often used to chop firewood than enemies, but deadly enough at close quarters. -->
+  <NW_FrenchBriquet.description>法軍步兵作為副武器攜帶的短彎刀。砍柴的時候比砍敵人的時候多，但近身時也足夠致命。</NW_FrenchBriquet.description>
+
+  <!-- NW_PrussianBriquet -->
+  <!-- EN: handle -->
+  <NW_PrussianBriquet.tools.0.label>握柄</NW_PrussianBriquet.tools.0.label>
+  <!-- EN: edge -->
+  <NW_PrussianBriquet.tools.1.label>刃</NW_PrussianBriquet.tools.1.label>
+  <!-- EN: point -->
+  <NW_PrussianBriquet.tools.2.label>刃尖</NW_PrussianBriquet.tools.2.label>
+  <!-- EN: Prussian Briquet -->
+  <NW_PrussianBriquet.label>普軍步兵短刀</NW_PrussianBriquet.label>
+  <!-- EN: A short infantry sabre carried by Prussian infantrymen and NCOs as a sidearm. Plain and sturdy, a tool as much as a weapon. -->
+  <NW_PrussianBriquet.description>普軍步兵和士官作為副武器攜帶的步兵短馬刀。樸實耐用，既是武器也是工具。</NW_PrussianBriquet.description>
+
+  <!-- NW_RifleSword -->
+  <!-- EN: handle -->
+  <NW_RifleSword.tools.0.label>握柄</NW_RifleSword.tools.0.label>
+  <!-- EN: edge -->
+  <NW_RifleSword.tools.1.label>刃</NW_RifleSword.tools.1.label>
+  <!-- EN: point -->
+  <NW_RifleSword.tools.2.label>刃尖</NW_RifleSword.tools.2.label>
+  <!-- EN: edge -->
+  <NW_RifleSword.tools.3.label>刃</NW_RifleSword.tools.3.label>
+  <!-- EN: point -->
+  <NW_RifleSword.tools.4.label>刃尖</NW_RifleSword.tools.4.label>
+  <!-- EN: British Rifle Sword -->
+  <NW_RifleSword.label>英軍來復槍劍</NW_RifleSword.label>
+  <!-- EN: The long sword bayonet of the British rifle regiments. It can be fixed to a Baker rifle or used on its own as a short sword when the enemy gets too close. -->
+  <NW_RifleSword.description>英軍來復槍團的長劍式刺刀。可裝在貝克來復槍上，敵人逼近時也可單獨當作短劍使用。</NW_RifleSword.description>
+
+  <!-- NW_FrenchSabre -->
+  <!-- EN: handle -->
+  <NW_FrenchSabre.tools.0.label>握柄</NW_FrenchSabre.tools.0.label>
+  <!-- EN: edge -->
+  <NW_FrenchSabre.tools.1.label>刃</NW_FrenchSabre.tools.1.label>
+  <!-- EN: point -->
+  <NW_FrenchSabre.tools.2.label>刃尖</NW_FrenchSabre.tools.2.label>
+  <!-- EN: French Cavalry Sabre -->
+  <NW_FrenchSabre.label>法軍騎兵馬刀</NW_FrenchSabre.label>
+  <!-- EN: The curved light cavalry sabre of the French hussars and chasseurs, made for slashing from the saddle at full gallop. -->
+  <NW_FrenchSabre.description>法軍驃騎兵和獵騎兵的輕騎兵彎馬刀，專為全速馳騁時在馬背上劈砍而造。</NW_FrenchSabre.description>
+
+  <!-- NW_FrenchHeavySword -->
+  <!-- EN: handle -->
+  <NW_FrenchHeavySword.tools.0.label>握柄</NW_FrenchHeavySword.tools.0.label>
+  <!-- EN: edge -->
+  <NW_FrenchHeavySword.tools.1.label>刃</NW_FrenchHeavySword.tools.1.label>
+  <!-- EN: point -->
+  <NW_FrenchHeavySword.tools.2.label>刃尖</NW_FrenchHeavySword.tools.2.label>
+  <!-- EN: French XI Cuirassier Sword -->
+  <NW_FrenchHeavySword.label>法軍共和十一年式胸甲騎兵劍</NW_FrenchHeavySword.label>
+  <!-- EN: The long, straight An XI sword of the French cuirassiers. Its point is made for thrusting through an enemy at the charge. -->
+  <NW_FrenchHeavySword.description>法軍胸甲騎兵的共和十一年式長直劍。劍尖專為衝鋒時刺穿敵人而設計。</NW_FrenchHeavySword.description>
+
+  <!-- NW_SapperAxe -->
+  <!-- EN: handle -->
+  <NW_SapperAxe.tools.0.label>握柄</NW_SapperAxe.tools.0.label>
+  <!-- EN: edge -->
+  <NW_SapperAxe.tools.1.label>刃</NW_SapperAxe.tools.1.label>
+  <!-- EN: point -->
+  <NW_SapperAxe.tools.2.label>刃尖</NW_SapperAxe.tools.2.label>
+  <!-- EN: handle -->
+  <NW_SapperAxe.tools.3.label>握柄</NW_SapperAxe.tools.3.label>
+  <!-- EN: blade -->
+  <NW_SapperAxe.tools.4.label>刀身</NW_SapperAxe.tools.4.label>
+  <!-- EN: head -->
+  <NW_SapperAxe.tools.5.label>斧頭</NW_SapperAxe.tools.5.label>
+  <!-- EN: Sapper Axe -->
+  <NW_SapperAxe.label>工兵斧</NW_SapperAxe.label>
+  <!-- EN: A heavy, long-handled axe carried by sappers, the engineers who cleared obstacles and broke into fortifications. Its broad head bites deep into doors and walls. -->
+  <NW_SapperAxe.description>工兵攜帶的重型長柄斧。工兵負責清除障礙、攻破要塞，寬大的斧頭能深深劈入門和牆壁。</NW_SapperAxe.description>
+
+  <!-- NW_BritishHeavySword -->
+  <!-- EN: handle -->
+  <NW_BritishHeavySword.tools.0.label>握柄</NW_BritishHeavySword.tools.0.label>
+  <!-- EN: edge -->
+  <NW_BritishHeavySword.tools.1.label>刃</NW_BritishHeavySword.tools.1.label>
+  <!-- EN: point -->
+  <NW_BritishHeavySword.tools.2.label>刃尖</NW_BritishHeavySword.tools.2.label>
+  <!-- EN: British 1796 Heavy Sword -->
+  <NW_BritishHeavySword.label>英軍1796式重騎兵劍</NW_BritishHeavySword.label>
+  <!-- EN: The 1796 Pattern heavy cavalry sword, a broad straight blade used by British heavy dragoons. Crude but brutally effective in a cut. -->
+  <NW_BritishHeavySword.description>1796式重騎兵劍，英軍重龍騎兵使用的寬刃直劍。做工粗糙，但劈砍起來極其兇狠。</NW_BritishHeavySword.description>
+
+  <!-- NW_FrenchLance -->
+  <!-- EN: French Cavalry Lance -->
+  <NW_FrenchLance.label>法軍騎兵長槍</NW_FrenchLance.label>
+  <!-- EN: A long ash-shafted lance with a steel head and pennon, carried by French lancers. Devastating on the charge, but slow to recover between thrusts. -->
+  <NW_FrenchLance.description>一支白蠟木杆的長槍，配鋼製槍頭和三角小旗，由法軍槍騎兵攜帶。衝鋒時威力驚人，但每次刺擊後收槍較慢。</NW_FrenchLance.description>
+  <!-- EN: shaft -->
+  <NW_FrenchLance.tools.0.label>槍桿</NW_FrenchLance.tools.0.label>
+  <!-- EN: point -->
+  <NW_FrenchLance.tools.1.label>刃尖</NW_FrenchLance.tools.1.label>
+
+  <!-- NW_OfficerSword -->
+  <!-- EN: Officer Sword -->
+  <NW_OfficerSword.label>軍官佩劍</NW_OfficerSword.label>
+  <!-- EN: A light, finely made officer's sword, balanced for quick cuts. Exceptionally sharp and a mark of rank as much as a weapon. -->
+  <NW_OfficerSword.description>一柄輕巧精緻的軍官佩劍，重心均衡，便於快速劈砍。異常鋒利，既是武器，也是軍階的象徵。</NW_OfficerSword.description>
+  <!-- EN: handle -->
+  <NW_OfficerSword.tools.0.label>握柄</NW_OfficerSword.tools.0.label>
+  <!-- EN: blade -->
+  <NW_OfficerSword.tools.1.label>刀身</NW_OfficerSword.tools.1.label>
+  <!-- EN: point -->
+  <NW_OfficerSword.tools.2.label>刃尖</NW_OfficerSword.tools.2.label>
+
+  <!-- NW_Bullet_Musket -->
+  <!-- EN: Musket Ball -->
+  <NW_Bullet_Musket.label>火槍彈丸</NW_Bullet_Musket.label>
+
+  <!-- NW_Bullet_Rifle -->
+  <!-- EN: Rifle Ball -->
+  <NW_Bullet_Rifle.label>來復槍彈丸</NW_Bullet_Rifle.label>
+
+  <!-- NW_CharlevilleMusket -->
+  <!-- EN: bayonet -->
+  <NW_CharlevilleMusket.tools.0.label>刺刀</NW_CharlevilleMusket.tools.0.label>
+  <!-- EN: stock -->
+  <NW_CharlevilleMusket.tools.1.label>槍托</NW_CharlevilleMusket.tools.1.label>
+  <!-- EN: Charleville Musket -->
+  <NW_CharlevilleMusket.label>沙勒維爾火槍</NW_CharlevilleMusket.label>
+  <!-- EN: The 1777 pattern Charleville musket, the standard firearm of the French infantry throughout the Napoleonic Wars. Reliable, smoothbore and slow to reload. Its soft lead balls leave wounds that often turn septic. -->
+  <NW_CharlevilleMusket.description>1777式沙勒維爾火槍，整個拿破崙戰爭期間法軍步兵的標準火器。可靠的滑膛槍，裝填緩慢。其軟鉛彈丸造成的傷口常會化膿感染。</NW_CharlevilleMusket.description>
+
+  <!-- NW_CharlevilleMusketLight -->
+  <!-- EN: stock -->
+  <NW_CharlevilleMusketLight.tools.0.label>槍托</NW_CharlevilleMusketLight.tools.0.label>
+  <!-- EN: Charleville Light Musket -->
+  <NW_CharlevilleMusketLight.label>沙勒維爾輕型火槍</NW_CharlevilleMusketLight.label>
+  <!-- EN: A shorter, lighter version of the Charleville musket, carried by French light infantry and dragoons. Quicker to handle and slightly more accurate at range than the full-length musket. -->
+  <NW_CharlevilleMusketLight.description>沙勒維爾火槍的短輕型版本，由法軍輕步兵和龍騎兵攜帶。比全長火槍操作更快，遠距離精度也略高。</NW_CharlevilleMusketLight.description>
+
+  <!-- NW_BrownBessMusket -->
+  <!-- EN: bayonet -->
+  <NW_BrownBessMusket.tools.0.label>刺刀</NW_BrownBessMusket.tools.0.label>
+  <!-- EN: stock -->
+  <NW_BrownBessMusket.tools.1.label>槍托</NW_BrownBessMusket.tools.1.label>
+  <!-- EN: Brown Bess Musket -->
+  <NW_BrownBessMusket.label>褐貝絲火槍</NW_BrownBessMusket.label>
+  <!-- EN: The India Pattern Brown Bess, the musket that armed the British redcoat through the Napoleonic Wars. Robust, smoothbore and slow to reload, it was famous for the disciplined volleys British infantry fired with it. -->
+  <NW_BrownBessMusket.description>印度式褐貝絲，拿破崙戰爭期間英國紅衫軍的制式火槍。堅固的滑膛槍，裝填緩慢，因英軍步兵用它打出的嚴整齊射而聞名。</NW_BrownBessMusket.description>
+
+  <!-- NW_OfficerPistol -->
+  <!-- EN: Officer's Pistol -->
+  <NW_OfficerPistol.label>軍官手槍</NW_OfficerPistol.label>
+  <!-- EN: A flintlock pistol carried by officers as a sidearm. Quick to bring to bear at close quarters, but inaccurate beyond a few paces and slow to reload. -->
+  <NW_OfficerPistol.description>軍官作為副武器攜帶的燧發手槍。近距離出槍迅速，但幾步之外便失了準頭，裝填也慢。</NW_OfficerPistol.description>
+  <!-- EN: stock -->
+  <NW_OfficerPistol.tools.0.label>槍托</NW_OfficerPistol.tools.0.label>
+
+  <!-- NW_BakerRifle -->
+  <!-- EN: stock -->
+  <NW_BakerRifle.tools.0.label>槍托</NW_BakerRifle.tools.0.label>
+  <!-- EN: Baker Rifle -->
+  <NW_BakerRifle.label>貝克來復槍</NW_BakerRifle.label>
+  <!-- EN: The Baker rifle, issued to the British rifle regiments. Its rifled barrel makes it far more accurate at long range than any musket, but loading the tight-fitting ball takes much longer. -->
+  <NW_BakerRifle.description>貝克來復槍，配發給英軍來復槍團。膛線槍管使它的遠距離精度遠超任何火槍，但裝填緊配合的彈丸要花更長時間。</NW_BakerRifle.description>
+
+  <!-- NW_Potsdam -->
+  <!-- EN: bayonet -->
+  <NW_Potsdam.tools.0.label>刺刀</NW_Potsdam.tools.0.label>
+  <!-- EN: stock -->
+  <NW_Potsdam.tools.1.label>槍托</NW_Potsdam.tools.1.label>
+  <!-- EN: Potsdam 1809 Musket -->
+  <NW_Potsdam.label>波茨坦1809式火槍</NW_Potsdam.label>
+  <!-- EN: The 1809 Potsdam musket that replaced the old Frederician pattern in the reformed Prussian army. Modelled on the French Charleville, it is a sturdy smoothbore that is slow to reload. -->
+  <NW_Potsdam.description>1809式波茨坦火槍，在改革後的普魯士軍隊中取代了老式腓特烈式火槍。仿照法國沙勒維爾火槍設計，是一支結實的滑膛槍，裝填緩慢。</NW_Potsdam.description>
+</LanguageData>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NamerFactionFrance -->
+  <!-- EN: 4 rules -->
+  <NamerFactionFrance.rulePack.rulesStrings>
+    <li>name-&gt;第71戰列步兵團</li>
+    <li>name-&gt;第91戰列步兵團</li>
+    <li>name-&gt;第17戰列步兵團</li>
+    <li>name-&gt;第35戰列步兵團</li>
+  </NamerFactionFrance.rulePack.rulesStrings>
+
+  <!-- NamerFactionBritain -->
+  <!-- EN: 8 rules -->
+  <NamerFactionBritain.rulePack.rulesStrings>
+    <li>name-&gt;第2步兵團</li>
+    <li>name-&gt;第4步兵團</li>
+    <li>name-&gt;第26步兵團</li>
+    <li>name-&gt;第98步兵團</li>
+    <li>name-&gt;第84步兵團</li>
+    <li>name-&gt;第28步兵團</li>
+    <li>name-&gt;第52步兵團</li>
+    <li>name-&gt;第98步兵團</li>
+  </NamerFactionBritain.rulePack.rulesStrings>
+
+  <!-- NamerFactionPrussia -->
+  <!-- EN: 8 rules -->
+  <NamerFactionPrussia.rulePack.rulesStrings>
+    <li>name-&gt;第7步兵旅</li>
+    <li>name-&gt;第15步兵旅</li>
+    <li>name-&gt;第32步兵旅</li>
+    <li>name-&gt;第11步兵旅</li>
+    <li>name-&gt;第2步兵旅</li>
+    <li>name-&gt;第18步兵旅</li>
+    <li>name-&gt;第3步兵旅</li>
+    <li>name-&gt;第54步兵旅</li>
+  </NamerFactionPrussia.rulePack.rulesStrings>
+
+  <!-- NamerFactionAustria -->
+  <!-- EN: 8 rules -->
+  <NamerFactionAustria.rulePack.rulesStrings>
+    <li>name-&gt;第4“條頓大團長”步兵團</li>
+    <li>name-&gt;第3“卡爾大公”步兵團</li>
+    <li>name-&gt;第1“皇帝”步兵團</li>
+    <li>name-&gt;第14步兵團</li>
+    <li>name-&gt;第28步兵團</li>
+    <li>name-&gt;第49步兵團</li>
+    <li>name-&gt;第4胸甲騎兵團</li>
+    <li>name-&gt;第8胸甲騎兵團</li>
+  </NamerFactionAustria.rulePack.rulesStrings>
+
+  <!-- NamerFactionRussia -->
+  <!-- EN: 8 rules -->
+  <NamerFactionRussia.rulePack.rulesStrings>
+    <li>name-&gt;普列奧布拉任斯基近衛團</li>
+    <li>name-&gt;謝苗諾夫斯基近衛團</li>
+    <li>name-&gt;巴甫洛夫斯克擲彈兵團</li>
+    <li>name-&gt;凱克斯霍爾姆火槍兵團</li>
+    <li>name-&gt;莫斯科步兵團</li>
+    <li>name-&gt;託博爾斯克步兵團</li>
+    <li>name-&gt;斯摩稜斯克步兵團</li>
+    <li>name-&gt;弗拉基米爾步兵團</li>
+  </NamerFactionRussia.rulePack.rulesStrings>
+</LanguageData>

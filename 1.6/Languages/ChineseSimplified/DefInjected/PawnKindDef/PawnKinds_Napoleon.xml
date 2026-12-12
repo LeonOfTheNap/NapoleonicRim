@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NWFrenchLine -->
+  <!-- EN: French Infantry - Line -->
+  <NWFrenchLine.label>法军步兵 - 战列</NWFrenchLine.label>
+
+  <!-- NWFrenchLight -->
+  <!-- EN: French Infantry - Light -->
+  <NWFrenchLight.label>法军步兵 - 轻装</NWFrenchLight.label>
+
+  <!-- NWFrenchLineOfficer -->
+  <!-- EN: French Line Officer -->
+  <NWFrenchLineOfficer.label>法军战列步兵军官</NWFrenchLineOfficer.label>
+
+  <!-- NWFrenchGren -->
+  <!-- EN: French Grenadier - Line -->
+  <NWFrenchGren.label>法军掷弹兵 - 战列</NWFrenchGren.label>
+
+  <!-- NWFrenchGrenOfficer -->
+  <!-- EN: French Grenadier Officer -->
+  <NWFrenchGrenOfficer.label>法军掷弹兵军官</NWFrenchGrenOfficer.label>
+
+  <!-- NWFrenchCuirass -->
+  <!-- EN: French Cuirassier - Trooper -->
+  <NWFrenchCuirass.label>法军胸甲骑兵 - 骑兵</NWFrenchCuirass.label>
+
+  <!-- NWFrenchCuirassOfficer -->
+  <!-- EN: French Cuirassier - Officer -->
+  <NWFrenchCuirassOfficer.label>法军胸甲骑兵 - 军官</NWFrenchCuirassOfficer.label>
+
+  <!-- NWFrenchCommand -->
+  <!-- EN: French Marshal -->
+  <NWFrenchCommand.label>法兰西元帅</NWFrenchCommand.label>
+
+  <!-- NWFrenchHussar -->
+  <!-- EN: French Hussar -->
+  <NWFrenchHussar.label>法军骠骑兵</NWFrenchHussar.label>
+
+  <!-- NWFrenchLancer -->
+  <!-- EN: French Lancer -->
+  <NWFrenchLancer.label>法军枪骑兵</NWFrenchLancer.label>
+
+  <!-- NWBritishLine -->
+  <!-- EN: British Infantry - Line -->
+  <NWBritishLine.label>英军步兵 - 战列</NWBritishLine.label>
+
+  <!-- NWBritishLight -->
+  <!-- EN: British Infantry - Light -->
+  <NWBritishLight.label>英军步兵 - 轻装</NWBritishLight.label>
+
+  <!-- NWBritishRifle -->
+  <!-- EN: British Rifleman -->
+  <NWBritishRifle.label>英军来复枪兵</NWBritishRifle.label>
+
+  <!-- NWBritishHeavyDragoon -->
+  <!-- EN: British Heavy Dragoon -->
+  <NWBritishHeavyDragoon.label>英军重龙骑兵</NWBritishHeavyDragoon.label>
+
+  <!-- NWBritishOfficer -->
+  <!-- EN: British Infantry Officer -->
+  <NWBritishOfficer.label>英军步兵军官</NWBritishOfficer.label>
+
+  <!-- NWBritishCommand -->
+  <!-- EN: British Colonel -->
+  <NWBritishCommand.label>英军上校</NWBritishCommand.label>
+
+  <!-- NWPrussianLandwehr -->
+  <!-- EN: Prussian Landwehr -->
+  <NWPrussianLandwehr.label>普鲁士后备军</NWPrussianLandwehr.label>
+
+  <!-- NWPrussianLineInfantry -->
+  <!-- EN: Prussian Line Infantry -->
+  <NWPrussianLineInfantry.label>普军战列步兵</NWPrussianLineInfantry.label>
+
+  <!-- NWPrussianCuirass -->
+  <!-- EN: Prussian Cuirassier - Trooper -->
+  <NWPrussianCuirass.label>普军胸甲骑兵 - 骑兵</NWPrussianCuirass.label>
+
+  <!-- NWPrussianCommand -->
+  <!-- EN: Prussian Colonel -->
+  <NWPrussianCommand.label>普军上校</NWPrussianCommand.label>
+
+  <!-- NWAustrianLine -->
+  <!-- EN: Austrian Line Infantry -->
+  <NWAustrianLine.label>奥军战列步兵</NWAustrianLine.label>
+
+  <!-- NWAustrianOfficer -->
+  <!-- EN: Austrian Officer -->
+  <NWAustrianOfficer.label>奥军军官</NWAustrianOfficer.label>
+
+  <!-- NWAustrianCuirass -->
+  <!-- EN: Austrian Cuirassier - Trooper -->
+  <NWAustrianCuirass.label>奥军胸甲骑兵 - 骑兵</NWAustrianCuirass.label>
+
+  <!-- NWAustrianCommand -->
+  <!-- EN: Austrian Colonel -->
+  <NWAustrianCommand.label>奥军上校</NWAustrianCommand.label>
+
+  <!-- NWRussianLine -->
+  <!-- EN: Russian Line Infantry -->
+  <NWRussianLine.label>俄军战列步兵</NWRussianLine.label>
+
+  <!-- NWRussianJuniorOfficer -->
+  <!-- EN: Russian Junior Officer -->
+  <NWRussianJuniorOfficer.label>俄军尉官</NWRussianJuniorOfficer.label>
+
+  <!-- NWRussianOfficer -->
+  <!-- EN: Russian Officer -->
+  <NWRussianOfficer.label>俄军军官</NWRussianOfficer.label>
+
+  <!-- NWRussianCommand -->
+  <!-- EN: Russian Colonel -->
+  <NWRussianCommand.label>俄军上校</NWRussianCommand.label>
+</LanguageData>

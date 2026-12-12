@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Speech_AwardMedal_Rules -->
+  <!-- EN: 18 rules -->
+  <NW_Speech_AwardMedal_Rules.rulePack.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef][speech_verb]了[RECIPIENT_nameDef]，稱頌其[their_actions]。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]發表了一番[speech_adjective]的演說，讚頌[RECIPIENT_nameDef]的[heroic_trait]。</li>
+    <li>speech_verb-&gt;讚揚</li>
+    <li>speech_verb-&gt;嘉獎</li>
+    <li>speech_verb-&gt;表彰</li>
+    <li>speech_verb-&gt;致敬</li>
+    <li>speech_adjective-&gt;激昂</li>
+    <li>speech_adjective-&gt;莊嚴</li>
+    <li>speech_adjective-&gt;催人淚下</li>
+    <li>speech_adjective-&gt;慷慨激昂</li>
+    <li>heroic_trait-&gt;功績</li>
+    <li>heroic_trait-&gt;堅定不移的勇氣</li>
+    <li>heroic_trait-&gt;不知疲倦的奉獻</li>
+    <li>heroic_trait-&gt;英勇</li>
+    <li>their_actions-&gt;在逆境中的堅守</li>
+    <li>their_actions-&gt;為殖民地做出的犧牲</li>
+    <li>their_actions-&gt;為同伴流下的鮮血</li>
+    <li>their_actions-&gt;模範的服役表現</li>
+  </NW_Speech_AwardMedal_Rules.rulePack.rulesStrings>
+</LanguageData>

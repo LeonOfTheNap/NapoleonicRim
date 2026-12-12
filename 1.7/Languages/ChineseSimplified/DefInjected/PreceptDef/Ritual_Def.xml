@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_MedalCeremonyPrecept -->
+  <!-- EN: award ceremony -->
+  <NW_MedalCeremonyPrecept.label>授勋仪式</NW_MedalCeremonyPrecept.label>
+  <!-- EN: An official ceremony to bestow a medal upon a deserving colonist. -->
+  <NW_MedalCeremonyPrecept.description>为有功的殖民者颁授勋章的正式仪式。</NW_MedalCeremonyPrecept.description>
+</LanguageData>

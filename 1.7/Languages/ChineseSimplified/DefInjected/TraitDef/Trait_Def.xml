@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Decorated -->
+  <!-- EN: decorated -->
+  <NW_Decorated.degreeDatas.0.label>受勋者</NW_Decorated.degreeDatas.0.label>
+  <!-- EN: [PAWN_nameDef] has been recognized for distinguished service. [PAWN_possessive] bearing reflects the quiet confidence of someone who has proven themselves under pressure. -->
+  <NW_Decorated.degreeDatas.0.description>[PAWN_nameDef]因卓越功勋而受到表彰。[PAWN_possessive]的举止中透着一种在压力下证明过自己的人才有的沉静自信。</NW_Decorated.degreeDatas.0.description>
+  <!-- EN: honored -->
+  <NW_Decorated.degreeDatas.1.label>功勋卓著</NW_Decorated.degreeDatas.1.label>
+  <!-- EN: [PAWN_nameDef] has been recognized many times for exceptional service. [PAWN_possessive] reputation precedes [PAWN_objective], and others in the colony look to [PAWN_objective] for strength in difficult times. -->
+  <NW_Decorated.degreeDatas.1.description>[PAWN_nameDef]曾多次因非凡功绩而受到表彰。[PAWN_possessive]声名远扬，殖民地的其他人在艰难时刻都会从[PAWN_objective]身上汲取力量。</NW_Decorated.degreeDatas.1.description>
+  <!-- EN: exalted -->
+  <NW_Decorated.degreeDatas.2.label>名垂青史</NW_Decorated.degreeDatas.2.label>
+  <!-- EN: [PAWN_nameDef] stands among the most celebrated figures the colony has ever known. [PAWN_possessive] name carries weight, and [PAWN_possessive] presence alone is enough to steady the nerves of those around [PAWN_objective]. -->
+  <NW_Decorated.degreeDatas.2.description>[PAWN_nameDef]跻身殖民地有史以来最负盛名的人物之列。[PAWN_possessive]名字分量十足，仅凭[PAWN_possessive]在场，就足以让[PAWN_objective]身边的人镇定下来。</NW_Decorated.degreeDatas.2.description>
+</LanguageData>

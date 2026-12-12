@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- French -->
+  <!-- EN: french -->
+  <French.label>法兰西</French.label>
+  <!-- EN: A brave culture with a goal to spread revolution across the new world. -->
+  <French.description>一个勇敢的文化，志在将革命传遍新世界。</French.description>
+
+  <!-- British -->
+  <!-- EN: British -->
+  <British.label>不列颠</British.label>
+  <!-- EN: A culture made to spread and capture every part of the world for themselves. -->
+  <British.description>一个为扩张而生的文化，意欲将世界的每个角落据为己有。</British.description>
+
+  <!-- German -->
+  <!-- EN: German -->
+  <German.label>德意志</German.label>
+  <!-- EN: A noble culture that prouds itself in its discipline in warfare. -->
+  <German.description>一个高贵的文化，以战争中的严明纪律为傲。</German.description>
+
+  <!-- Russian -->
+  <!-- EN: Russian -->
+  <Russian.label>俄罗斯</Russian.label>
+  <!-- EN: A vast and hardy culture, steadfast in defense of its homeland whatever the cost. -->
+  <Russian.description>一个幅员辽阔、坚韧刚毅的文化，不惜一切代价誓死保卫祖国。</Russian.description>
+</LanguageData>

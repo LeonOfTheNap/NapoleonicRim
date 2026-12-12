@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Visitor_France_Standard -->
+  <!-- EN: trader -->
+  <Visitor_France_Standard.label>商人</Visitor_France_Standard.label>
+
+  <!-- Visitor_Britain_Standard -->
+  <!-- EN: trader -->
+  <Visitor_Britain_Standard.label>商人</Visitor_Britain_Standard.label>
+
+  <!-- Visitor_Prussia_Standard -->
+  <!-- EN: trader -->
+  <Visitor_Prussia_Standard.label>商人</Visitor_Prussia_Standard.label>
+</LanguageData>

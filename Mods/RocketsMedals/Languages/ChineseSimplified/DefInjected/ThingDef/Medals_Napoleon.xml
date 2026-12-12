@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_Medal_LegionHonourChevalier -->
+  <!-- EN: Légion d'honneur (Chevalier) -->
+  <NW_Medal_LegionHonourChevalier.label>荣誉军团勋章（骑士级）</NW_Medal_LegionHonourChevalier.label>
+  <!-- EN: The five-armed white cross of a Chevalier of the Légion d'honneur, founded by Napoleon in 1802 to reward merit in war and peace alike, whatever a man's birth. Soldiers who wore it held their heads a little higher. -->
+  <NW_Medal_LegionHonourChevalier.description>荣誉军团骑士的五臂白色十字章。该勋章由拿破仑于1802年设立，无论出身，凡在战时或和平时期立功者皆可获授。佩戴它的士兵总会把头抬得更高一些。</NW_Medal_LegionHonourChevalier.description>
+
+  <!-- NW_Medal_OrderIronCrown -->
+  <!-- EN: Order of the Iron Crown -->
+  <NW_Medal_OrderIronCrown.label>铁王冠勋章</NW_Medal_OrderIronCrown.label>
+  <!-- EN: Napoleon's order for the Kingdom of Italy, created in 1805 and named for the ancient Iron Crown of Lombardy he was crowned with in Milan. Given to officers and officials who served the Italian kingdom with distinction. -->
+  <NW_Medal_OrderIronCrown.description>拿破仑为意大利王国设立的勋章，创立于1805年，以他在米兰加冕时所戴的古老伦巴第铁王冠命名。授予为意大利王国建立卓越功勋的军官和官员。</NW_Medal_OrderIronCrown.description>
+
+  <!-- NW_Medal_LegionHonourGrandCross -->
+  <!-- EN: Légion d'honneur (Grand-croix) -->
+  <NW_Medal_LegionHonourGrandCross.label>荣誉军团勋章（大十字级）</NW_Medal_LegionHonourGrandCross.label>
+  <!-- EN: The Grand Cross of the Légion d'honneur, its highest class, worn with a broad red sash and a silver star on the chest. Reserved for marshals, princes and the Emperor's closest servants. -->
+  <NW_Medal_LegionHonourGrandCross.description>荣誉军团大十字勋章，该勋章的最高等级，佩戴时配宽红绶带，胸前缀银星章。仅授予元帅、亲王和皇帝最亲近的臣属。</NW_Medal_LegionHonourGrandCross.description>
+
+  <!-- NW_Medal_EgyptMedal -->
+  <!-- EN: Egypt Medal -->
+  <NW_Medal_EgyptMedal.label>埃及勋章</NW_Medal_EgyptMedal.label>
+  <!-- EN: Awarded for the 1801 campaign that drove the French army out of Egypt. Its wearers knew the heat, sand and thirst of the desert. -->
+  <NW_Medal_EgyptMedal.description>为表彰1801年将法军逐出埃及的战役而颁发。佩戴者都尝过沙漠的酷热、风沙与干渴。</NW_Medal_EgyptMedal.description>
+
+  <!-- NW_Medal_WaterlooMedal -->
+  <!-- EN: Waterloo Medal -->
+  <NW_Medal_WaterlooMedal.label>滑铁卢勋章</NW_Medal_WaterlooMedal.label>
+  <!-- EN: The first British medal given to every soldier present, whatever his rank, for the defeat of Napoleon at Waterloo on 18 June 1815. Veterans were also credited two extra years of service. -->
+  <NW_Medal_WaterlooMedal.description>英国第一枚授予所有参战士兵（不论军衔）的勋章，以纪念1815年6月18日在滑铁卢击败拿破仑。老兵们还额外获计两年服役期。</NW_Medal_WaterlooMedal.description>
+
+  <!-- NW_Medal_ArmyGoldMedal -->
+  <!-- EN: Army Gold Medal -->
+  <NW_Medal_ArmyGoldMedal.label>陆军金质勋章</NW_Medal_ArmyGoldMedal.label>
+  <!-- EN: A gold medal given to senior officers who commanded in the great actions of the Peninsular War, such as Talavera, Salamanca and Vitoria. Only a few hundred were ever awarded. -->
+  <NW_Medal_ArmyGoldMedal.description>授予在半岛战争重大战役（如塔拉韦拉、萨拉曼卡和维多利亚）中担任指挥的高级军官的金质勋章。总共只颁发过数百枚。</NW_Medal_ArmyGoldMedal.description>
+</LanguageData>

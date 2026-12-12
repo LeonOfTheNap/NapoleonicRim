@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- NW_AwardedMedalTale -->
+  <!-- EN: medal awarded -->
+  <NW_AwardedMedalTale.label>授予勋章</NW_AwardedMedalTale.label>
+  <!-- EN: 11 rules -->
+  <NW_AwardedMedalTale.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PRESENTER_nameDef]向[AWARDEE_nameDef]授勋</li>
+    <li>tale_noun-&gt;[AWARDEE_nameDef]从[PRESENTER_nameDef]手中接过勋章</li>
+    <li>tale_noun-&gt;对[AWARDEE_nameDef]的表彰</li>
+    <li>image-&gt;[PRESENTER_nameFull]身姿挺拔，自豪地将一枚闪亮的勋章别在[AWARDEE_nameFull]的胸前。[circumstance_group]</li>
+    <li>image-&gt;[PRESENTER_nameFull]正向佩戴着新授勋章的[AWARDEE_nameFull]敬礼。[circumstance_group]</li>
+    <li>image-&gt;[PRESENTER_nameDef]为[AWARDEE_nameFull]颁授勋章，[AWARDEE_nameFull]看上去[AWARDEE_adjective]。[circumstance_group]</li>
+    <li>circumstance_phrase-&gt;整个殖民地肃然无声地注视着。</li>
+    <li>circumstance_phrase-&gt;勋章在光下熠熠生辉。</li>
+    <li>circumstance_phrase-&gt;他们周围似乎有彩纸纷纷飘落。</li>
+    <li>desc_sentence-&gt;[AWARDEE_nameDef]看起来无比自豪。</li>
+    <li>desc_sentence-&gt;[PRESENTER_nameDef]神情庄重，满怀敬意。</li>
+  </NW_AwardedMedalTale.rulePack.rulesStrings>
+</LanguageData>

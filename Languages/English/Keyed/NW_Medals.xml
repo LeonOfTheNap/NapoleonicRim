@@ -19,6 +19,7 @@
 	<NW_MedalLocked>This medal is locked and cannot be removed from the pawn. Click to unlock.</NW_MedalLocked>
 	<NW_MedalUnlocked>This medal is unlocked and can be removed from the pawn. Click to lock.</NW_MedalUnlocked>
 	<NW_MedalPresentedBy>Presented by {0}</NW_MedalPresentedBy>
+	<MedalBiocodeReject>This medal is engraved for {0} and cannot be worn by anyone else.</MedalBiocodeReject>
 	<NW_MedalAwardedTo>Awarded to {0}</NW_MedalAwardedTo>
 	<NW_MustBeLeaderOrGuide>Must be the Leader or Moral Guide.</NW_MustBeLeaderOrGuide>
 	<NW_FailMedalNeedsCeremony>Medals can only be awarded via ceremonies</NW_FailMedalNeedsCeremony>
