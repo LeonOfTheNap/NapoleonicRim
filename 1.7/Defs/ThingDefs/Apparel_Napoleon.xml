@@ -712,6 +712,9 @@
       <texPath>Things/France/Uniforms/FrenchLancer/Head</texPath>
     </graphicData>
     <apparel>
+		<drawData> 
+			<scale>1.5</scale>
+		</drawData>
       <wornGraphicPath>Things/France/Uniforms/FrenchLancer/Head</wornGraphicPath>
       <tags>
         <li>FrenchLancerApparel</li>

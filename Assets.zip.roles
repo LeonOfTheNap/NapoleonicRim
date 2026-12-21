@@ -556,6 +556,12 @@ Textures/Things/France/Weapons/FrenchBriquet.png.dds.split image:Default
 Textures/Things/France/Weapons/HeavySword.png.dds.split image:Default
 Textures/Things/France/Weapons/Lance.png.dds.split image:Default
 Textures/Things/France/Weapons/Sabre.png.dds.split image:Default
+Textures/Things/Medals/British Medals/ArmyGoldMedal.png.dds.split image:Default
+Textures/Things/Medals/British Medals/EgyptMedal.png.dds.split image:Default
+Textures/Things/Medals/British Medals/WaterlooMedal.png.dds.split image:Default
+Textures/Things/Medals/French Medals/LegionHonourChevalier.png.dds.split image:Default
+Textures/Things/Medals/French Medals/LegionHonourGrandCross.png.dds.split image:Default
+Textures/Things/Medals/French Medals/OrderIronCrown.png.dds.split image:Default
 Textures/Things/Projectiles/Musket_Ball.png.dds.split image:Default
 Textures/Things/Prussia/Items/Home.png.dds.split image:Default
 Textures/Things/Prussia/Uniforms/PrussianCuirassier/Coat.png.dds.split image:Default
@@ -745,3 +751,7 @@ Textures/Things/Weapons/Musket_2.png.dds.split image:Default
 Textures/Things/Weapons/OfficerPistol.png.dds.split image:Default
 Textures/Things/Weapons/OfficerSword.png.dds.split image:Default
 Textures/Things/Weapons/SapperAxe.png.dds.split image:Default
+Textures/UI/NWMedals/ButtonCitation.png.dds.split image:Default
+Textures/UI/NWMedals/IconMedals.png.dds.split image:Default
+Textures/UI/NWMedals/Locked.png.dds.split image:Default
+Textures/UI/NWMedals/Unlocked.png.dds.split image:Default

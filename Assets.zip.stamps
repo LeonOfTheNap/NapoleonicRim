@@ -556,6 +556,12 @@ Textures/Things/France/Weapons/FrenchBriquet.png.dds.split 10448:637699281700000
 Textures/Things/France/Weapons/HeavySword.png.dds.split 10697:637699260120000000
 Textures/Things/France/Weapons/Lance.png.dds.split 13693:638476861272887848
 Textures/Things/France/Weapons/Sabre.png.dds.split 13414:637700456680000000
+Textures/Things/Medals/British Medals/ArmyGoldMedal.png.dds.split 13052:639326280553265999
+Textures/Things/Medals/British Medals/EgyptMedal.png.dds.split 19799:639326280553275971
+Textures/Things/Medals/British Medals/WaterlooMedal.png.dds.split 16713:639326280553282401
+Textures/Things/Medals/French Medals/LegionHonourChevalier.png.dds.split 23274:639326280553282401
+Textures/Things/Medals/French Medals/LegionHonourGrandCross.png.dds.split 16947:639326280553292388
+Textures/Things/Medals/French Medals/OrderIronCrown.png.dds.split 21334:639326280553292388
 Textures/Things/Projectiles/Musket_Ball.png.dds.split 2879:637701394280000000
 Textures/Things/Prussia/Items/Home.png.dds.split 146179:637733730296774310
 Textures/Things/Prussia/Uniforms/PrussianCuirassier/Coat.png.dds.split 36841:637740306455875696
@@ -745,3 +751,7 @@ Textures/Things/Weapons/Musket_2.png.dds.split 25477:637699233360000000
 Textures/Things/Weapons/OfficerPistol.png.dds.split 13631:637699307640000000
 Textures/Things/Weapons/OfficerSword.png.dds.split 8421:637699271860000000
 Textures/Things/Weapons/SapperAxe.png.dds.split 20950:637699294800000000
+Textures/UI/NWMedals/ButtonCitation.png.dds.split 7248:639326280553302361
+Textures/UI/NWMedals/IconMedals.png.dds.split 1629:639326280553302361
+Textures/UI/NWMedals/Locked.png.dds.split 971:639326280553312334
+Textures/UI/NWMedals/Unlocked.png.dds.split 1058:639326280553312334
