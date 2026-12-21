@@ -826,6 +826,29 @@
     </apparel>
   </ThingDef>
   
+  <ThingDef ParentName="NWShako">
+    <defName>NW_Apparel_BritishHussarBusby</defName>
+    <label>British Hussar Busby</label>
+    <description>A tall fur busby with a scarlet bag hanging down one side and a white and red plume, worn by the British hussars. Warm, conspicuous, and the envy of every other regiment.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Hussar/Head</texPath>
+    </graphicData>
+	<modExtensions>
+    <li Class="OversizedApparel.Extension">            
+        <drawSize>1.6</drawSize>                
+    </li>
+	</modExtensions>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Hussar/Head</wornGraphicPath>
+      <tags>
+        <li>BritishHussarApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
   <!-- Torso/Uniforms -->
   
   <ThingDef ParentName="NWTorso">
@@ -914,6 +937,42 @@
       <wornGraphicPath>Things/Britain/Uniforms/HeavyDragoon/Coat</wornGraphicPath>
       <tags>
         <li>BritishHeavyDragoonApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCavOverallsTorso">
+    <defName>NW_Apparel_BritishHussar</defName>
+    <label>British Hussar Uniform</label>
+    <description>The dark blue dolman of the British hussars, its chest covered in gold braid, with a crimson and gold barrel sash at the waist. Cut close for riding, and made to be noticed.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Hussar/Coat</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Hussar/Coat</wornGraphicPath>
+      <tags>
+        <li>BritishHussarApparel</li>
+      </tags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="NWCavJacket">
+    <defName>NW_Apparel_BritishHussarPelisse</defName>
+    <label>British Hussar Pelisse</label>
+    <description>A dark blue, fur-trimmed pelisse worn slung over the left shoulder by British hussars. It takes the edge off a sabre cut and serves as a coat on cold nights.</description>
+    <recipeMaker>
+      <researchPrerequisite>BritishEarlyTechnology</researchPrerequisite>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Britain/Uniforms/Hussar/Cape</texPath>
+    </graphicData>
+    <apparel>
+      <wornGraphicPath>Things/Britain/Uniforms/Hussar/Cape</wornGraphicPath>
+      <tags>
+        <li>BritishHussarApparel</li>
       </tags>
     </apparel>
   </ThingDef>

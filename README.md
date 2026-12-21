@@ -61,7 +61,7 @@ besiege you (1.7).
 | Nation | Infantry | Officers | Cavalry |
 | --- | --- | --- | --- |
 | France | Line infantry, light infantry, line grenadiers | Line officer, grenadier officer, **Marshal** (faction leader) | Cuirassier trooper and officer, hussar, lancer |
-| Britain | Line infantry, light infantry, riflemen | Infantry officer, colonel | Heavy dragoon |
+| Britain | Line infantry, light infantry, riflemen | Infantry officer, colonel | Heavy dragoon, hussar |
 | Prussia | Landwehr, line infantry | Colonel | Cuirassier |
 | Austria | Line infantry | Officer, colonel | Cuirassier |
 | Russia | Line infantry | Junior officer, officer, colonel | |

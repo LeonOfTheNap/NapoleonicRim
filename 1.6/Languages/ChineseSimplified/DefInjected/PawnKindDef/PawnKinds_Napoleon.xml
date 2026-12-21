@@ -56,6 +56,10 @@
   <!-- EN: British Heavy Dragoon -->
   <NWBritishHeavyDragoon.label>英军重龙骑兵</NWBritishHeavyDragoon.label>
 
+  <!-- NWBritishHussar -->
+  <!-- EN: British Hussar -->
+  <NWBritishHussar.label>英军骠骑兵</NWBritishHussar.label>
+
   <!-- NWBritishOfficer -->
   <!-- EN: British Infantry Officer -->
   <NWBritishOfficer.label>英军步兵军官</NWBritishOfficer.label>
