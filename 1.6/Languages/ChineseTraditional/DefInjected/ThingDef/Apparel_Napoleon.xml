@@ -198,6 +198,12 @@
   <!-- EN: A brass-crested helmet with a black horsehair mane, worn by British heavy dragoons. The crest gives some protection against downward cuts. -->
   <NW_Apparel_BritishHeavyDragoonHelmet.description>一頂帶黃銅盔冠和黑色馬鬃飾的頭盔，由英軍重龍騎兵佩戴。盔冠對自上而下的劈砍有一定防護。</NW_Apparel_BritishHeavyDragoonHelmet.description>
 
+  <!-- NW_Apparel_BritishHussarBusby -->
+  <!-- EN: British Hussar Busby -->
+  <NW_Apparel_BritishHussarBusby.label>英軍驃騎兵毛皮高帽</NW_Apparel_BritishHussarBusby.label>
+  <!-- EN: A tall fur busby with a scarlet bag hanging down one side and a white and red plume, worn by the British hussars. Warm, conspicuous, and the envy of every other regiment. -->
+  <NW_Apparel_BritishHussarBusby.description>英軍驃騎兵佩戴的高筒毛皮帽，一側垂著猩紅色帽袋，飾有紅白羽飾。保暖、醒目，令其他各團豔羨不已。</NW_Apparel_BritishHussarBusby.description>
+
   <!-- NW_Apparel_BritishLine -->
   <!-- EN: British Infantry Uniform -->
   <NW_Apparel_BritishLine.label>英軍步兵軍服</NW_Apparel_BritishLine.label>
@@ -227,6 +233,18 @@
   <NW_Apparel_BritishHeavyDragoon.label>英軍重龍騎兵軍服</NW_Apparel_BritishHeavyDragoon.label>
   <!-- EN: The red coat and white breeches of the British heavy dragoons, who rode big horses and carried the heavy 1796 sword. No armour beneath it, only wool. -->
   <NW_Apparel_BritishHeavyDragoon.description>英軍重龍騎兵的紅色上衣和白色馬褲，他們騎高頭大馬，佩帶1796式重騎兵劍。衣下沒有盔甲，只有羊毛。</NW_Apparel_BritishHeavyDragoon.description>
+
+  <!-- NW_Apparel_BritishHussar -->
+  <!-- EN: British Hussar Uniform -->
+  <NW_Apparel_BritishHussar.label>英軍驃騎兵軍服</NW_Apparel_BritishHussar.label>
+  <!-- EN: The dark blue dolman of the British hussars, its chest covered in gold braid, with a crimson and gold barrel sash at the waist. Cut close for riding, and made to be noticed. -->
+  <NW_Apparel_BritishHussar.description>英軍驃騎兵的深藍色多爾曼上衣，胸前綴滿金色飾繩，腰間束著深紅與金色相間的桶形腰帶。剪裁貼身，便於騎乘，也格外惹眼。</NW_Apparel_BritishHussar.description>
+
+  <!-- NW_Apparel_BritishHussarPelisse -->
+  <!-- EN: British Hussar Pelisse -->
+  <NW_Apparel_BritishHussarPelisse.label>英軍驃騎兵披掛外套</NW_Apparel_BritishHussarPelisse.label>
+  <!-- EN: A dark blue, fur-trimmed pelisse worn slung over the left shoulder by British hussars. It takes the edge off a sabre cut and serves as a coat on cold nights. -->
+  <NW_Apparel_BritishHussarPelisse.description>英軍驃騎兵斜披在左肩的深藍色毛皮鑲邊外套。既能減輕馬刀劈砍，也能在寒夜裡當大衣禦寒。</NW_Apparel_BritishHussarPelisse.description>
 
   <!-- NW_Apparel_PrussianLandwehrHat -->
   <!-- EN: Landwehr Cap -->
